@@ -1,0 +1,4 @@
+s5.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p0\s5.cpp(90): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p0\s5.cpp(90): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p0\s5.cpp(90): error C2059: erreur de syntaxeÿ: ';'

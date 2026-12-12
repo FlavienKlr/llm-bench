@@ -1,0 +1,8 @@
+s0.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s0.cpp(63): warning C4346: 'decltype::iterator'ÿ: le nom d‚pendant n'est pas un type
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s0.cpp(63): note: pr‚fixer l'identifiant qualifi‚ par ®ÿtypenameÿ¯ pour indiquer un type
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s0.cpp(63): note: le contexte d'instanciation du modŠle (le plus ancien) est
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s0.cpp(11): note: lors de la compilation du modŠle de classe 'LRUCache'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s0.cpp(63): error C2923: std::pair' : 'decltype::iterator' n'est pas un argument de type modŠle valide pour le paramŠtre '_Ty2'.
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s0.cpp(63): note: voir la d‚claration de 'decltype::iterator'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s0.cpp(63): error C3203: 'pair' : le paramŠtre non sp‚cialis‚ classe modŠle ne peut pas ˆtre utilis‚ comme argument modŠle pour le paramŠtre modŠle '_Ty', on attendait un type r‚el.

@@ -1,0 +1,7 @@
+s9.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(119): error C2512: 'IntervalTree'ÿ: aucun constructeur par d‚faut appropri‚ disponible
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(14): note: voir la d‚claration de 'IntervalTree'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(162): error C2512: 'IntervalTree'ÿ: aucun constructeur par d‚faut appropri‚ disponible
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(14): note: voir la d‚claration de 'IntervalTree'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(170): error C2512: 'IntervalTree'ÿ: aucun constructeur par d‚faut appropri‚ disponible
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(14): note: voir la d‚claration de 'IntervalTree'

@@ -1,0 +1,41 @@
+s4.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5837): error C3889: appel … un objet de type classe ®ÿstd::equal_to<void>ÿ¯ : op‚rateur d'appel correspondant introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(881): note: est peut-ˆtre 'unknown-type std::equal_to<void>::operator ()(_Ty1 &&,_Ty2 &&) noexcept(<expr>) const'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5837): note: La sp‚cialisation du modŠle de fonction 'unknown-type std::equal_to<void>::operator ()(_Ty1 &&,_Ty2 &&) noexcept(<expr>) const' a ‚chou‚e.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5837): note: Avec les arguments template suivantsÿ:
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5837): note: '_Ty1=const _Ty &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5837): note: '_Ty2=const _Ty &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(883): note: '==' binaireÿ: aucun op‚rateur trouv‚ qui accepte un op‚rande de partie gauche de type 'const _Ty' (ou il n'existe pas de conversion acceptable)
+        with
+        [
+            _Ty=IntervalTree::Iv
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(1036): note: est peut-ˆtre 'bool std::operator ==(std::monostate,std::monostate) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(883): note: 'bool std::operator ==(std::monostate,std::monostate) noexcept'ÿ: impossible de convertir l'argument 1 de 'const _Ty' en 'std::monostate'
+        with
+        [
+            _Ty=IntervalTree::Iv
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(883): note: Aucun op‚rateur de conversion d‚finie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'op‚rateur ne peut pas ˆtre appel‚
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(560): note: ou       'bool std::operator ==(const std::pair<_Ty1,_Ty2> &,const std::pair<_Uty1,_Uty2> &)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(883): note: lors de la tentative de mise en correspondance de la liste des arguments '(const _Ty, const _Ty)'
+        with
+        [
+            _Ty=IntervalTree::Iv
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5837): note: le contexte d'instanciation du modŠle (le plus ancien) est
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s4.cpp(186): note: voir la r‚f‚rence … l'instanciation de la fonction modŠle 'bool std::operator ==<IntervalTree::Iv,std::allocator<IntervalTree::Iv>>(const std::vector<IntervalTree::Iv,std::allocator<IntervalTree::Iv>> &,const std::vector<IntervalTree::Iv,std::allocator<IntervalTree::Iv>> &)' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(2283): note: voir la r‚f‚rence … l'instanciation de la fonction modŠle 'bool std::equal<const _Ty*,const _Ty*>(const _InIt1,const _InIt1,const _InIt2)' en cours de compilation
+        with
+        [
+            _Ty=IntervalTree::Iv,
+            _InIt1=const IntervalTree::Iv *,
+            _InIt2=const IntervalTree::Iv *
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5854): note: voir la r‚f‚rence … l'instanciation de la fonction modŠle 'bool std::equal<_InIt1,_InIt2,std::equal_to<void>>(const _InIt1,const _InIt1,const _InIt2,_Pr)' en cours de compilation
+        with
+        [
+            _InIt1=const IntervalTree::Iv *,
+            _InIt2=const IntervalTree::Iv *,
+            _Pr=std::equal_to<void>
+        ]

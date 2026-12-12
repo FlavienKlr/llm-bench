@@ -751,3 +751,26 @@ engine = "tensorfold"
 args = "--port {port} -- --context 32768"
 mode = "quality"
 est_min = 8
+
+# ------------------------------------------------------------------ Swift at its intended effort (2026-12-12 follow-up)
+# The Swift card says it was trained and benchmarked at reasoning effort "xhigh"; the .qthink runs used "high".
+# Same files and engine as .qthink, effort xhigh, 64K cap. Run next to a game: --vram-budget keeps it at ~18 GB,
+# KV pinned to fp8 (seppia's default without a budget) so the arithmetic matches .qthink. Pass rates don't depend on
+# speed, so these may run with --allow-busy; their speed and token-time numbers are not comparable.
+[[scenario]]
+id = "seppia.df2.ud.qxhigh-gm"
+tags = ["swift-xhigh"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --vram-budget 18gb --quant kv=fp8 --ctx 69632"
+mode = "quality"
+params = { think = "xhigh", samples = 10, cap = 65536 }
+est_min = 40
+
+[[scenario]]
+id = "seppia.df2.swift.qxhigh-gm"
+tags = ["swift-xhigh"]
+engine = "seppia"
+args = "serve {model.swift} {var.seppia_common_sw} {var.seppia_df2} --vram-budget 18gb --quant kv=fp8 --ctx 69632"
+mode = "quality"
+params = { think = "xhigh", samples = 10, cap = 65536 }
+est_min = 25

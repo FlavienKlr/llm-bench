@@ -1,0 +1,5 @@
+s3.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s3.cpp(15): error C2440: 'initialisation'ÿ: impossible de convertir de 'std::mt19937' en 'unsigned int'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s3.cpp(15): note: Aucun op‚rateur de conversion d‚finie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'op‚rateur ne peut pas ˆtre appel‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s3.cpp(15): error C2439: '`anonymous-namespace'::Node::pri'ÿ: impossible d'initialiser le membre
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s3.cpp(12): note: voir la d‚claration de '`anonymous-namespace'::Node::pri'

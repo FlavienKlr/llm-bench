@@ -1,0 +1,8 @@
+s9.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.ud.qxhigh-gm\qcode\p0\s9.cpp(75): warning C4346: 'iterator'ÿ: le nom d‚pendant n'est pas un type
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.ud.qxhigh-gm\qcode\p0\s9.cpp(75): note: pr‚fixer l'identifiant qualifi‚ par ®ÿtypenameÿ¯ pour indiquer un type
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.ud.qxhigh-gm\qcode\p0\s9.cpp(75): note: le contexte d'instanciation du modŠle (le plus ancien) est
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.ud.qxhigh-gm\qcode\p0\s9.cpp(14): note: lors de la compilation du modŠle de classe 'LRUCache'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.ud.qxhigh-gm\qcode\p0\s9.cpp(75): note: lors de la compilation de la classe 'LRUCache<Key,Value>::Entry'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.ud.qxhigh-gm\qcode\p0\s9.cpp(75): error C2061: erreur de syntaxeÿ: identificateur 'iterator'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.ud.qxhigh-gm\qcode\p0\s9.cpp(75): error C2238: jetons inattendus avant ';'

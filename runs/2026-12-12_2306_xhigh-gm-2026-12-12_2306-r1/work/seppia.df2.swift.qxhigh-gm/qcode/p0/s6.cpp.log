@@ -1,0 +1,13 @@
+s6.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s6.cpp(76): error C2664: 'bool LRUCache<int,std::string>::get(const K &,V &)'ÿ: impossible de convertir l'argument 2 de 'int' en 'V &'
+        with
+        [
+            K=int,
+            V=std::string
+        ]
+        and
+        [
+            V=std::string
+        ]
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s6.cpp(19): note: voir la d‚claration de 'LRUCache<int,std::string>::get'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s6.cpp(76): note: lors de la tentative de mise en correspondance de la liste des arguments '(int, int)'

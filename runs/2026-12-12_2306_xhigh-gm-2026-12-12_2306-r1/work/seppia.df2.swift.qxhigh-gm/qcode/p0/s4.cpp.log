@@ -1,0 +1,13 @@
+s4.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s4.cpp(78): error C2371: 'LRUCache<K,V>::m_'ÿ: red‚finitionÿ; types de base diff‚rents
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s4.cpp(76): note: voir la d‚claration de 'LRUCache<K,V>::m_'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s4.cpp(78): note: le contexte d'instanciation du modŠle (le plus ancien) est
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s4.cpp(16): note: lors de la compilation du modŠle de classe 'LRUCache'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s4.cpp(78): error C2371: 'LRUCache<std::string,int>::m_'ÿ: red‚finitionÿ; types de base diff‚rents
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s4.cpp(76): note: voir la d‚claration de 'LRUCache<std::string,int>::m_'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s4.cpp(78): note: le contexte d'instanciation du modŠle (le plus ancien) est
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s4.cpp(82): note: voir la r‚f‚rence … l'instanciation classe modŠle 'LRUCache<std::string,int>' en cours de compilation
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s4.cpp(78): error C2371: 'LRUCache<int,int>::m_'ÿ: red‚finitionÿ; types de base diff‚rents
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s4.cpp(76): note: voir la d‚claration de 'LRUCache<int,int>::m_'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s4.cpp(78): note: le contexte d'instanciation du modŠle (le plus ancien) est
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s4.cpp(96): note: voir la r‚f‚rence … l'instanciation classe modŠle 'LRUCache<int,int>' en cours de compilation

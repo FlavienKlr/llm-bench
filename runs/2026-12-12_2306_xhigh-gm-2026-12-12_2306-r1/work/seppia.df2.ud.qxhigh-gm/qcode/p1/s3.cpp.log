@@ -1,0 +1,2 @@
+s3.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s3.cpp(62): error C2398: êlÇment Æ 1 Ø : la conversion de Æ unsigned __int64 Ø en Æ unsigned int Ø nÇcessite une conversion restrictive

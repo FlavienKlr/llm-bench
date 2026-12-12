@@ -1,0 +1,73 @@
+s9.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(60): error C2398: l‚ment ® 1 ¯ : la conversion de ® unsigned __int64 ¯ en ® unsigned int ¯ n‚cessite une conversion restrictive
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(33): error C3861: 'rnd'ÿ: identificateur introuvable
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(116): error C2664: 'IVV ivs(std::initializer_list<_Ty>)'ÿ: impossible de convertir l'argument 1 de 'IV' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=IntervalTree::Interval
+        ]
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(116): note: Aucun op‚rateur de conversion d‚finie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'op‚rateur ne peut pas ˆtre appel‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(106): note: voir la d‚claration de 'ivs'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(116): note: lors de la tentative de mise en correspondance de la liste des arguments '(IV)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(116): error C2088: impossible d'appliquer l'op‚rateur int‚gr‚ ®ÿ==ÿ¯ … un op‚rande de type ®ÿIntervalTree::Vecÿ¯
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(117): error C2664: 'IVV ivs(std::initializer_list<_Ty>)'ÿ: impossible de convertir l'argument 1 de 'IV' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=IntervalTree::Interval
+        ]
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(117): note: Aucun op‚rateur de conversion d‚finie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'op‚rateur ne peut pas ˆtre appel‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(106): note: voir la d‚claration de 'ivs'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(117): note: lors de la tentative de mise en correspondance de la liste des arguments '(IV)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(117): error C2088: impossible d'appliquer l'op‚rateur int‚gr‚ ®ÿ==ÿ¯ … un op‚rande de type ®ÿIntervalTree::Vecÿ¯
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(129): error C2664: 'IVV ivs(std::initializer_list<_Ty>)'ÿ: impossible de convertir l'argument 1 de 'IV' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=IntervalTree::Interval
+        ]
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(129): note: Aucun op‚rateur de conversion d‚finie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'op‚rateur ne peut pas ˆtre appel‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(106): note: voir la d‚claration de 'ivs'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(129): note: lors de la tentative de mise en correspondance de la liste des arguments '(IV)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(129): error C2088: impossible d'appliquer l'op‚rateur int‚gr‚ ®ÿ==ÿ¯ … un op‚rande de type ®ÿIntervalTree::Vecÿ¯
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(130): error C2660: 'ivs'ÿ: la fonction ne prend pas 2 arguments
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(106): note: voir la d‚claration de 'ivs'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(130): note: lors de la tentative de mise en correspondance de la liste des arguments '(IV, IV)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(130): error C2088: impossible d'appliquer l'op‚rateur int‚gr‚ ®ÿ==ÿ¯ … un op‚rande de type ®ÿIntervalTree::Vecÿ¯
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(131): error C2660: 'ivs'ÿ: la fonction ne prend pas 2 arguments
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(106): note: voir la d‚claration de 'ivs'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(131): note: lors de la tentative de mise en correspondance de la liste des arguments '(IV, IV)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(131): error C2088: impossible d'appliquer l'op‚rateur int‚gr‚ ®ÿ==ÿ¯ … un op‚rande de type ®ÿIntervalTree::Vecÿ¯
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(132): error C2664: 'IVV ivs(std::initializer_list<_Ty>)'ÿ: impossible de convertir l'argument 1 de 'IV' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=IntervalTree::Interval
+        ]
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(132): note: Aucun op‚rateur de conversion d‚finie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'op‚rateur ne peut pas ˆtre appel‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(106): note: voir la d‚claration de 'ivs'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(132): note: lors de la tentative de mise en correspondance de la liste des arguments '(IV)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(132): error C2088: impossible d'appliquer l'op‚rateur int‚gr‚ ®ÿ==ÿ¯ … un op‚rande de type ®ÿIntervalTree::Vecÿ¯
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(133): error C2660: 'ivs'ÿ: la fonction ne prend pas 2 arguments
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(106): note: voir la d‚claration de 'ivs'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(133): note: lors de la tentative de mise en correspondance de la liste des arguments '(IV, IV)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(133): error C2088: impossible d'appliquer l'op‚rateur int‚gr‚ ®ÿ==ÿ¯ … un op‚rande de type ®ÿIntervalTree::Vecÿ¯
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(134): error C2664: 'IVV ivs(std::initializer_list<_Ty>)'ÿ: impossible de convertir l'argument 1 de 'IV' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=IntervalTree::Interval
+        ]
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(134): note: Aucun op‚rateur de conversion d‚finie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'op‚rateur ne peut pas ˆtre appel‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(106): note: voir la d‚claration de 'ivs'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(134): note: lors de la tentative de mise en correspondance de la liste des arguments '(IV)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(134): error C2088: impossible d'appliquer l'op‚rateur int‚gr‚ ®ÿ==ÿ¯ … un op‚rande de type ®ÿIntervalTree::Vecÿ¯
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(147): error C2660: 'ivs'ÿ: la fonction ne prend pas 2 arguments
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(106): note: voir la d‚claration de 'ivs'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(147): note: lors de la tentative de mise en correspondance de la liste des arguments '(IV, IV)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(147): error C2088: impossible d'appliquer l'op‚rateur int‚gr‚ ®ÿ==ÿ¯ … un op‚rande de type ®ÿIntervalTree::Vecÿ¯
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(148): error C2664: 'IVV ivs(std::initializer_list<_Ty>)'ÿ: impossible de convertir l'argument 1 de 'IV' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=IntervalTree::Interval
+        ]
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(148): note: Aucun op‚rateur de conversion d‚finie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'op‚rateur ne peut pas ˆtre appel‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(106): note: voir la d‚claration de 'ivs'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(148): note: lors de la tentative de mise en correspondance de la liste des arguments '(IV)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s9.cpp(148): error C2088: impossible d'appliquer l'op‚rateur int‚gr‚ ®ÿ==ÿ¯ … un op‚rande de type ®ÿIntervalTree::Vecÿ¯

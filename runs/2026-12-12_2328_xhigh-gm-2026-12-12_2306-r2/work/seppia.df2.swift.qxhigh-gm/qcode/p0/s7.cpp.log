@@ -1,0 +1,65 @@
+s7.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s7.cpp(38): error C2665: 'std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>>::splice'ÿ: aucune fonction surcharg‚e n'a pu convertir tous les types d'arguments.
+        with
+        [
+            K=int,
+            V=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(1565): note: est peut-ˆtre 'void std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>>::splice(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,std::list<_Ty,std::allocator<_Ty>> &&,const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>)'
+        with
+        [
+            K=int,
+            V=int,
+            _Ty=std::pair<int,int>
+        ]
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s7.cpp(38): note: 'void std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>>::splice(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,std::list<_Ty,std::allocator<_Ty>> &&,const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>)'ÿ: impossible de convertir l'argument 2 de 'void' en 'std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>> &&'
+        with
+        [
+            K=int,
+            V=int,
+            _Ty=std::pair<int,int>
+        ]
+        and
+        [
+            K=int,
+            V=int
+        ]
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s7.cpp(38): note: Les expressions de type void ne peuvent pas ˆtre converties en d'autres types
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(1545): note: ou       'void std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>>::splice(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,std::list<_Ty,std::allocator<_Ty>> &,const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>)'
+        with
+        [
+            K=int,
+            V=int,
+            _Ty=std::pair<int,int>
+        ]
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s7.cpp(38): note: 'void std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>>::splice(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,std::list<_Ty,std::allocator<_Ty>> &,const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>)'ÿ: impossible de convertir l'argument 2 de 'void' en 'std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>> &'
+        with
+        [
+            K=int,
+            V=int,
+            _Ty=std::pair<int,int>
+        ]
+        and
+        [
+            K=int,
+            V=int
+        ]
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s7.cpp(38): note: Les expressions de type void ne peuvent pas ˆtre converties en d'autres types
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s7.cpp(38): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>, void, _Ty2)'
+        with
+        [
+            _Ty=std::pair<int,int>
+        ]
+        and
+        [
+            _Ty2=std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,int>>>>
+        ]
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s7.cpp(38): note: le contexte d'instanciation du modŠle (le plus ancien) est
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s7.cpp(102): note: voir la r‚f‚rence … l'instanciation classe modŠle 'LruCache<int,int>' en cours de compilation
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s7.cpp(34): note: pendant la compilation de la fonction membre classe modŠle 'void LruCache<int,int>::put(const K &,const V &)'
+        with
+        [
+            K=int,
+            V=int
+        ]
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s7.cpp(103): note: voir la premiŠre r‚f‚rence … ®ÿLruCache<int,int>::putÿ¯ dans ®ÿtestUpdateExistingKeyÿ¯

@@ -1,0 +1,79 @@
+{
+ "machine": "rtx5090-desktop",
+ "host": "HOST",
+ "os": "Windows-11-10.0.26300-SP0",
+ "cpu": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+ "cpu_count": 32,
+ "ram_gb": 64,
+ "gpu": "NVIDIA GeForce RTX 5090, 621.47, 32607 MiB, 575.00 W, 5, 16",
+ "compute_cap": "12.0",
+ "cuda_driver": "13.5",
+ "cuda_toolkit": "13.3",
+ "python": "3.14.10",
+ "harness_version": "3",
+ "harness_fp": "e983c750ea45",
+ "bench_commit": "8e40fd6778",
+ "suite": "qwen4.toml",
+ "suite_fp": "0e0a0e1055e2",
+ "prompt_pack": {
+  "size": 16104772,
+  "fp": "7d0c3081da0477cc"
+ },
+ "engines": {
+  "seppia": {
+   "kind": "seppia",
+   "exe": "~\\Documents\\Projects\\tooling\\seppia\\build\\sm120\\seppia.exe",
+   "version": "seppia v0.6.4",
+   "commit": "2582038be9",
+   "describe": "2582038",
+   "dirty_files": 0,
+   "patch_fp": null
+  }
+ },
+ "models": {
+  "dflash2_dir": {
+   "path": "~\\.cache\\huggingface\\hub\\models--RadixArk--Qwen4-35B-A3B-Dflash2\\snapshots\\162f0a55c9d0649a91eaf7d4514df15f6c5c95c8",
+   "dir": true,
+   "files": {
+    "LICENSE": {
+     "size": 11539,
+     "fp": "233865af62bb52d7"
+    },
+    "README.md": {
+     "size": 3950,
+     "fp": "326c15966794cc99"
+    },
+    "config.json": {
+     "size": 2072,
+     "fp": "62812584d0cb5a18"
+    },
+    "model.safetensors": {
+     "size": 790326352,
+     "fp": "04aed4e67f4bbb37"
+    }
+   }
+  },
+  "engram": {
+   "path": "~\\.cache\\huggingface\\hub\\models--unsloth--Qwen4-35B-A3B-GGUF\\snapshots\\85a51187d937d87d799be9a10fa30732ee31432c\\engram\\Qwen4-35B-A3B-engram-Q8_0.gguf_file",
+   "size": 21760487616,
+   "fp": "1f798db93b4525da"
+  },
+  "ud": {
+   "path": "~\\.cache\\huggingface\\hub\\models--unsloth--Qwen4-35B-A3B-GGUF\\snapshots\\85a51187d937d87d799be9a10fa30732ee31432c\\UD-Q4_K_XL\\Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+   "size": 24719106144,
+   "fp": "c069c7541f3c0872"
+  }
+ },
+ "started": "2026-12-12T23:06:09",
+ "tags": null,
+ "only": [
+  "seppia.df2.ud.qxhigh-gm"
+ ],
+ "allow_busy": true,
+ "warm_cache": true,
+ "scenarios": [
+  "seppia.df2.ud.qxhigh-gm"
+ ],
+ "note": "xhigh follow-up next to a game; quality only",
+ "finished": "2026-12-12T23:28:19"
+}

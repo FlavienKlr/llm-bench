@@ -413,10 +413,11 @@ def _compile_run(code, d, i, compiler):
 def m_quality(a, P, gp, base):
     # think = "" (default): thinking off, 8K cap. think = "<effort>": thinking on at that reasoning effort, 32K cap,
     # and per prompt the completion tokens (reasoning + answer) and wall seconds per sample are recorded too.
+    # params.cap overrides the cap (e.g. 65536 for effort "xhigh"); answers that used the whole cap count as "capped".
     think = getattr(a, "think", "")
     kw = {"chat_template_kwargs": {"enable_thinking": False}} if not think else \
          {"chat_template_kwargs": {"enable_thinking": True, "reasoning_effort": think}, "reasoning_effort": think}
-    cap = 32768 if think else 8192
+    cap = int(getattr(a, "cap", 0) or (32768 if think else 8192))
     for pi, prompt in enumerate(QPROMPTS):
         d = os.path.join(a.workdir, "qcode", f"p{pi}"); os.makedirs(d, exist_ok=True)
         res = {}; toks = []; walls = []
@@ -424,6 +425,7 @@ def m_quality(a, P, gp, base):
             dt, src, usage = chat_once([{"role": "user", "content": f"[sample {i}]\n" + prompt}], cap, **kw)
             src = re.sub(r"(?s)^.*</think>", "", src)   # in case reasoning comes inline instead of in reasoning_content
             if usage.get("completion_tokens"): toks.append(usage["completion_tokens"])
+            if (usage.get("completion_tokens") or 0) >= cap: res["capped"] = res.get("capped", 0) + 1
             walls.append(dt)
             if src.count("```") == 1: res["truncated"] = res.get("truncated", 0) + 1
             m = re.search(r"```(?:cpp|c\+\+)?\s*\n(.*?)```", src, re.S)
@@ -431,7 +433,7 @@ def m_quality(a, P, gp, base):
             out = _compile_run(code, d, i, a.compiler); res[out] = res.get(out, 0) + 1
             trace("quality", {"prompt": pi, "sample": i}, {"content": src, "n": usage.get("completion_tokens"),
                   "prompt_tokens": usage.get("prompt_tokens"), "wall": dt}, outcome=out)
-        extra = {"think": think, "tokens_mean": round(sum(toks) / len(toks)) if toks else None,
+        extra = {"think": think, "cap": cap, "tokens_mean": round(sum(toks) / len(toks)) if toks else None,
                  "tokens_median": sorted(toks)[len(toks) // 2] if toks else None, "tokens_max": max(toks) if toks else None,
                  "s_mean": round(sum(walls) / len(walls), 1)} if think else {}
         emit({**base, "mode": "quality", "prompt": pi, "n": a.samples, **res, "pass": res.get("pass", 0),

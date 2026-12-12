@@ -1,0 +1,13 @@
+s7.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(61): error C2365: 'IntervalTree::size'ÿ: red‚finitionÿ; la pr‚c‚dente d‚finition ‚tait 'fonction membre'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(49): note: voir la d‚claration de 'IntervalTree::size'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(36): error C3867: 'IntervalTree::size'ÿ: syntaxe non-standardÿ; utilisez '&' pour cr‚er un pointeur vers un membre
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(36): error C2171: l'op‚rateur ®ÿ--ÿ¯ ne peut pas s'appliquer … un op‚rande de type ®ÿsize_t (__cdecl IntervalTree::* )(void) constÿ¯
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(36): error C2105: '--' needs l-value
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(48): error C3867: 'IntervalTree::size'ÿ: syntaxe non-standardÿ; utilisez '&' pour cr‚er un pointeur vers un membre
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(49): error C3867: 'IntervalTree::size'ÿ: syntaxe non-standardÿ; utilisez '&' pour cr‚er un pointeur vers un membre
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(49): error C2440: 'return'ÿ: impossible de convertir de 'size_t (__cdecl IntervalTree::* )(void) const' en 'size_t'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(49): note: Aucun contexte dans lequel cette conversion est possible
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(71): error C3867: 'IntervalTree::size'ÿ: syntaxe non-standardÿ; utilisez '&' pour cr‚er un pointeur vers un membre
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(71): error C2171: l'op‚rateur ®ÿ++ÿ¯ ne peut pas s'appliquer … un op‚rande de type ®ÿsize_t (__cdecl IntervalTree::* )(void) constÿ¯
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(71): error C2105: '++' needs l-value

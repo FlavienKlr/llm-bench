@@ -109,6 +109,17 @@ Runs: 2026-12-09_overnight-import, 2026-12-10_qcode-v2-import, 2026-12-11_0046_n
 | seppia.df2.ud.qcode | 35 | 120 | | |
 | seppia.df2.ud.qthink | 14 | 60 | 12413 | 18.8 |
 
+## Compile-and-run, thinking on at effort xhigh (follow-up, next to a game)
+
+| scenario | runs | passed | of | per task | capped | tokens per answer |
+|:--|--:|--:|--:|:--|--:|--:|
+| seppia.df2.swift.qxhigh-gm | 4 | 20 | 80 | p0: 16/40, p1: 4/40 | 0 | 7230 |
+| seppia.df2.ud.qxhigh-gm | 4 | 23 | 80 | p0: 12/40, p1: 11/40 | 0 | 17696 |
+
+Fisher exact, base vs Swift at xhigh: p = 0.722
+- task p0: p = 0.482
+- task p1: p = 0.083
+
 ## Perplexity
 
 - llama_ppl.iq4xs.ppl: 2.984 (1 run)

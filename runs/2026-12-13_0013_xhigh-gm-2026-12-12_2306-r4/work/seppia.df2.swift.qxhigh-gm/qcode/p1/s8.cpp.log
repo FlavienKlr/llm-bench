@@ -1,0 +1,20 @@
+s8.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(115): error C2228: la partie gauche de '.center' doit avoir un class/struct/union
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(115): note: le type est ®ÿconst IntervalTree::Node *ÿ¯
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(115): note: voulez-vous utiliser '->' … la placeÿ?
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(116): error C2530: 'it'ÿ: les r‚f‚rences doivent ˆtre initialis‚es
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(116): error C3531: 'it'ÿ: un symbole dont le type contient 'auto' doit avoir un initialiseur
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(116): error C2143: erreur de syntaxeÿ: absence de ';' avant ':'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(116): error C2143: erreur de syntaxeÿ: absence de ';' avant ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(117): error C2530: 'it'ÿ: les r‚f‚rences doivent ˆtre initialis‚es
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(117): error C3531: 'it'ÿ: un symbole dont le type contient 'auto' doit avoir un initialiseur
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(117): error C2143: erreur de syntaxeÿ: absence de ';' avant ':'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(117): error C2143: erreur de syntaxeÿ: absence de ';' avant ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(120): error C2530: 'it'ÿ: les r‚f‚rences doivent ˆtre initialis‚es
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(120): error C3531: 'it'ÿ: un symbole dont le type contient 'auto' doit avoir un initialiseur
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(120): error C2143: erreur de syntaxeÿ: absence de ';' avant ':'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(120): error C2143: erreur de syntaxeÿ: absence de ';' avant ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(121): error C2530: 'it'ÿ: les r‚f‚rences doivent ˆtre initialis‚es
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(121): error C3531: 'it'ÿ: un symbole dont le type contient 'auto' doit avoir un initialiseur
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(121): error C2143: erreur de syntaxeÿ: absence de ';' avant ':'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(121): error C2143: erreur de syntaxeÿ: absence de ';' avant ')'

@@ -1,0 +1,24 @@
+s7.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(106): error C2512: 'IntervalTree'ÿ: aucun constructeur par d‚faut appropri‚ disponible
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(17): note: voir la d‚claration de 'IntervalTree'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(115): error C2512: 'IntervalTree'ÿ: aucun constructeur par d‚faut appropri‚ disponible
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(17): note: voir la d‚claration de 'IntervalTree'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(124): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(124): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(124): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(128): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(128): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(128): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(131): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(131): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(131): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(139): error C2512: 'IntervalTree'ÿ: aucun constructeur par d‚faut appropri‚ disponible
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(17): note: voir la d‚claration de 'IntervalTree'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(162): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(162): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(162): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(167): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(167): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(167): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(174): error C2512: 'IntervalTree'ÿ: aucun constructeur par d‚faut appropri‚ disponible
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(17): note: voir la d‚claration de 'IntervalTree'

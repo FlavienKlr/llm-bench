@@ -1,0 +1,11 @@
+s3.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s3.cpp(63): warning C4346: 'std::list<std::pair<_Ty1,_Ty2>,std::allocator<std::pair<_Ty1,_Ty2>>>::iterator'ÿ: le nom d‚pendant n'est pas un type
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s3.cpp(63): note: pr‚fixer l'identifiant qualifi‚ par ®ÿtypenameÿ¯ pour indiquer un type
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s3.cpp(63): note: le contexte d'instanciation du modŠle (le plus ancien) est
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s3.cpp(14): note: lors de la compilation du modŠle de classe 'LRUCache'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s3.cpp(63): error C2923: std::unordered_map' : 'std::list<std::pair<_Ty1,_Ty2>,std::allocator<std::pair<_Ty1,_Ty2>>>::iterator' n'est pas un argument de type modŠle valide pour le paramŠtre '_Ty'.
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s3.cpp(63): note: voir la d‚claration de 'std::list<std::pair<_Ty1,_Ty2>,std::allocator<std::pair<_Ty1,_Ty2>>>::iterator'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s3.cpp(63): error C2976: 'std::unordered_map'ÿ: nombre d'arguments modŠle insuffisant
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(58): note: voir la d‚claration de 'std::unordered_map'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p0\s3.cpp(63): error C2955: 'std::unordered_map'ÿ: l'utilisation de classe modŠle requiert une liste d'arguments modŠle
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(58): note: voir la d‚claration de 'std::unordered_map'

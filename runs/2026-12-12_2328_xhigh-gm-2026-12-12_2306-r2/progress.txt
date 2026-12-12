@@ -1,0 +1,6 @@
+START 23:28:20 1 scenarios ~40 min
+[1/1] 23:28:24 seppia.df2.ud.qxhigh-gm  BUSY (4692 MiB used, 10% util (median of 9), 46.2 GB RAM free)
+DONE 23:45:21
+START 23:45:21 1 scenarios ~25 min
+[1/1] 23:45:26 seppia.df2.swift.qxhigh-gm  BUSY (5135 MiB used, 2% util (median of 9), 46.0 GB RAM free)
+DONE 23:52:12

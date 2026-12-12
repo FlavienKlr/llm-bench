@@ -67,7 +67,9 @@ as generated tokens for `ttft` and `tg_tps`, and in `agent` mode only the answer
 
 Decided before running, applied automatically:
 
-- `busy`: the idle guard failed (`--allow-busy`). Dropped from pooled numbers.
+- `busy`: the idle guard failed (`--allow-busy`). Dropped from pooled numbers. Exception: pass counts of
+  `quality` runs, since a busy GPU changes how fast answers come, not which ones pass; they are reported
+  separately and labelled (e.g. the `xhigh-gm` runs in `reports/r002.py`).
 - `spill`: Windows' shared GPU memory counter grew by more than 256 MiB while the server ran: VRAM overflowed
   into system RAM, which WDDM does silently. Dropped. Peak VRAM within 512 MiB of the card's total is recorded
   as `vram_near_full`, a warning only. Without the counter (Linux), `vram_near_full` is the spill signal.

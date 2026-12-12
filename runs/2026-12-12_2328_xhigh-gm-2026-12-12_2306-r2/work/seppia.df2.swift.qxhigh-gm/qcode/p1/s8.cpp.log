@@ -1,0 +1,37 @@
+s8.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(98): error C2065: 'Vec'ÿ: identificateur non d‚clar‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(98): error C2146: erreur de syntaxeÿ: absence de ')' avant l'identificateur 'v'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(98): error C2143: erreur de syntaxeÿ: absence de ';' avant '{'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(98): error C2447: '{'ÿ: en-tˆte de fonction manquant (liste formelle … l'ancien formatÿ?)
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(99): error C4430: sp‚cificateur de type manquant - int est pris en compte par d‚faut. Remarqueÿ: C++ ne prend pas en charge int par d‚faut
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(99): error C2146: erreur de syntaxeÿ: absence de ';' avant l'identificateur 'brute'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(99): error C2059: erreur de syntaxeÿ: 'const'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(99): error C2143: erreur de syntaxeÿ: absence de ';' avant '{'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(99): error C2447: '{'ÿ: en-tˆte de fonction manquant (liste formelle … l'ancien formatÿ?)
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(122): error C2146: erreur de syntaxeÿ: absence de ';' avant l'identificateur 'got'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(122): error C2065: 'got'ÿ: identificateur non d‚clar‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(122): error C2064: le terme ne correspond pas … une fonction qui prend 1 arguments
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(123): error C2065: 'got'ÿ: identificateur non d‚clar‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(123): error C3861: 'brute'ÿ: identificateur introuvable
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(137): error C2146: erreur de syntaxeÿ: absence de ';' avant l'identificateur 'q'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(137): error C2065: 'q'ÿ: identificateur non d‚clar‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(138): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(138): error C2065: 'q'ÿ: identificateur non d‚clar‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(138): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(138): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(139): error C2065: 'q'ÿ: identificateur non d‚clar‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(140): error C2065: 'q'ÿ: identificateur non d‚clar‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(141): error C2065: 'q'ÿ: identificateur non d‚clar‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(142): error C2065: 'q'ÿ: identificateur non d‚clar‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(142): error C2064: le terme ne correspond pas … une fonction qui prend 1 arguments
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(143): error C2065: 'q'ÿ: identificateur non d‚clar‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(144): error C2065: 'q'ÿ: identificateur non d‚clar‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(144): error C2064: le terme ne correspond pas … une fonction qui prend 1 arguments
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(145): error C2065: 'q'ÿ: identificateur non d‚clar‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(146): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(146): error C2065: 'q'ÿ: identificateur non d‚clar‚
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(146): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(146): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(151): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(151): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s8.cpp(151): error C2059: erreur de syntaxeÿ: ';'

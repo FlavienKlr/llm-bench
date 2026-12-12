@@ -1,0 +1,13 @@
+s7.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(87): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(87): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(87): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(94): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(94): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(94): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(95): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(95): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(95): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(104): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(104): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2352_xhigh-gm-2026-12-12_2306-r3\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s7.cpp(104): error C2059: erreur de syntaxeÿ: ';'

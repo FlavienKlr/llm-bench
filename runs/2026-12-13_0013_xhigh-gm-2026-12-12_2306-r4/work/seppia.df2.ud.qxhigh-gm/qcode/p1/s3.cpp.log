@@ -1,0 +1,10 @@
+s3.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s3.cpp(127): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s3.cpp(127): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s3.cpp(127): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s3.cpp(137): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s3.cpp(137): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s3.cpp(137): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s3.cpp(138): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s3.cpp(138): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-13_0013_xhigh-gm-2026-12-12_2306-r4\work\seppia.df2.ud.qxhigh-gm\qcode\p1\s3.cpp(138): error C2059: erreur de syntaxeÿ: ';'

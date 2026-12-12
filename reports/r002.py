@@ -111,6 +111,30 @@ def main():
         sec = [x for k, per in d.items() if k.startswith("s per answer") for v in per.values() for x in v]
         L.append(f"| {s} | {passed:.0f} | {n} | {statistics.mean(tok):.0f} | {statistics.mean(sec):.1f} |" if tok and sec else f"| {s} | {passed:.0f} | {n} | | |")
 
+    # Follow-up (2026-12-13): Swift vs base at effort "xhigh", run next to a game (--allow-busy). Pass rates don't depend
+    # on speed, so busy quality records count here (METHODOLOGY.md section 4); their seconds per answer don't.
+    import glob, math
+    def fisher(a, n1, b, n2):
+        K, N = a + b, n1 + n2; p = lambda x: math.comb(n1, x) * math.comb(n2, K - x) / math.comb(N, K)
+        return sum(p(x) for x in range(max(0, K - n2), min(K, n1) + 1) if p(x) <= p(a) * (1 + 1e-9))
+    X = {}
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "runs", "*xhigh-gm*", "results.jsonl"))):
+        for line in open(f, encoding="utf-8"):
+            r = json.loads(line)
+            if r.get("mode") != "quality" or r.get("error"): continue
+            x = X.setdefault(r["scenario"], {"pass": 0, "n": 0, "capped": 0, "tok": [], "runs": set(), "per": {}})
+            x["pass"] += r["pass"]; x["n"] += r["n"]; x["capped"] += r.get("capped", 0); x["tok"].append(r["tokens_mean"]); x["runs"].add(r["run"])
+            pp = x["per"].setdefault(r["prompt"], [0, 0]); pp[0] += r["pass"]; pp[1] += r["n"]
+    if X:
+        L += ["", "## Compile-and-run, thinking on at effort xhigh (follow-up, next to a game)", "", "| scenario | runs | passed | of | per task | capped | tokens per answer |", "|:--|--:|--:|--:|:--|--:|--:|"]
+        for s, x in sorted(X.items()):
+            L.append(f"| {s} | {len(x['runs'])} | {x['pass']} | {x['n']} | " + ", ".join(f"p{k}: {v[0]}/{v[1]}" for k, v in sorted(x['per'].items())) + f" | {x['capped']} | {statistics.mean(x['tok']):.0f} |")
+        b, w = X.get("seppia.df2.ud.qxhigh-gm"), X.get("seppia.df2.swift.qxhigh-gm")
+        if b and w:
+            L += ["", f"Fisher exact, base vs Swift at xhigh: p = {fisher(b['pass'], b['n'], w['pass'], w['n']):.3f}"]
+            for k in sorted(b["per"]):
+                L += [f"- task p{k}: p = {fisher(b['per'][k][0], b['per'][k][1], w['per'][k][0], w['per'][k][1]):.3f}"]
+
     L += ["", "## Perplexity", ""] + [f"- {s}: {cell(out, s, 'ppl', 3)}" for s in sorted(out) if s.endswith(".ppl")]
 
     L += ["", "## Exclusions applied", ""]

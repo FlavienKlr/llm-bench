@@ -1,0 +1,13 @@
+s1.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s1.cpp(95): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s1.cpp(95): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s1.cpp(95): error C2143: erreur de syntaxeÿ: absence de ')' avant ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s1.cpp(95): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s1.cpp(98): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s1.cpp(98): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s1.cpp(98): error C2143: erreur de syntaxeÿ: absence de ')' avant ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s1.cpp(98): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s1.cpp(100): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s1.cpp(100): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s1.cpp(100): error C2143: erreur de syntaxeÿ: absence de ')' avant ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2306_xhigh-gm-2026-12-12_2306-r1\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s1.cpp(100): error C2059: erreur de syntaxeÿ: ';'

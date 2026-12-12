@@ -1,0 +1,145 @@
+s9.cpp
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(85): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(85): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(85): error C2440: '<function-style-cast>'ÿ: impossible de convertir de 'initializer list' en 'main::IV'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(85): note: 'std::pair<int,int>::pair'ÿ: aucune fonction surcharg‚e n'a pu convertir tous les types d'arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(291): note: est peut-ˆtre 'std::pair<int,int>::pair(std::pair<int,int> &&)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(85): note: 'std::pair<int,int>::pair(std::pair<int,int> &&)'ÿ: impossible de convertir l'argument 1 de 'int' en 'std::pair<int,int> &&'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(85): note: Raisonÿ: impossible de convertir de 'int' en 'std::pair<int,int>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(290): note: ou       'std::pair<int,int>::pair(const std::pair<int,int> &)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(85): note: 'std::pair<int,int>::pair(const std::pair<int,int> &)'ÿ: impossible de convertir l'argument 1 de 'int' en 'const std::pair<int,int> &'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(85): note: Raisonÿ: impossible de convertir de 'int' en 'const std::pair<int,int>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: ou       'std::pair<int,int>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<int,int>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<int,int>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<int,int>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<int,int>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<int,int>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=int,
+            _Ty2=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<int,int>::pair(void) noexcept(<expr>)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(85): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(85): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(88): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(88): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(88): error C2440: '<function-style-cast>'ÿ: impossible de convertir de 'initializer list' en 'main::IV'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(88): note: 'std::pair<int,int>::pair'ÿ: aucune fonction surcharg‚e n'a pu convertir tous les types d'arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(291): note: est peut-ˆtre 'std::pair<int,int>::pair(std::pair<int,int> &&)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(88): note: 'std::pair<int,int>::pair(std::pair<int,int> &&)'ÿ: impossible de convertir l'argument 1 de 'int' en 'std::pair<int,int> &&'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(88): note: Raisonÿ: impossible de convertir de 'int' en 'std::pair<int,int>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(290): note: ou       'std::pair<int,int>::pair(const std::pair<int,int> &)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(88): note: 'std::pair<int,int>::pair(const std::pair<int,int> &)'ÿ: impossible de convertir l'argument 1 de 'int' en 'const std::pair<int,int> &'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(88): note: Raisonÿ: impossible de convertir de 'int' en 'const std::pair<int,int>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: ou       'std::pair<int,int>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<int,int>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<int,int>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<int,int>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<int,int>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<int,int>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=int,
+            _Ty2=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<int,int>::pair(void) noexcept(<expr>)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(88): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(88): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(97): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(97): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(97): error C2440: '<function-style-cast>'ÿ: impossible de convertir de 'initializer list' en 'main::IV'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(97): note: 'std::pair<int,int>::pair'ÿ: aucune fonction surcharg‚e n'a pu convertir tous les types d'arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(291): note: est peut-ˆtre 'std::pair<int,int>::pair(std::pair<int,int> &&)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(97): note: 'std::pair<int,int>::pair(std::pair<int,int> &&)'ÿ: impossible de convertir l'argument 1 de 'int' en 'std::pair<int,int> &&'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(97): note: Raisonÿ: impossible de convertir de 'int' en 'std::pair<int,int>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(290): note: ou       'std::pair<int,int>::pair(const std::pair<int,int> &)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(97): note: 'std::pair<int,int>::pair(const std::pair<int,int> &)'ÿ: impossible de convertir l'argument 1 de 'int' en 'const std::pair<int,int> &'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(97): note: Raisonÿ: impossible de convertir de 'int' en 'const std::pair<int,int>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: ou       'std::pair<int,int>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<int,int>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<int,int>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<int,int>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<int,int>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<int,int>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=int,
+            _Ty2=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<int,int>::pair(void) noexcept(<expr>)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(97): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(97): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(101): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(101): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(101): error C2440: '<function-style-cast>'ÿ: impossible de convertir de 'initializer list' en 'main::IV'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(101): note: 'std::pair<int,int>::pair'ÿ: aucune fonction surcharg‚e n'a pu convertir tous les types d'arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(291): note: est peut-ˆtre 'std::pair<int,int>::pair(std::pair<int,int> &&)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(101): note: 'std::pair<int,int>::pair(std::pair<int,int> &&)'ÿ: impossible de convertir l'argument 1 de 'int' en 'std::pair<int,int> &&'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(101): note: Raisonÿ: impossible de convertir de 'int' en 'std::pair<int,int>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(290): note: ou       'std::pair<int,int>::pair(const std::pair<int,int> &)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(101): note: 'std::pair<int,int>::pair(const std::pair<int,int> &)'ÿ: impossible de convertir l'argument 1 de 'int' en 'const std::pair<int,int> &'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(101): note: Raisonÿ: impossible de convertir de 'int' en 'const std::pair<int,int>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: ou       'std::pair<int,int>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<int,int>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<int,int>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<int,int>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<int,int>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<int,int>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=int,
+            _Ty2=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<int,int>::pair(void) noexcept(<expr>)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(101): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(101): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(105): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(105): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(105): error C2440: '<function-style-cast>'ÿ: impossible de convertir de 'initializer list' en 'main::IV'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(105): note: 'std::pair<int,int>::pair'ÿ: aucune fonction surcharg‚e n'a pu convertir tous les types d'arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(291): note: est peut-ˆtre 'std::pair<int,int>::pair(std::pair<int,int> &&)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(105): note: 'std::pair<int,int>::pair(std::pair<int,int> &&)'ÿ: impossible de convertir l'argument 1 de 'int' en 'std::pair<int,int> &&'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(105): note: Raisonÿ: impossible de convertir de 'int' en 'std::pair<int,int>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(290): note: ou       'std::pair<int,int>::pair(const std::pair<int,int> &)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(105): note: 'std::pair<int,int>::pair(const std::pair<int,int> &)'ÿ: impossible de convertir l'argument 1 de 'int' en 'const std::pair<int,int> &'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(105): note: Raisonÿ: impossible de convertir de 'int' en 'const std::pair<int,int>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: ou       'std::pair<int,int>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<int,int>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<int,int>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<int,int>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<int,int>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<int,int>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=int,
+            _Ty2=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<int,int>::pair(void) noexcept(<expr>)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(105): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(105): error C2059: erreur de syntaxeÿ: ';'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(116): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(116): error C3329: erreur de syntaxeÿ: '}' attendu, et non ')'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(116): error C2440: '<function-style-cast>'ÿ: impossible de convertir de 'initializer list' en 'main::IV'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(116): note: 'std::pair<int,int>::pair'ÿ: aucune fonction surcharg‚e n'a pu convertir tous les types d'arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(291): note: est peut-ˆtre 'std::pair<int,int>::pair(std::pair<int,int> &&)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(116): note: 'std::pair<int,int>::pair(std::pair<int,int> &&)'ÿ: impossible de convertir l'argument 1 de 'int' en 'std::pair<int,int> &&'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(116): note: Raisonÿ: impossible de convertir de 'int' en 'std::pair<int,int>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(290): note: ou       'std::pair<int,int>::pair(const std::pair<int,int> &)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(116): note: 'std::pair<int,int>::pair(const std::pair<int,int> &)'ÿ: impossible de convertir l'argument 1 de 'int' en 'const std::pair<int,int> &'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(116): note: Raisonÿ: impossible de convertir de 'int' en 'const std::pair<int,int>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: ou       'std::pair<int,int>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<int,int>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<int,int>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<int,int>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<int,int>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<int,int>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=int,
+            _Ty2=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<int,int>::pair(void) noexcept(<expr>)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(116): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_2328_xhigh-gm-2026-12-12_2306-r2\work\seppia.df2.swift.qxhigh-gm\qcode\p1\s9.cpp(116): error C2059: erreur de syntaxeÿ: ';'
