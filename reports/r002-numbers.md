@@ -119,6 +119,8 @@ Runs: 2026-12-09_overnight-import, 2026-12-10_qcode-v2-import, 2026-12-11_0046_n
 Fisher exact, base vs Swift at xhigh: p = 0.722
 - task p0: p = 0.482
 - task p1: p = 0.083
+- seppia.df2.ud.qthink high 14/60 (23%) -> xhigh 23/80 (29%): p = 0.562
+- seppia.df2.swift.qthink high 4/60 (7%) -> xhigh 20/80 (25%): p = 0.006
 
 ## Perplexity
 

@@ -134,6 +134,17 @@ def main():
             L += ["", f"Fisher exact, base vs Swift at xhigh: p = {fisher(b['pass'], b['n'], w['pass'], w['n']):.3f}"]
             for k in sorted(b["per"]):
                 L += [f"- task p{k}: p = {fisher(b['per'][k][0], b['per'][k][1], w['per'][k][0], w['per'][k][1]):.3f}"]
+            # Same engine at both efforts: seppia .qthink (effort high) against .qxhigh-gm
+            def passed(s):
+                d = out.get(s, {}); ps = n = 0
+                for k, per in d.items():
+                    if k.startswith("code passes of "):
+                        vals = [x for v in per.values() for x in v]; ps += sum(vals); n += int(k.split("of ")[1].split(" ")[0]) * len(vals)
+                return int(ps), n
+            for hi, xh in (("seppia.df2.ud.qthink", b), ("seppia.df2.swift.qthink", w)):
+                ph, nh = passed(hi)
+                if nh:
+                    L += [f"- {hi} high {ph}/{nh} ({100 * ph / nh:.0f}%) -> xhigh {xh['pass']}/{xh['n']} ({100 * xh['pass'] / xh['n']:.0f}%): p = {fisher(ph, nh, xh['pass'], xh['n']):.3f}"]
 
     L += ["", "## Perplexity", ""] + [f"- {s}: {cell(out, s, 'ppl', 3)}" for s in sorted(out) if s.endswith(".ppl")]
 
