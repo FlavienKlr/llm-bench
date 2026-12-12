@@ -1,0 +1,5 @@
+s8.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s8.cpp(63): error C2440: '=' : impossible de convertir de 'bool' en 'IntervalTree::Node *'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s8.cpp(63): note: La conversion d'un type intégral en un type pointeur nécessite un reinterpret_cast, un cast de style C ou un cast de style fonction entre parenthèses.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s8.cpp(65): error C2440: '=' : impossible de convertir de 'bool' en 'IntervalTree::Node *'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s8.cpp(65): note: La conversion d'un type intégral en un type pointeur nécessite un reinterpret_cast, un cast de style C ou un cast de style fonction entre parenthèses.

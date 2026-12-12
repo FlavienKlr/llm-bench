@@ -1,0 +1,3 @@
+s1.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s1.cpp(84): error C2039: 'minBound' n'est pas membre de 'Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s1.cpp(11): note: voir la déclaration de 'Node'

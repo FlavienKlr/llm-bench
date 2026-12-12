@@ -1,0 +1,14 @@
+s2.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s2.cpp(94): error C2664: 'bool LruCache<int,int>::get(const K &,V &)' : impossible de convertir l'argument 2 de 'std::string' en 'V &'
+        with
+        [
+            K=int,
+            V=int
+        ]
+        and
+        [
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s2.cpp(94): note: Une référence non const peut uniquement être liée à lvalue
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s2.cpp(20): note: voir la déclaration de 'LruCache<int,int>::get'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s2.cpp(94): note: lors de la tentative de mise en correspondance de la liste des arguments '(int, std::string)'

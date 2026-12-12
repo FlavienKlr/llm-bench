@@ -1,0 +1,123 @@
+s4.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(40): error C2039: 'hi' n'est pas membre de 'IntervalTree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(10): note: voir la déclaration de 'IntervalTree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): error C2679: '=' binaire : aucun opérateur trouvé qui accepte un opérande de partie droite de type 'int' (ou il n'existe pas de conversion acceptable)
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(1547): note: est peut-être 'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(std::initializer_list<_Ty>)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: 'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(std::initializer_list<_Ty>)' : impossible de convertir l'argument 2 de 'int' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: 'std::initializer_list<_Ty>::initializer_list' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+        with
+        [
+            _Ty=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\initializer_list(65): note: est peut-être 'std::initializer_list<_Ty>::initializer_list(std::initializer_list<_Ty> &&)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: 'std::initializer_list<_Ty>::initializer_list(std::initializer_list<_Ty> &&)' : impossible de convertir l'argument 1 de 'int' en 'std::initializer_list<_Ty> &&'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: Raison : impossible de convertir de 'int' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\initializer_list(65): note: ou       'std::initializer_list<_Ty>::initializer_list(const std::initializer_list<_Ty> &)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: 'std::initializer_list<_Ty>::initializer_list(const std::initializer_list<_Ty> &)' : impossible de convertir l'argument 1 de 'int' en 'const std::initializer_list<_Ty> &'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: Raison : impossible de convertir de 'int' en 'const std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(1526): note: ou       'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(const std::vector<int,std::allocator<int>> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: 'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(const std::vector<int,std::allocator<int>> &)' : impossible de convertir l'argument 2 de 'int' en 'const std::vector<int,std::allocator<int>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: Raison : impossible de convertir de 'int' en 'const std::vector<int,std::allocator<int>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: Le constructeur pour class 'std::vector<int,std::allocator<int>>' est déclaré 'explicit'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(800): note: ou       'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(std::vector<int,std::allocator<int>> &&) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: 'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(std::vector<int,std::allocator<int>> &&) noexcept(<expr>)' : impossible de convertir l'argument 2 de 'int' en 'std::vector<int,std::allocator<int>> &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: Raison : impossible de convertir de 'int' en 'std::vector<int,std::allocator<int>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: Le constructeur pour class 'std::vector<int,std::allocator<int>>' est déclaré 'explicit'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(49): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::vector<int,std::allocator<int>>, int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): error C2679: '=' binaire : aucun opérateur trouvé qui accepte un opérande de partie droite de type 'int' (ou il n'existe pas de conversion acceptable)
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(1547): note: est peut-être 'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(std::initializer_list<_Ty>)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: 'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(std::initializer_list<_Ty>)' : impossible de convertir l'argument 2 de 'int' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: 'std::initializer_list<_Ty>::initializer_list' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+        with
+        [
+            _Ty=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\initializer_list(65): note: est peut-être 'std::initializer_list<_Ty>::initializer_list(std::initializer_list<_Ty> &&)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: 'std::initializer_list<_Ty>::initializer_list(std::initializer_list<_Ty> &&)' : impossible de convertir l'argument 1 de 'int' en 'std::initializer_list<_Ty> &&'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: Raison : impossible de convertir de 'int' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\initializer_list(65): note: ou       'std::initializer_list<_Ty>::initializer_list(const std::initializer_list<_Ty> &)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: 'std::initializer_list<_Ty>::initializer_list(const std::initializer_list<_Ty> &)' : impossible de convertir l'argument 1 de 'int' en 'const std::initializer_list<_Ty> &'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: Raison : impossible de convertir de 'int' en 'const std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(1526): note: ou       'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(const std::vector<int,std::allocator<int>> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: 'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(const std::vector<int,std::allocator<int>> &)' : impossible de convertir l'argument 2 de 'int' en 'const std::vector<int,std::allocator<int>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: Raison : impossible de convertir de 'int' en 'const std::vector<int,std::allocator<int>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: Le constructeur pour class 'std::vector<int,std::allocator<int>>' est déclaré 'explicit'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(800): note: ou       'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(std::vector<int,std::allocator<int>> &&) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: 'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(std::vector<int,std::allocator<int>> &&) noexcept(<expr>)' : impossible de convertir l'argument 2 de 'int' en 'std::vector<int,std::allocator<int>> &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: Raison : impossible de convertir de 'int' en 'std::vector<int,std::allocator<int>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: Le constructeur pour class 'std::vector<int,std::allocator<int>>' est déclaré 'explicit'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(50): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::vector<int,std::allocator<int>>, int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(178): error C2011: 'IntervalTree' : redéfinition du type 'struct'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(9): note: voir la déclaration de 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(273): error C2661: 'std::vector<ITree::N,std::allocator<ITree::N>>::push_back' : aucune fonction surchargée ne nécessite 0 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s4.cpp(273): note: lors de la tentative de mise en correspondance de la liste des arguments '()'

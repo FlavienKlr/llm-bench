@@ -1,0 +1,4 @@
+s0.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qthink\qcode\p1\s0.cpp(109): error C2039: 'Interval' n'est pas membre de 'itree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qthink\qcode\p1\s0.cpp(25): note: voir la déclaration de 'itree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qthink\qcode\p1\s0.cpp(109): error C2873: 'Interval' : un symbole ne peut pas être utilisé dans une déclaration using

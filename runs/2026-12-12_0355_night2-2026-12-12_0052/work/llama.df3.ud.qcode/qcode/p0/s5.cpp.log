@@ -1,0 +1,64 @@
+s5.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(68): error C2039: 'mutable_shared_mutex_placeholder_' n'est pas membre de 'std'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(23): note: voir la déclaration de 'std'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(68): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(10): note: lors de la compilation du modèle de classe 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(68): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(15): error C3861: 'mutex_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(16): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(17): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(22): error C3861: 'mutex_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(23): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(24): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(26): error C3861: 'list_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(27): error C3861: 'list_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(28): error C3861: 'list_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(15): error C2065: 'mutex_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(16): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(17): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(22): error C2065: 'mutex_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(23): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(24): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(26): error C2065: 'list_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(27): error C2065: 'list_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(28): error C2065: 'list_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(33): error C3861: 'mutex_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(34): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(35): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(37): error C3861: 'list_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(39): error C3861: 'list_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(40): error C3861: 'list_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(43): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(45): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(45): error C3861: 'list_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(46): error C3861: 'list_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(48): error C3861: 'list_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(49): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(49): error C3861: 'list_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(33): error C2065: 'mutex_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(34): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(35): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(37): error C2065: 'list_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(39): error C2065: 'list_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(40): error C2065: 'list_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(43): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(45): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(45): error C2065: 'list_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(46): error C2065: 'list_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(48): error C2065: 'list_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(49): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(49): error C2065: 'list_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(53): error C3861: 'mutex_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(54): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(55): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(56): error C3861: 'list_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(57): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(53): error C2065: 'mutex_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(54): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(55): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(56): error C2065: 'list_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(57): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(62): error C3861: 'mutex_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(63): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(62): error C2065: 'mutex_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s5.cpp(63): error C2065: 'map_' : identificateur non déclaré

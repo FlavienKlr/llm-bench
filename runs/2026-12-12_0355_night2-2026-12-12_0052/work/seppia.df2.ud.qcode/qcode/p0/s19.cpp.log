@@ -1,0 +1,14 @@
+s19.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s19.cpp(124): error C2664: 'bool LRUCache<int,int>::get(const K &,V &)' : impossible de convertir l'argument 2 de 'main::<lambda_1>' en 'V &'
+        with
+        [
+            K=int,
+            V=int
+        ]
+        and
+        [
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s19.cpp(124): note: Une référence non const peut uniquement être liée à lvalue
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s19.cpp(31): note: voir la déclaration de 'LRUCache<int,int>::get'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s19.cpp(124): note: lors de la tentative de mise en correspondance de la liste des arguments '(int, main::<lambda_1>)'

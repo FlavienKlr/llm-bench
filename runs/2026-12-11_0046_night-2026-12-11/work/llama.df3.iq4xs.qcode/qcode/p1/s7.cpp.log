@@ -1,0 +1,5 @@
+s7.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s7.cpp(94): error C2065: 'r' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s7.cpp(95): error C2065: 'r' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s7.cpp(104): error C2065: 'r' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s7.cpp(105): error C2065: 'r' : identificateur non déclaré

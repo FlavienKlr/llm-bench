@@ -1,0 +1,28 @@
+s7.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(85): warning C4346: 'iterator' : le nom dépendant n'est pas un type
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(85): note: préfixer l’identifiant qualifié par « typename » pour indiquer un type
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(85): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(16): note: lors de la compilation du modèle de classe 'lru::Cache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(85): error C2061: erreur de syntaxe : identificateur 'iterator'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(90): error C2065: 'Iter' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(90): error C2923: std::unordered_map' : 'Iter' n'est pas un argument de type modèle valide pour le paramètre '_Ty'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(90): note: voir la déclaration de 'Iter'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(90): error C2976: 'std::unordered_map' : nombre d'arguments modèle insuffisant
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(58): note: voir la déclaration de 'std::unordered_map'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(90): error C2955: 'std::unordered_map' : l'utilisation de classe modèle requiert une liste d'arguments modèle
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(58): note: voir la déclaration de 'std::unordered_map'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(105): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(105): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(105): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(111): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(111): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(111): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(123): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(123): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(123): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(140): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(140): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(140): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(142): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(142): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p0\s7.cpp(142): error C2059: erreur de syntaxe : ';'

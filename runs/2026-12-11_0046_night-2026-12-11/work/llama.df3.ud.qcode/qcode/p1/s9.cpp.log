@@ -1,0 +1,32 @@
+s9.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s9.cpp(116): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s9.cpp(123): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s9.cpp(130): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s9.cpp(144): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s9.cpp(144): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s9.cpp(144): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s9.cpp(144): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s9.cpp(151): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s9.cpp(151): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s9.cpp(151): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s9.cpp(151): error C2059: erreur de syntaxe : ';'

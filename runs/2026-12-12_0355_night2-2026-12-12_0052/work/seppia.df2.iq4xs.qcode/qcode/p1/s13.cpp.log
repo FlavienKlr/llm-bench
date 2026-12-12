@@ -1,0 +1,6 @@
+s13.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s13.cpp(44): error C3861: 'insert_helper' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s13.cpp(46): error C3861: 'insert_helper' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s13.cpp(104): error C2660: '`anonymous-namespace'::IntervalTree::erase' : la fonction ne prend pas 3 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s13.cpp(104): note: voir la déclaration de '`anonymous-namespace'::IntervalTree::erase'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s13.cpp(104): note: lors de la tentative de mise en correspondance de la liste des arguments '(`anonymous-namespace'::ITNode *, int, int)'

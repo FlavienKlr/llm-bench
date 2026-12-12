@@ -1,0 +1,13 @@
+s12.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s12.cpp(160): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s12.cpp(160): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s12.cpp(160): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s12.cpp(200): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s12.cpp(200): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s12.cpp(200): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s12.cpp(208): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s12.cpp(208): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s12.cpp(208): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s12.cpp(231): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s12.cpp(231): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s12.cpp(231): error C2059: erreur de syntaxe : ';'

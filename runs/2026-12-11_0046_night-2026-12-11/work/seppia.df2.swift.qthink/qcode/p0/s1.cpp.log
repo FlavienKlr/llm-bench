@@ -1,0 +1,95 @@
+s1.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s1.cpp(39): error C2039: 'l' n'est pas membre de 'std::list<std::pair<Key,Value>,std::allocator<std::pair<Key,Value>>>'
+        with
+        [
+            Key=long,
+            Value=long
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(769): note: voir la déclaration de 'std::list<std::pair<Key,Value>,std::allocator<std::pair<Key,Value>>>'
+        with
+        [
+            Key=long,
+            Value=long
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s1.cpp(39): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s1.cpp(143): note: voir la référence à l'instanciation classe modèle 'LRUCache<long,long>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s1.cpp(35): note: pendant la compilation de la fonction membre classe modèle 'void LRUCache<long,long>::put(const Key &,const Value &)'
+        with
+        [
+            Key=long,
+            Value=long
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s1.cpp(152): note: voir la première référence à « LRUCache<long,long>::put » dans « testConcurrentAccess::<lambda_1>::operator () »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s1.cpp(39): error C2665: 'std::list<std::pair<Key,Value>,std::allocator<std::pair<Key,Value>>>::splice' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+        with
+        [
+            Key=long,
+            Value=long
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(1541): note: est peut-être 'void std::list<std::pair<Key,Value>,std::allocator<std::pair<Key,Value>>>::splice(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,std::list<_Ty,std::allocator<_Ty>> &&)'
+        with
+        [
+            Key=long,
+            Value=long,
+            _Ty=std::pair<long,long>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s1.cpp(39): note: 'void std::list<std::pair<Key,Value>,std::allocator<std::pair<Key,Value>>>::splice(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,std::list<_Ty,std::allocator<_Ty>> &&)' : impossible de convertir l'argument 2 de '_Ty2' en 'std::list<std::pair<Key,Value>,std::allocator<std::pair<Key,Value>>> &&'
+        with
+        [
+            Key=long,
+            Value=long,
+            _Ty=std::pair<long,long>
+        ]
+        and
+        [
+            _Ty2=std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<long,long>>>>
+        ]
+        and
+        [
+            Key=long,
+            Value=long
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s1.cpp(39): note: Raison : impossible de convertir de '_Ty2' en 'std::list<std::pair<Key,Value>,std::allocator<std::pair<Key,Value>>>'
+        with
+        [
+            _Ty2=std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<long,long>>>>
+        ]
+        and
+        [
+            Key=long,
+            Value=long
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s1.cpp(39): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(1530): note: ou       'void std::list<std::pair<Key,Value>,std::allocator<std::pair<Key,Value>>>::splice(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,std::list<_Ty,std::allocator<_Ty>> &)'
+        with
+        [
+            Key=long,
+            Value=long,
+            _Ty=std::pair<long,long>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s1.cpp(39): note: 'void std::list<std::pair<Key,Value>,std::allocator<std::pair<Key,Value>>>::splice(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,std::list<_Ty,std::allocator<_Ty>> &)' : impossible de convertir l'argument 2 de '_Ty2' en 'std::list<std::pair<Key,Value>,std::allocator<std::pair<Key,Value>>> &'
+        with
+        [
+            Key=long,
+            Value=long,
+            _Ty=std::pair<long,long>
+        ]
+        and
+        [
+            _Ty2=std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<long,long>>>>
+        ]
+        and
+        [
+            Key=long,
+            Value=long
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s1.cpp(39): note: Une référence non const peut uniquement être liée à lvalue
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s1.cpp(39): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>, _Ty2)'
+        with
+        [
+            _Ty=std::pair<long,long>
+        ]
+        and
+        [
+            _Ty2=std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<long,long>>>>
+        ]

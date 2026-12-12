@@ -1,0 +1,70 @@
+s13.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(48): error C2228: la partie gauche de '.resize' doit avoir un class/struct/union
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(48): note: le type est « long »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(52): error C2109: un indice requiert un type tableau ou pointeur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): error C2679: '=' binaire : aucun opérateur trouvé qui accepte un opérande de partie droite de type 'long' (ou il n'existe pas de conversion acceptable)
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(1547): note: est peut-être 'std::vector<long,std::allocator<long>> &std::vector<long,std::allocator<long>>::operator =(std::initializer_list<_Ty>)'
+        with
+        [
+            _Ty=long
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: 'std::vector<long,std::allocator<long>> &std::vector<long,std::allocator<long>>::operator =(std::initializer_list<_Ty>)' : impossible de convertir l'argument 2 de 'long' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=long
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: 'std::initializer_list<_Ty>::initializer_list' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+        with
+        [
+            _Ty=long
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\initializer_list(65): note: est peut-être 'std::initializer_list<_Ty>::initializer_list(std::initializer_list<_Ty> &&)'
+        with
+        [
+            _Ty=long
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: 'std::initializer_list<_Ty>::initializer_list(std::initializer_list<_Ty> &&)' : impossible de convertir l'argument 1 de 'long' en 'std::initializer_list<_Ty> &&'
+        with
+        [
+            _Ty=long
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: Raison : impossible de convertir de 'long' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=long
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\initializer_list(65): note: ou       'std::initializer_list<_Ty>::initializer_list(const std::initializer_list<_Ty> &)'
+        with
+        [
+            _Ty=long
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: 'std::initializer_list<_Ty>::initializer_list(const std::initializer_list<_Ty> &)' : impossible de convertir l'argument 1 de 'long' en 'const std::initializer_list<_Ty> &'
+        with
+        [
+            _Ty=long
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: Raison : impossible de convertir de 'long' en 'const std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=long
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: lors de la tentative de mise en correspondance de la liste des arguments '(long)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(1526): note: ou       'std::vector<long,std::allocator<long>> &std::vector<long,std::allocator<long>>::operator =(const std::vector<long,std::allocator<long>> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: 'std::vector<long,std::allocator<long>> &std::vector<long,std::allocator<long>>::operator =(const std::vector<long,std::allocator<long>> &)' : impossible de convertir l'argument 2 de 'long' en 'const std::vector<long,std::allocator<long>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: Raison : impossible de convertir de 'long' en 'const std::vector<long,std::allocator<long>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: Le constructeur pour class 'std::vector<long,std::allocator<long>>' est déclaré 'explicit'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(800): note: ou       'std::vector<long,std::allocator<long>> &std::vector<long,std::allocator<long>>::operator =(std::vector<long,std::allocator<long>> &&) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: 'std::vector<long,std::allocator<long>> &std::vector<long,std::allocator<long>>::operator =(std::vector<long,std::allocator<long>> &&) noexcept(<expr>)' : impossible de convertir l'argument 2 de 'long' en 'std::vector<long,std::allocator<long>> &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: Raison : impossible de convertir de 'long' en 'std::vector<long,std::allocator<long>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: Le constructeur pour class 'std::vector<long,std::allocator<long>>' est déclaré 'explicit'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(57): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::vector<long,std::allocator<long>>, long)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(60): error C2664: 'void IntervalTree::split(IntervalTree::Node *)' : impossible de convertir l'argument 1 de 'IntervalTree::Node' en 'IntervalTree::Node *'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(60): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(21): note: voir la déclaration de 'IntervalTree::split'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(60): note: lors de la tentative de mise en correspondance de la liste des arguments '(IntervalTree::Node)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(97): error C2109: un indice requiert un type tableau ou pointeur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(147): error C2109: un indice requiert un type tableau ou pointeur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(158): error C2109: un indice requiert un type tableau ou pointeur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s13.cpp(204): error C2109: un indice requiert un type tableau ou pointeur

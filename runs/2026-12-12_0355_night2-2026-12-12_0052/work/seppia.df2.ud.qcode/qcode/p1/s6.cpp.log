@@ -1,0 +1,4 @@
+s6.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s6.cpp(46): error C2228: la partie gauche de '.get' doit avoir un class/struct/union
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s6.cpp(46): note: le type est « Node * »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s6.cpp(46): note: voulez-vous utiliser '->' à la place ?

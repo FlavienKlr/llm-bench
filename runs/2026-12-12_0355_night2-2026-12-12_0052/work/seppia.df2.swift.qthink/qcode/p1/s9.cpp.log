@@ -1,0 +1,73 @@
+s9.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(107): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(107): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(107): error C2440: '<function-style-cast>' : impossible de convertir de 'initializer list' en 'Interval'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(107): note: 'std::pair<ll,ll>::pair' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(291): note: est peut-être 'std::pair<ll,ll>::pair(std::pair<ll,ll> &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(107): note: 'std::pair<ll,ll>::pair(std::pair<ll,ll> &&)' : impossible de convertir l'argument 1 de 'int' en 'std::pair<ll,ll> &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(107): note: Raison : impossible de convertir de 'int' en 'std::pair<ll,ll>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(290): note: ou       'std::pair<ll,ll>::pair(const std::pair<ll,ll> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(107): note: 'std::pair<ll,ll>::pair(const std::pair<ll,ll> &)' : impossible de convertir l'argument 1 de 'int' en 'const std::pair<ll,ll> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(107): note: Raison : impossible de convertir de 'int' en 'const std::pair<ll,ll>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: ou       'std::pair<ll,ll>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<ll,ll>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<ll,ll>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<ll,ll>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<ll,ll>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<ll,ll>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=ll,
+            _Ty2=ll
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<ll,ll>::pair(void) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(107): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(107): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(113): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(113): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(113): error C2440: '<function-style-cast>' : impossible de convertir de 'initializer list' en 'Interval'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(113): note: 'std::pair<ll,ll>::pair' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(291): note: est peut-être 'std::pair<ll,ll>::pair(std::pair<ll,ll> &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(113): note: 'std::pair<ll,ll>::pair(std::pair<ll,ll> &&)' : impossible de convertir l'argument 1 de 'int' en 'std::pair<ll,ll> &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(113): note: Raison : impossible de convertir de 'int' en 'std::pair<ll,ll>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(290): note: ou       'std::pair<ll,ll>::pair(const std::pair<ll,ll> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(113): note: 'std::pair<ll,ll>::pair(const std::pair<ll,ll> &)' : impossible de convertir l'argument 1 de 'int' en 'const std::pair<ll,ll> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(113): note: Raison : impossible de convertir de 'int' en 'const std::pair<ll,ll>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: ou       'std::pair<ll,ll>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<ll,ll>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<ll,ll>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<ll,ll>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<ll,ll>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<ll,ll>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=ll,
+            _Ty2=ll
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<ll,ll>::pair(void) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(113): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(113): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(131): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(131): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(131): error C2440: '<function-style-cast>' : impossible de convertir de 'initializer list' en 'Interval'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(131): note: 'std::pair<ll,ll>::pair' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(291): note: est peut-être 'std::pair<ll,ll>::pair(std::pair<ll,ll> &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(131): note: 'std::pair<ll,ll>::pair(std::pair<ll,ll> &&)' : impossible de convertir l'argument 1 de 'int' en 'std::pair<ll,ll> &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(131): note: Raison : impossible de convertir de 'int' en 'std::pair<ll,ll>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(290): note: ou       'std::pair<ll,ll>::pair(const std::pair<ll,ll> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(131): note: 'std::pair<ll,ll>::pair(const std::pair<ll,ll> &)' : impossible de convertir l'argument 1 de 'int' en 'const std::pair<ll,ll> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(131): note: Raison : impossible de convertir de 'int' en 'const std::pair<ll,ll>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: ou       'std::pair<ll,ll>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<ll,ll>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<ll,ll>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<ll,ll>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<ll,ll>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<ll,ll>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=ll,
+            _Ty2=ll
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<ll,ll>::pair(void) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(131): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(131): error C2059: erreur de syntaxe : ';'

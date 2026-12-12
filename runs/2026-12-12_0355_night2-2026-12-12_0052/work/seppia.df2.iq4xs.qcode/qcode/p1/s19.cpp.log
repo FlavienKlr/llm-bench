@@ -1,0 +1,7 @@
+s19.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s19.cpp(130): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s19.cpp(130): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s19.cpp(130): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s19.cpp(187): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s19.cpp(187): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s19.cpp(187): error C2059: erreur de syntaxe : ';'

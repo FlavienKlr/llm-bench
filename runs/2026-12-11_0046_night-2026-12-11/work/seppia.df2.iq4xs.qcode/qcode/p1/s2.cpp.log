@@ -1,0 +1,185 @@
+s2.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(26): error C3312: aucune fonction appelable 'begin' n'a été trouvée pour le type 'const int'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(26): error C3312: aucune fonction appelable 'end' n'a été trouvée pour le type 'const int'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(26): error C2530: 'p' : les références doivent être initialisées
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(26): error C3531: 'p' : un symbole dont le type contient 'auto' doit avoir un initialiseur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(26): error C2143: erreur de syntaxe : absence de ';' avant ':'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(26): error C2143: erreur de syntaxe : absence de ';' avant ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(34): error C2672: 'std::max' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(88): note: est peut-être '_Ty std::max(std::initializer_list<_Elem>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(85): note: ou       '_Ty std::max(std::initializer_list<_Elem>,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(34): note: '_Ty std::max(std::initializer_list<_Elem>,_Pr)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(77): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(34): note: 'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(67): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(34): note: 'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)' : attend des arguments 3 - 1 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(34): error C2672: 'std::max' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(88): note: est peut-être '_Ty std::max(std::initializer_list<_Elem>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(34): note: '_Ty std::max(std::initializer_list<_Elem>)' : nous n’avons pas pu déduire modèle de l'argument 'std::initializer_list<_Elem>' de 'int'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(85): note: ou       '_Ty std::max(std::initializer_list<_Elem>,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(34): note: '_Ty std::max(std::initializer_list<_Elem>,_Pr)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(77): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(34): note: 'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(67): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(34): note: 'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)' : attend des arguments 3 - 1 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(37): error C2672: 'std::min' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(112): note: est peut-être '_Ty std::min(std::initializer_list<_Elem>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(109): note: ou       '_Ty std::min(std::initializer_list<_Elem>,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(37): note: '_Ty std::min(std::initializer_list<_Elem>,_Pr)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(101): note: ou       'const _Ty &std::min(const _Ty &,const _Ty &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(37): note: 'const _Ty &std::min(const _Ty &,const _Ty &) noexcept(<expr>)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(91): note: ou       'const _Ty &std::min(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(37): note: 'const _Ty &std::min(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)' : attend des arguments 3 - 1 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(37): error C2672: 'std::max' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(88): note: est peut-être '_Ty std::max(std::initializer_list<_Elem>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(85): note: ou       '_Ty std::max(std::initializer_list<_Elem>,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(37): note: '_Ty std::max(std::initializer_list<_Elem>,_Pr)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(77): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(37): note: 'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(67): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(37): note: 'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)' : attend des arguments 3 - 1 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(75): error C2665: 'std::vector<std::pair<int,Node *>,std::allocator<std::pair<int,Node *>>>::push_back' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(939): note: est peut-être 'void std::vector<std::pair<int,Node *>,std::allocator<std::pair<int,Node *>>>::push_back(_Ty &&)'
+        with
+        [
+            _Ty=std::pair<int,Node *>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(75): note: 'void std::vector<std::pair<int,Node *>,std::allocator<std::pair<int,Node *>>>::push_back(_Ty &&)' : impossible de convertir l'argument 1 de 'initializer list' en '_Ty &&'
+        with
+        [
+            _Ty=std::pair<int,Node *>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(75): note: Raison : impossible de convertir de 'initializer list' en '_Ty'
+        with
+        [
+            _Ty=std::pair<int,Node *>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(75): note: 'std::pair<int,Node *>::pair' : la fonction ne prend pas 2 arguments
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: est peut-être 'std::pair<int,Node *>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<int,Node *>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<int,Node *>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<int,Node *>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<int,Node *>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<int,Node *>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=int,
+            _Ty2=Node *
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<int,Node *>::pair(void) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(75): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list, nullptr)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(935): note: ou       'void std::vector<std::pair<int,Node *>,std::allocator<std::pair<int,Node *>>>::push_back(const _Ty &)'
+        with
+        [
+            _Ty=std::pair<int,Node *>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(75): note: 'void std::vector<std::pair<int,Node *>,std::allocator<std::pair<int,Node *>>>::push_back(const _Ty &)' : impossible de convertir l'argument 1 de 'initializer list' en 'const _Ty &'
+        with
+        [
+            _Ty=std::pair<int,Node *>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(75): note: Raison : impossible de convertir de 'initializer list' en 'const _Ty'
+        with
+        [
+            _Ty=std::pair<int,Node *>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(75): note: 'std::pair<int,Node *>::pair' : la fonction ne prend pas 2 arguments
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: est peut-être 'std::pair<int,Node *>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<int,Node *>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<int,Node *>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<int,Node *>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<int,Node *>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<int,Node *>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=int,
+            _Ty2=Node *
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<int,Node *>::pair(void) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(75): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list, nullptr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(75): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(107): error C2665: 'std::vector<std::pair<int,Node *>,std::allocator<std::pair<int,Node *>>>::push_back' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(939): note: est peut-être 'void std::vector<std::pair<int,Node *>,std::allocator<std::pair<int,Node *>>>::push_back(_Ty &&)'
+        with
+        [
+            _Ty=std::pair<int,Node *>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(107): note: 'void std::vector<std::pair<int,Node *>,std::allocator<std::pair<int,Node *>>>::push_back(_Ty &&)' : impossible de convertir l'argument 1 de 'initializer list' en '_Ty &&'
+        with
+        [
+            _Ty=std::pair<int,Node *>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(107): note: Raison : impossible de convertir de 'initializer list' en '_Ty'
+        with
+        [
+            _Ty=std::pair<int,Node *>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(107): note: 'std::pair<int,Node *>::pair' : la fonction ne prend pas 2 arguments
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: est peut-être 'std::pair<int,Node *>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<int,Node *>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<int,Node *>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<int,Node *>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<int,Node *>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<int,Node *>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=int,
+            _Ty2=Node *
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<int,Node *>::pair(void) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(107): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list, nullptr)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(935): note: ou       'void std::vector<std::pair<int,Node *>,std::allocator<std::pair<int,Node *>>>::push_back(const _Ty &)'
+        with
+        [
+            _Ty=std::pair<int,Node *>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(107): note: 'void std::vector<std::pair<int,Node *>,std::allocator<std::pair<int,Node *>>>::push_back(const _Ty &)' : impossible de convertir l'argument 1 de 'initializer list' en 'const _Ty &'
+        with
+        [
+            _Ty=std::pair<int,Node *>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(107): note: Raison : impossible de convertir de 'initializer list' en 'const _Ty'
+        with
+        [
+            _Ty=std::pair<int,Node *>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(107): note: 'std::pair<int,Node *>::pair' : la fonction ne prend pas 2 arguments
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: est peut-être 'std::pair<int,Node *>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<int,Node *>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<int,Node *>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<int,Node *>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<int,Node *>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<int,Node *>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=int,
+            _Ty2=Node *
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<int,Node *>::pair(void) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(107): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list, nullptr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(107): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(109): error C2664: 'int IntervalTree::ch_idx(std::pair<int,Node *>)' : impossible de convertir l'argument 1 de 'Node *' en 'std::pair<int,Node *>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(109): note: 'std::pair<int,Node *>::pair' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(291): note: est peut-être 'std::pair<int,Node *>::pair(std::pair<int,Node *> &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(109): note: 'std::pair<int,Node *>::pair(std::pair<int,Node *> &&)' : impossible de convertir l'argument 1 de 'Node *' en 'std::pair<int,Node *> &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(109): note: Raison : impossible de convertir de 'Node *' en 'std::pair<int,Node *>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(109): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(290): note: ou       'std::pair<int,Node *>::pair(const std::pair<int,Node *> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(109): note: 'std::pair<int,Node *>::pair(const std::pair<int,Node *> &)' : impossible de convertir l'argument 1 de 'Node *' en 'const std::pair<int,Node *> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(109): note: Raison : impossible de convertir de 'Node *' en 'const std::pair<int,Node *>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(109): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: ou       'std::pair<int,Node *>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<int,Node *>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<int,Node *>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<int,Node *>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<int,Node *>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<int,Node *>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            _Ty1=int,
+            _Ty2=Node *
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<int,Node *>::pair(void) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(109): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(111): note: voir la déclaration de 'IntervalTree::ch_idx'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s2.cpp(109): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'

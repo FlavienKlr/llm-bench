@@ -1,0 +1,17 @@
+s0.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\shared_mutex(244): error C2662: 'void std::shared_mutex::unlock_shared(void) noexcept' : impossible de convertir un pointeur 'this' de '_Mutex' en 'std::shared_mutex &'
+        with
+        [
+            _Mutex=const std::shared_mutex
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\shared_mutex(244): note: La conversion perd les qualificateurs
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\shared_mutex(55): note: voir la déclaration de 'std::shared_mutex::unlock_shared'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\shared_mutex(244): note: lors de la tentative de mise en correspondance de la liste des arguments '()'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\shared_mutex(244): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s0.cpp(81): note: voir la référence à l'instanciation classe modèle 'LRUCache<int,int>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s0.cpp(51): note: pendant la compilation de la fonction membre classe modèle 'size_t LRUCache<int,int>::size(void) const'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s0.cpp(102): note: voir la première référence à « LRUCache<int,int>::size » dans « testUpdateExisting »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s0.cpp(52): note: voir la référence à l'instanciation classe modèle 'std::shared_lock<const std::shared_mutex>' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\shared_mutex(242): note: pendant la compilation de la fonction membre classe modèle 'std::shared_lock<const std::shared_mutex>::~shared_lock(void) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s0.cpp(52): note: voir la première référence à « std::shared_lock<const std::shared_mutex>::~shared_lock » dans « LRUCache<int,int>::size »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s0.cpp(102): note: voir la première référence à « LRUCache<int,int>::size » dans « testUpdateExisting »

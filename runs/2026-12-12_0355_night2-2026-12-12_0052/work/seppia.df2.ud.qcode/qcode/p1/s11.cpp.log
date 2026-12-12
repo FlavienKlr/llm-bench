@@ -1,0 +1,62 @@
+s11.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(86): error C2664: 'int IntervalTree::get_left_count(const std::unique_ptr<Node,std::default_delete<Node>> &)' : impossible de convertir l'argument 1 de 'Node *' en 'const std::unique_ptr<Node,std::default_delete<Node>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(86): note: Raison : impossible de convertir de 'Node *' en 'const std::unique_ptr<Node,std::default_delete<Node>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(86): note: Le constructeur pour class 'std::unique_ptr<Node,std::default_delete<Node>>' est déclaré 'explicit'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(30): note: voir la déclaration de 'IntervalTree::get_left_count'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(86): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(146): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(146): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(146): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(146): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(147): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(147): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(147): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(147): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(152): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(152): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(152): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(152): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(153): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(153): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(153): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(153): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(160): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(160): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(160): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(160): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(196): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(196): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(196): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(196): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(201): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(201): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(201): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(201): error C2059: erreur de syntaxe : ';'

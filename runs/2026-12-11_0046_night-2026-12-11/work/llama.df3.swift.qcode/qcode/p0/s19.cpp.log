@@ -1,0 +1,11 @@
+s19.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s19.cpp(48): error C2039: 'second' n'est pas membre de 'LRUCache<int,int>::Entry'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s19.cpp(59): note: voir la déclaration de 'LRUCache<int,int>::Entry'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s19.cpp(48): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s19.cpp(84): note: voir la référence à l'instanciation classe modèle 'LRUCache<int,int>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s19.cpp(44): note: pendant la compilation de la fonction membre classe modèle 'bool LRUCache<int,int>::erase(const K &)'
+        with
+        [
+            K=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s19.cpp(101): note: voir la première référence à « LRUCache<int,int>::erase » dans « test_erase »

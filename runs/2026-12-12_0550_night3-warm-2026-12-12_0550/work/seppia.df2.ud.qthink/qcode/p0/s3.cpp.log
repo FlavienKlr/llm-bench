@@ -1,0 +1,9 @@
+s3.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p0\s3.cpp(30): error C3861: 'mutex_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p0\s3.cpp(30): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p0\s3.cpp(18): note: lors de la compilation du modèle de classe 'LruCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p0\s3.cpp(30): error C2065: 'mutex_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p0\s3.cpp(39): error C3861: 'mutex_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p0\s3.cpp(39): error C2065: 'mutex_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p0\s3.cpp(57): error C3861: 'mutex_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p0\s3.cpp(57): error C2065: 'mutex_' : identificateur non déclaré

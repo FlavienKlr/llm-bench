@@ -1,0 +1,3 @@
+s11.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(34): error C3861: 'max' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s11.cpp(121): error C2676: '==' binaire : 'const Interval' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini

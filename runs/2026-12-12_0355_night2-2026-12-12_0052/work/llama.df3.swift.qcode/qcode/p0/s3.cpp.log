@@ -1,0 +1,7 @@
+s3.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s3.cpp(39): error C2760: erreur de syntaxe : '{' était inattendu ici; 'expression' attendu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s3.cpp(39): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s3.cpp(12): note: lors de la compilation du modèle de classe 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s3.cpp(132): error C2039: 'cout' n'est pas membre de 'std'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(23): note: voir la déclaration de 'std'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s3.cpp(132): error C2065: 'cout' : identificateur non déclaré

@@ -1,0 +1,17 @@
+s9.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(56): error C2662: 'std::_Tree_const_iterator<std::_Tree_val<std::_Tree_simple_types<Interval>>> IntervalTree::lowerBound(int)' : impossible de convertir un pointeur 'this' de 'const IntervalTree' en 'IntervalTree &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(56): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(21): note: voir la déclaration de 'IntervalTree::lowerBound'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(56): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(65): error C2662: 'std::_Tree_const_iterator<std::_Tree_val<std::_Tree_simple_types<Interval>>> IntervalTree::lowerBound(int)' : impossible de convertir un pointeur 'this' de 'const IntervalTree' en 'IntervalTree &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(65): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(21): note: voir la déclaration de 'IntervalTree::lowerBound'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(65): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(65): error C2039: 'lo' n'est pas membre de 'std::_Tree_const_iterator<std::_Tree_val<std::_Tree_simple_types<Interval>>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xtree(176): note: voir la déclaration de 'std::_Tree_const_iterator<std::_Tree_val<std::_Tree_simple_types<Interval>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(111): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(111): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(111): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(141): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(141): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s9.cpp(141): error C2059: erreur de syntaxe : ';'

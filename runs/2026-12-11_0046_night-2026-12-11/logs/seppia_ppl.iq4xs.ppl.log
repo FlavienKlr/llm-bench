@@ -1,0 +1,4 @@
+[2026-12-12 02:30:18.516] [info] qwen4: kv-grow VMM 16384/262144 tokens mapped (180/2640 MiB)
+domain                     docs     tokens     mean_nll          ppl
+default                       1     177473     1.338703     3.814094
+OVERALL                       1     177473     1.338703     3.814094  (689.70s, 257.3 tok/s, mode=decode, win=4096, stride=4095)

@@ -1,0 +1,47 @@
+s5.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8925): error C2678: '=' binaire : aucun opérateur trouvé qui accepte un opérande de partie gauche de type 'const Interval' (ou il n'existe pas de conversion acceptable)
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s5.cpp(11): note: est peut-être 'Interval &Interval::operator =(Interval &&)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8925): note: 'Interval &Interval::operator =(Interval &&)' : impossible de convertir un pointeur 'this' de 'const Interval' en 'Interval &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8925): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s5.cpp(11): note: ou       'Interval &Interval::operator =(const Interval &)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8925): note: 'Interval &Interval::operator =(const Interval &)' : impossible de convertir un pointeur 'this' de 'const Interval' en 'Interval &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8925): note: La conversion perd les qualificateurs
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8925): note: lors de la tentative de mise en correspondance de la liste des arguments '(const Interval, Interval)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8925): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s5.cpp(37): note: voir la référence à l'instanciation de la fonction modèle 'void std::sort<std::_Vector_const_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>,IntervalTree::rebuild::<lambda_1>>(const _RanIt,const _RanIt,_Pr)' en cours de compilation
+        with
+        [
+            _Ty=Interval,
+            _RanIt=std::_Vector_const_iterator<std::_Vector_val<std::_Simple_types<Interval>>>,
+            _Pr=IntervalTree::rebuild::<lambda_1>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9085): note: voir la référence à l'instanciation de la fonction modèle 'void std::_Sort_unchecked<const Interval*,_Fn>(_RanIt,_RanIt,__int64,_Pr)' en cours de compilation
+        with
+        [
+            _Fn=IntervalTree::rebuild::<lambda_1>,
+            _RanIt=const Interval *,
+            _Pr=IntervalTree::rebuild::<lambda_1>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9055): note: voir la référence à l'instanciation de la fonction modèle '_BidIt std::_Insertion_sort_unchecked<_RanIt,_Pr>(const _BidIt,const _BidIt,_Pr)' en cours de compilation
+        with
+        [
+            _BidIt=const Interval *,
+            _RanIt=const Interval *,
+            _Pr=IntervalTree::rebuild::<lambda_1>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8928): error C2678: '=' binaire : aucun opérateur trouvé qui accepte un opérande de partie gauche de type 'const Interval' (ou il n'existe pas de conversion acceptable)
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s5.cpp(11): note: est peut-être 'Interval &Interval::operator =(Interval &&)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8928): note: 'Interval &Interval::operator =(Interval &&)' : impossible de convertir un pointeur 'this' de 'const Interval' en 'Interval &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8928): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s5.cpp(11): note: ou       'Interval &Interval::operator =(const Interval &)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8928): note: 'Interval &Interval::operator =(const Interval &)' : impossible de convertir un pointeur 'this' de 'const Interval' en 'Interval &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8928): note: La conversion perd les qualificateurs
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8928): note: lors de la tentative de mise en correspondance de la liste des arguments '(const Interval, const Interval)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8931): error C2678: '=' binaire : aucun opérateur trouvé qui accepte un opérande de partie gauche de type 'const Interval' (ou il n'existe pas de conversion acceptable)
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s5.cpp(11): note: est peut-être 'Interval &Interval::operator =(Interval &&)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8931): note: 'Interval &Interval::operator =(Interval &&)' : impossible de convertir un pointeur 'this' de 'const Interval' en 'Interval &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8931): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s5.cpp(11): note: ou       'Interval &Interval::operator =(const Interval &)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8931): note: 'Interval &Interval::operator =(const Interval &)' : impossible de convertir un pointeur 'this' de 'const Interval' en 'Interval &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8931): note: La conversion perd les qualificateurs
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8931): note: lors de la tentative de mise en correspondance de la liste des arguments '(const Interval, Interval)'

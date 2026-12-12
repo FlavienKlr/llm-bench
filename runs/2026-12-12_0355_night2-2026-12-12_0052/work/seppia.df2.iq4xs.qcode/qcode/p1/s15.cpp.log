@@ -1,0 +1,29 @@
+s15.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(6479): error C2678: '==' binaire : aucun opérateur trouvé qui accepte un opérande de partie gauche de type 'Interval' (ou il n'existe pas de conversion acceptable)
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(1036): note: est peut-être 'bool std::operator ==(std::monostate,std::monostate) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(6479): note: 'bool std::operator ==(std::monostate,std::monostate) noexcept' : impossible de convertir l'argument 1 de 'Interval' en 'std::monostate'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(6479): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(4641): note: ou       'bool std::operator ==(const std::move_iterator<_Iter> &,const std::move_iterator<_Iter2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(6479): note: 'bool std::operator ==(const std::move_iterator<_Iter> &,const std::move_iterator<_Iter2> &) noexcept(<expr>)' : nous n’avons pas pu déduire modèle de l'argument 'const std::move_iterator<_Iter> &' de 'Interval'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(2095): note: ou       'bool std::operator ==(const std::reverse_iterator<_BidIt> &,const std::reverse_iterator<_BidIt2> &) noexcept(<expr>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(6479): note: 'bool std::operator ==(const std::reverse_iterator<_BidIt> &,const std::reverse_iterator<_BidIt2> &) noexcept(<expr>)' : nous n’avons pas pu déduire modèle de l'argument 'const std::reverse_iterator<_BidIt> &' de 'Interval'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(560): note: ou       'bool std::operator ==(const std::pair<_Ty1,_Ty2> &,const std::pair<_Uty1,_Uty2> &)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(6479): note: 'bool std::operator ==(const std::pair<_Ty1,_Ty2> &,const std::pair<_Uty1,_Uty2> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::pair<_Ty1,_Ty2> &' de 'Interval'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(6479): note: lors de la tentative de mise en correspondance de la liste des arguments '(Interval, const _Ty)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(6479): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s15.cpp(23): note: voir la référence à l'instanciation de la fonction modèle '_InIt std::find<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>,Interval>(_InIt,const _InIt,const _Ty &)' en cours de compilation
+        with
+        [
+            _InIt=std::_Vector_iterator<std::_Vector_val<std::_Simple_types<Interval>>>,
+            _Ty=Interval
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(6493): note: voir la référence à l'instanciation de la fonction modèle '_InIt std::_Find_unchecked<Interval*,_Ty>(_InIt,const _InIt,const _Ty &)' en cours de compilation
+        with
+        [
+            _InIt=Interval *,
+            _Ty=Interval
+        ]

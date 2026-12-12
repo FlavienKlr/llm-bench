@@ -1,0 +1,6 @@
+s11.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s11.cpp(8): error C2098: jeton inattendu après le membre de données '<='
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s11.cpp(8): error C2059: erreur de syntaxe : '>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s11.cpp(124): error C2664: 'IntervalTree::Node IntervalTree::makeLeaf(std::vector<Interval,std::allocator<Interval>> &,size_t,size_t)' : impossible de convertir l'argument 1 de 'initializer list' en 'std::vector<Interval,std::allocator<Interval>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s11.cpp(26): note: voir la déclaration de 'IntervalTree::makeLeaf'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s11.cpp(124): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list, int, int)'

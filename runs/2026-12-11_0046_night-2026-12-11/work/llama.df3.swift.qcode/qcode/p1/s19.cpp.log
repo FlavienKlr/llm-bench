@@ -1,0 +1,9 @@
+s19.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(37): error C2672: 'std::move' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5453): note: est peut-être '_FwdIt2 std::move(_ExPo &&,_FwdIt1,_FwdIt1,_FwdIt2) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(37): note: '_FwdIt2 std::move(_ExPo &&,_FwdIt1,_FwdIt1,_FwdIt2) noexcept' : attend des arguments 4 - 2 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5441): note: ou       '_OutIt std::move(_InIt,_InIt,_OutIt)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(37): note: '_OutIt std::move(_InIt,_InIt,_OutIt)' : attend des arguments 3 - 2 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\type_traits(1643): note: ou       'remove_reference<_Ty>::type &&std::move(_Ty &&) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(37): note: 'remove_reference<_Ty>::type &&std::move(_Ty &&) noexcept' : attend des arguments 1 - 2 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(44): error C2059: erreur de syntaxe : ')'

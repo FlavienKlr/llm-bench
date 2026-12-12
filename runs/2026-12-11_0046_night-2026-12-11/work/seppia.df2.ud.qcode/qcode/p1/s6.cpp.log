@@ -1,0 +1,9 @@
+s6.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s6.cpp(183): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s6.cpp(183): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s6.cpp(184): error C2523: 'ITree::~IntervalTree' : balise destructeur non correcte
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s6.cpp(267): error C2666: 'ITree::query' : les fonctions surchargées ont des conversions similaires.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s6.cpp(199): note: est peut-être 'std::vector<Interval,std::allocator<Interval>> ITree::query(int) const'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s6.cpp(134): note: ou       'void ITree::query(Node *,...)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s6.cpp(267): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s6.cpp(267): note: la modification de la qualification (const/volatile) peut être à l'origine de l'ambiguïté

@@ -1,0 +1,6 @@
+s4.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p0\s4.cpp(72): error C2098: jeton inattendu après le membre de données '<='
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p0\s4.cpp(72): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p0\s4.cpp(13): note: lors de la compilation du modèle de classe 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p0\s4.cpp(68): note: lors de la compilation de la classe 'LRUCache<K,V>::ListVal'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p0\s4.cpp(72): error C2059: erreur de syntaxe : '>'

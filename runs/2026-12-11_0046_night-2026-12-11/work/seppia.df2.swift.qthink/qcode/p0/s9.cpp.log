@@ -1,0 +1,11 @@
+s9.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s9.cpp(67): warning C4346: 'std::list<std::pair<_Ty1,_Ty2>,std::allocator<std::pair<_Ty1,_Ty2>>>::iterator' : le nom dépendant n'est pas un type
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s9.cpp(67): note: préfixer l’identifiant qualifié par « typename » pour indiquer un type
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s9.cpp(67): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s9.cpp(13): note: lors de la compilation du modèle de classe 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s9.cpp(67): error C2923: std::unordered_map' : 'std::list<std::pair<_Ty1,_Ty2>,std::allocator<std::pair<_Ty1,_Ty2>>>::iterator' n'est pas un argument de type modèle valide pour le paramètre '_Ty'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s9.cpp(67): note: voir la déclaration de 'std::list<std::pair<_Ty1,_Ty2>,std::allocator<std::pair<_Ty1,_Ty2>>>::iterator'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s9.cpp(67): error C2976: 'std::unordered_map' : nombre d'arguments modèle insuffisant
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(58): note: voir la déclaration de 'std::unordered_map'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qthink\qcode\p0\s9.cpp(67): error C2955: 'std::unordered_map' : l'utilisation de classe modèle requiert une liste d'arguments modèle
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(58): note: voir la déclaration de 'std::unordered_map'

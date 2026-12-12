@@ -1,0 +1,95 @@
+s8.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(115): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(115): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(115): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(115): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(124): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(124): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(124): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(124): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(125): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(125): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(125): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(125): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(126): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(126): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(126): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(126): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(127): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(127): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(127): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(127): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(128): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(128): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(128): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(128): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(129): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(129): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(129): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(129): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(130): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(130): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(130): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(130): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(135): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(135): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(135): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(135): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(136): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(136): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(136): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(136): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): error C3535: impossible de déduire le type de 'auto &&' à partir de 'initializer list'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): error C2440: 'initialisation' : impossible de convertir de 'initializer list' en 'std::initializer_list<int> &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): note: Raison : impossible de convertir de 'initializer list' en 'std::initializer_list<int>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): note: Élément '1' : pas de conversion de 'initializer list' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): note: Élément '2' : pas de conversion de 'initializer list' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): note: Élément '3' : pas de conversion de 'initializer list' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): note: Élément '4' : pas de conversion de 'initializer list' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): error C2440: 'initialisation' : impossible de convertir de 'const _Elem' en 'Interval'
+        with
+        [
+            _Elem=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(12): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de 'const _Elem' en 'Interval &&'
+        with
+        [
+            _Elem=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): note: Raison : impossible de convertir de 'const _Elem' en 'Interval'
+        with
+        [
+            _Elem=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(12): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de 'const _Elem' en 'const Interval &'
+        with
+        [
+            _Elem=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): note: Raison : impossible de convertir de 'const _Elem' en 'const Interval'
+        with
+        [
+            _Elem=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(140): note: lors de la tentative de mise en correspondance de la liste des arguments '(const _Elem)'
+        with
+        [
+            _Elem=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(142): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(142): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(142): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(142): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(144): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(144): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(144): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(144): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(148): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(148): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(148): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s8.cpp(148): error C2059: erreur de syntaxe : ';'

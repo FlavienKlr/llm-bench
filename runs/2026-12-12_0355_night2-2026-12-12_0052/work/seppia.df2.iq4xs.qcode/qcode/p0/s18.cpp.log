@@ -1,0 +1,62 @@
+s18.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(67): warning C4346: 'iterator' : le nom dépendant n'est pas un type
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(67): note: préfixer l’identifiant qualifié par « typename » pour indiquer un type
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(67): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(12): note: lors de la compilation du modèle de classe 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(64): note: lors de la compilation de la classe 'LRUCache<K,V>::Entry'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(67): error C2061: erreur de syntaxe : identificateur 'iterator'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(67): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(19): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(20): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(19): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(20): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(31): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(32): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(39): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(41): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(46): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(31): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(32): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(39): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(41): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(46): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(51): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(52): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(54): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(51): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(52): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(54): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(60): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(60): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(86): error C2953: 'LRUCache' : modèle de classe déjà défini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(86): note: voir la déclaration de 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(137): error C2641: impossible de déduire les arguments de modèle pour 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(137): note: 'LRUCache' : fonction correspondante surchargée introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(14): note: est peut-être 'LRUCache<K,V> LRUCache(size_t)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(137): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'K'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(137): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'V'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(86): note: ou       'LRUCache<K,V> LRUCache(LRUCache<K,V>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(137): note: 'LRUCache<K,V> LRUCache(LRUCache<K,V>)' : nous n’avons pas pu déduire modèle de l'argument 'LRUCache<K,V>' de 'int'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(152): error C2641: impossible de déduire les arguments de modèle pour 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(152): note: 'LRUCache' : fonction correspondante surchargée introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(14): note: est peut-être 'LRUCache<K,V> LRUCache(size_t)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(152): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'K'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(152): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'V'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(86): note: ou       'LRUCache<K,V> LRUCache(LRUCache<K,V>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(152): note: 'LRUCache<K,V> LRUCache(LRUCache<K,V>)' : nous n’avons pas pu déduire modèle de l'argument 'LRUCache<K,V>' de 'int'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(166): error C2641: impossible de déduire les arguments de modèle pour 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(166): note: 'LRUCache' : fonction correspondante surchargée introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(14): note: est peut-être 'LRUCache<K,V> LRUCache(size_t)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(166): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'K'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(166): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'V'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(86): note: ou       'LRUCache<K,V> LRUCache(LRUCache<K,V>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(166): note: 'LRUCache<K,V> LRUCache(LRUCache<K,V>)' : nous n’avons pas pu déduire modèle de l'argument 'LRUCache<K,V>' de 'int'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(180): error C2641: impossible de déduire les arguments de modèle pour 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(180): note: 'LRUCache' : fonction correspondante surchargée introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(14): note: est peut-être 'LRUCache<K,V> LRUCache(size_t)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(180): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'K'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(180): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'V'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(86): note: ou       'LRUCache<K,V> LRUCache(LRUCache<K,V>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(180): note: 'LRUCache<K,V> LRUCache(LRUCache<K,V>)' : nous n’avons pas pu déduire modèle de l'argument 'LRUCache<K,V>' de 'int'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(191): error C2955: 'LRUCache' : l'utilisation de classe modèle requiert une liste d'arguments modèle
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p0\s18.cpp(86): note: voir la déclaration de 'LRUCache'

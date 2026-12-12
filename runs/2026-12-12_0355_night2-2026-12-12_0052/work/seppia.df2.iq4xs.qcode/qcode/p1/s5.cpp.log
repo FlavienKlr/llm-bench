@@ -1,0 +1,73 @@
+s5.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): error C2665: 'std::vector<Interval,std::allocator<Interval>>::push_back' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(939): note: est peut-être 'void std::vector<Interval,std::allocator<Interval>>::push_back(_Ty &&)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: 'void std::vector<Interval,std::allocator<Interval>>::push_back(_Ty &&)' : impossible de convertir l'argument 1 de 'int' en '_Ty &&'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: Raison : impossible de convertir de 'int' en '_Ty'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(8): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de 'int' en 'Interval &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: Raison : impossible de convertir de 'int' en 'Interval'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(8): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de 'int' en 'const Interval &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: Raison : impossible de convertir de 'int' en 'const Interval'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(935): note: ou       'void std::vector<Interval,std::allocator<Interval>>::push_back(const _Ty &)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: 'void std::vector<Interval,std::allocator<Interval>>::push_back(const _Ty &)' : impossible de convertir l'argument 1 de 'int' en 'const _Ty &'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: Raison : impossible de convertir de 'int' en 'const _Ty'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(8): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de 'int' en 'Interval &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: Raison : impossible de convertir de 'int' en 'Interval'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(8): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de 'int' en 'const Interval &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: Raison : impossible de convertir de 'int' en 'const Interval'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(54): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(72): error C3538: dans une liste de déclarateurs, 'auto' doit toujours être déduit en type identique
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(72): note: est peut-être 'std::vector<Interval,std::allocator<Interval>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(72): note: ou       'std::vector<std::vector<Interval,std::allocator<Interval>>,std::allocator<std::vector<Interval,std::allocator<Interval>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(379): error C2011: 'IntervalTree' : redéfinition du type 'class'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(10): note: voir la déclaration de 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(416): error C2079: 't' utilise une class de 'IntervalTree' non défini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(418): error C3536: 'res' : ne peut pas être utilisé avant d'avoir été initialisé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(423): error C2079: 't' utilise une class de 'IntervalTree' non défini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(430): error C3536: 'r' : ne peut pas être utilisé avant d'avoir été initialisé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(434): error C2109: un indice requiert un type tableau ou pointeur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(450): error C2109: un indice requiert un type tableau ou pointeur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(455): error C2079: 't' utilise une class de 'IntervalTree' non défini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(461): error C3536: 'r' : ne peut pas être utilisé avant d'avoir été initialisé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(475): error C2079: 't' utilise une class de 'IntervalTree' non défini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(481): error C3536: 'r' : ne peut pas être utilisé avant d'avoir été initialisé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(490): error C2109: un indice requiert un type tableau ou pointeur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(499): error C2079: 't' utilise une class de 'IntervalTree' non défini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(503): error C3536: 'r' : ne peut pas être utilisé avant d'avoir été initialisé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(508): error C2079: 't' utilise une class de 'IntervalTree' non défini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s5.cpp(511): error C3536: 'r' : ne peut pas être utilisé avant d'avoir été initialisé

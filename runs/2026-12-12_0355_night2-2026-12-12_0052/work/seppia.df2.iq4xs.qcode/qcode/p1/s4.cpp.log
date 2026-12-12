@@ -1,0 +1,49 @@
+s4.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(47): error C3493: impossible de capturer implicitement 'this' car aucun mode de capture par défaut n'a été spécifié
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(47): error C3493: impossible de capturer implicitement 'this' car aucun mode de capture par défaut n'a été spécifié
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(47): error C2352: « IntervalTree::getBalance » : un appel d’une fonction membre non statique nécessite un objet
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(45): note: voir la déclaration de 'IntervalTree::getBalance'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(47): error C2352: « IntervalTree::getBalance » : un appel d’une fonction membre non statique nécessite un objet
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(45): note: voir la déclaration de 'IntervalTree::getBalance'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(47): error C2672: 'std::max' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(88): note: est peut-être '_Ty std::max(std::initializer_list<_Elem>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(85): note: ou       '_Ty std::max(std::initializer_list<_Elem>,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(47): note: '_Ty std::max(std::initializer_list<_Elem>,_Pr)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(77): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(47): note: 'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(67): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(47): note: 'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)' : attend des arguments 3 - 1 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(47): error C2440: 'initialisation' : impossible de convertir de 'IntervalTree::getBalance::<lambda_1>' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(47): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(48): error C2064: le terme ne correspond pas à une fonction qui prend 1 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(48): error C2064: le terme ne correspond pas à une fonction qui prend 1 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(76): error C2662: 'long IntervalTree::maxHi(IntervalTree::Node *)' : impossible de convertir un pointeur 'this' de 'const IntervalTree' en 'IntervalTree &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(76): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(20): note: voir la déclaration de 'IntervalTree::maxHi'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(76): note: lors de la tentative de mise en correspondance de la liste des arguments '(IntervalTree::Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(142): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(147): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(152): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(152): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(152): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(152): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(181): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(181): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(181): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(181): error C2059: erreur de syntaxe : ';'

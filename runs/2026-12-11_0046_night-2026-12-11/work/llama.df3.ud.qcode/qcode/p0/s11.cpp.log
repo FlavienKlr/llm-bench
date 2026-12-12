@@ -1,0 +1,22 @@
+s11.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s11.cpp(35): error C2039: 'key' n'est pas membre de 'std::pair<K,V>'
+        with
+        [
+            K=int,
+            V=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(250): note: voir la déclaration de 'std::pair<K,V>'
+        with
+        [
+            K=int,
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s11.cpp(35): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s11.cpp(82): note: voir la référence à l'instanciation classe modèle 'LRUCache<int,int>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s11.cpp(25): note: pendant la compilation de la fonction membre classe modèle 'void LRUCache<int,int>::put(const K &,const V &)'
+        with
+        [
+            K=int,
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s11.cpp(133): note: voir la première référence à « LRUCache<int,int>::put » dans « main::<lambda_1>::operator () »

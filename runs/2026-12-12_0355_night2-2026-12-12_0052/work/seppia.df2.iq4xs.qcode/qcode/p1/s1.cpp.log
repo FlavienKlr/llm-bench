@@ -1,0 +1,30 @@
+s1.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s1.cpp(154): error C3490: impossible de modifier 'sz_' car il est accessible via un objet const
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s1.cpp(232): error C2665: 'IntervalTree::IntervalTree' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s1.cpp(105): note: est peut-être 'IntervalTree::IntervalTree(const IntervalTree &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s1.cpp(232): note: 'IntervalTree::IntervalTree(const IntervalTree &)' : impossible de convertir l'argument 1 de 'initializer list' en 'const IntervalTree &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s1.cpp(232): note: Raison : impossible de convertir de 'initializer list' en 'const IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s1.cpp(108): note: ou       'IntervalTree::IntervalTree(std::vector<Interval,std::allocator<Interval>>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s1.cpp(232): note: 'IntervalTree::IntervalTree(std::vector<Interval,std::allocator<Interval>>)' : impossible de convertir l'argument 1 de 'initializer list' en 'std::vector<Interval,std::allocator<Interval>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s1.cpp(232): note: 'std::vector<Interval,std::allocator<Interval>>::vector(std::initializer_list<_Ty>,const _Alloc &)' : impossible de convertir l'argument 1 de 'initializer list' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=Interval,
+            _Alloc=std::allocator<Interval>
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s1.cpp(232): note: Élément '1' : pas de conversion de 'int' en '_Ty'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s1.cpp(232): note: Élément '2' : pas de conversion de 'int' en '_Ty'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s1.cpp(232): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s1.cpp(232): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list)'

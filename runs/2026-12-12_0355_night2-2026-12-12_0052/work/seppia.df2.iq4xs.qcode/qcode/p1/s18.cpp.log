@@ -1,0 +1,13 @@
+s18.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s18.cpp(106): error C2248: 'IntervalTree::build' : impossible d'accéder à private membre déclaré(e) dans la classe 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s18.cpp(23): note: voir la déclaration de 'IntervalTree::build'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s18.cpp(15): note: voir la déclaration de 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s18.cpp(136): error C2248: 'IntervalTree::build' : impossible d'accéder à private membre déclaré(e) dans la classe 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s18.cpp(23): note: voir la déclaration de 'IntervalTree::build'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s18.cpp(15): note: voir la déclaration de 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s18.cpp(162): error C2248: 'IntervalTree::build' : impossible d'accéder à private membre déclaré(e) dans la classe 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s18.cpp(23): note: voir la déclaration de 'IntervalTree::build'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s18.cpp(15): note: voir la déclaration de 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s18.cpp(179): error C2248: 'IntervalTree::build' : impossible d'accéder à private membre déclaré(e) dans la classe 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s18.cpp(23): note: voir la déclaration de 'IntervalTree::build'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.iq4xs.qcode\qcode\p1\s18.cpp(15): note: voir la déclaration de 'IntervalTree'

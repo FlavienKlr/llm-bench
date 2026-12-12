@@ -1,0 +1,211 @@
+s8.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(31): error C2665: 'std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>>::splice' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+        with
+        [
+            K=int,
+            V=std::string
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(1565): note: est peut-être 'void std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>>::splice(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,std::list<_Ty,std::allocator<_Ty>> &&,const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>)'
+        with
+        [
+            K=int,
+            V=std::string,
+            _Ty=std::pair<int,std::string>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(31): note: 'void std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>>::splice(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,std::list<_Ty,std::allocator<_Ty>> &&,const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>)' : impossible de convertir l'argument 2 de 'std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>>' en 'std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>> &&'
+        with
+        [
+            K=int,
+            V=std::string,
+            _Ty=std::pair<int,std::string>
+        ]
+        and
+        [
+            K=int,
+            V=std::string
+        ]
+        and
+        [
+            K=int,
+            V=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(31): note: Vous ne pouvez pas lier une lvalue à une référence rvalue
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(1545): note: ou       'void std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>>::splice(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,std::list<_Ty,std::allocator<_Ty>> &,const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>)'
+        with
+        [
+            K=int,
+            V=std::string,
+            _Ty=std::pair<int,std::string>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(31): note: 'void std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>>::splice(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,std::list<_Ty,std::allocator<_Ty>> &,const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>)' : impossible de convertir l'argument 3 de '_Ty2' en 'const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>'
+        with
+        [
+            K=int,
+            V=std::string,
+            _Ty=std::pair<int,std::string>
+        ]
+        and
+        [
+            _Ty2=std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>,std::string>
+        ]
+        and
+        [
+            _Ty=std::pair<int,std::string>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(31): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(31): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>, std::list<std::pair<K,V>,std::allocator<std::pair<K,V>>>, _Ty2)'
+        with
+        [
+            _Ty=std::pair<int,std::string>
+        ]
+        and
+        [
+            K=int,
+            V=std::string
+        ]
+        and
+        [
+            _Ty2=std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>,std::string>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(31): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(129): note: voir la référence à l'instanciation classe modèle 'LRUCache<int,std::string>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(25): note: pendant la compilation de la fonction membre classe modèle 'void LRUCache<int,std::string>::put(const K &,const V &)'
+        with
+        [
+            K=int,
+            V=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(130): note: voir la première référence à « LRUCache<int,std::string>::put » dans « main »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(41): error C2679: '=' binaire : aucun opérateur trouvé qui accepte un opérande de partie droite de type 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>' (ou il n'existe pas de conversion acceptable)
+        with
+        [
+            _Ty=std::pair<int,std::string>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(390): note: est peut-être 'std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V> &std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>::operator =(volatile const std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V> &)'
+        with
+        [
+            _Ty=std::pair<int,std::string>,
+            V=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(41): note: 'std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V> &std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>::operator =(volatile const std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V> &)' : impossible de convertir l'argument 2 de 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>' en 'volatile const std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V> &'
+        with
+        [
+            _Ty=std::pair<int,std::string>,
+            V=std::string
+        ]
+        and
+        [
+            _Ty=std::pair<int,std::string>
+        ]
+        and
+        [
+            _Ty=std::pair<int,std::string>,
+            V=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(41): note: Une référence non const peut uniquement être liée à lvalue
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(420): note: ou       'std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V> &std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>::operator =<std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>,0>(_Myself &&) noexcept(<expr>)'
+        with
+        [
+            _Ty=std::pair<int,std::string>,
+            V=std::string,
+            _Myself=std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>,std::string>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(41): note: 'std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V> &std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>::operator =<std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>,0>(_Myself &&) noexcept(<expr>)' : impossible de convertir l'argument 2 de 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>' en '_Myself &&'
+        with
+        [
+            _Ty=std::pair<int,std::string>,
+            V=std::string,
+            _Myself=std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>,std::string>
+        ]
+        and
+        [
+            _Ty=std::pair<int,std::string>
+        ]
+        and
+        [
+            _Myself=std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>,std::string>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(41): note: Raison : impossible de convertir de 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>' en '_Myself'
+        with
+        [
+            _Ty=std::pair<int,std::string>
+        ]
+        and
+        [
+            _Myself=std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>,std::string>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(41): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(396): note: ou       'std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V> &std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>::operator =<std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>,0>(const _Myself &) noexcept(<expr>)'
+        with
+        [
+            _Ty=std::pair<int,std::string>,
+            V=std::string,
+            _Myself=std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>,std::string>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(41): note: 'std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V> &std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>::operator =<std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>,0>(const _Myself &) noexcept(<expr>)' : impossible de convertir l'argument 2 de 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>' en 'const _Myself &'
+        with
+        [
+            _Ty=std::pair<int,std::string>,
+            V=std::string,
+            _Myself=std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>,std::string>
+        ]
+        and
+        [
+            _Ty=std::pair<int,std::string>
+        ]
+        and
+        [
+            _Myself=std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>,std::string>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(41): note: Raison : impossible de convertir de 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>' en 'const _Myself'
+        with
+        [
+            _Ty=std::pair<int,std::string>
+        ]
+        and
+        [
+            _Myself=std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>,std::string>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(41): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(469): note: ou       'std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V> &std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>::operator =(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+        with
+        [
+            _Ty=std::pair<int,std::string>,
+            V=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(41): note: 'std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V> &std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>::operator =(std::pair<_Other1,_Other2> &&) noexcept(<expr>)' : nous n’avons pas pu déduire modèle de l'argument 'std::pair<_Other1,_Other2> &&' de 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>'.
+        with
+        [
+            _Ty=std::pair<int,std::string>,
+            V=std::string
+        ]
+        and
+        [
+            _Ty=std::pair<int,std::string>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(444): note: ou       'std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V> &std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>::operator =(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+        with
+        [
+            _Ty=std::pair<int,std::string>,
+            V=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(41): note: 'std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V> &std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>::operator =(const std::pair<_Other1,_Other2> &) noexcept(<expr>)' : nous n’avons pas pu déduire modèle de l'argument 'const std::pair<_Other1,_Other2> &' de 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>'.
+        with
+        [
+            _Ty=std::pair<int,std::string>,
+            V=std::string
+        ]
+        and
+        [
+            _Ty=std::pair<int,std::string>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s8.cpp(41): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::pair<std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>,V>, std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>)'
+        with
+        [
+            _Ty=std::pair<int,std::string>,
+            V=std::string
+        ]
+        and
+        [
+            _Ty=std::pair<int,std::string>
+        ]

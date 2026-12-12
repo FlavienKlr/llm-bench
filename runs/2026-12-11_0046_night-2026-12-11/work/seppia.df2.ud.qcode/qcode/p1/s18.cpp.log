@@ -1,0 +1,179 @@
+s18.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(19): error C2440: 'initialisation' : impossible de convertir de 'std::vector<int,std::allocator<int>>' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(19): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(19): error C2439: 'Node::loStarts' : impossible d'initialiser le membre
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(13): note: voir la déclaration de 'Node::loStarts'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(97): error C2665: 'std::vector<Node,std::allocator<Node>>::push_back' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(939): note: est peut-être 'void std::vector<Node,std::allocator<Node>>::push_back(_Ty &&)'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(97): note: 'void std::vector<Node,std::allocator<Node>>::push_back(_Ty &&)' : impossible de convertir l'argument 1 de 'Node *' en '_Ty &&'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: Raison : impossible de convertir de 'Node *' en '_Ty'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: 'Node::Node' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(20): note: est peut-être 'Node::Node(Node &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: 'Node::Node(Node &&)' : impossible de convertir l'argument 1 de 'Node *' en 'Node &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: Raison : impossible de convertir de 'Node *' en 'Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(20): note: ou       'Node::Node(const Node &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: 'Node::Node(const Node &)' : impossible de convertir l'argument 1 de 'Node *' en 'const Node &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: Raison : impossible de convertir de 'Node *' en 'const Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(935): note: ou       'void std::vector<Node,std::allocator<Node>>::push_back(const _Ty &)'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(97): note: 'void std::vector<Node,std::allocator<Node>>::push_back(const _Ty &)' : impossible de convertir l'argument 1 de 'Node *' en 'const _Ty &'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: Raison : impossible de convertir de 'Node *' en 'const _Ty'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: 'Node::Node' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(20): note: est peut-être 'Node::Node(Node &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: 'Node::Node(Node &&)' : impossible de convertir l'argument 1 de 'Node *' en 'Node &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: Raison : impossible de convertir de 'Node *' en 'Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(20): note: ou       'Node::Node(const Node &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: 'Node::Node(const Node &)' : impossible de convertir l'argument 1 de 'Node *' en 'const Node &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: Raison : impossible de convertir de 'Node *' en 'const Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(98): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(97): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(111): error C2664: 'void IntervalTree::insertSorted(std::vector<int,std::allocator<int>> &,int)' : impossible de convertir l'argument 1 de 'int' en 'std::vector<int,std::allocator<int>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(191): note: voir la déclaration de 'IntervalTree::insertSorted'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(111): note: lors de la tentative de mise en correspondance de la liste des arguments '(int, int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(114): error C2664: 'void IntervalTree::insertSorted(std::vector<int,std::allocator<int>> &,int)' : impossible de convertir l'argument 1 de 'int' en 'std::vector<int,std::allocator<int>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(191): note: voir la déclaration de 'IntervalTree::insertSorted'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(114): note: lors de la tentative de mise en correspondance de la liste des arguments '(int, int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(124): error C2665: 'std::vector<Node,std::allocator<Node>>::push_back' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(939): note: est peut-être 'void std::vector<Node,std::allocator<Node>>::push_back(_Ty &&)'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(124): note: 'void std::vector<Node,std::allocator<Node>>::push_back(_Ty &&)' : impossible de convertir l'argument 1 de 'Node *' en '_Ty &&'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: Raison : impossible de convertir de 'Node *' en '_Ty'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: 'Node::Node' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(20): note: est peut-être 'Node::Node(Node &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: 'Node::Node(Node &&)' : impossible de convertir l'argument 1 de 'Node *' en 'Node &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: Raison : impossible de convertir de 'Node *' en 'Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(20): note: ou       'Node::Node(const Node &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: 'Node::Node(const Node &)' : impossible de convertir l'argument 1 de 'Node *' en 'const Node &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: Raison : impossible de convertir de 'Node *' en 'const Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(935): note: ou       'void std::vector<Node,std::allocator<Node>>::push_back(const _Ty &)'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(124): note: 'void std::vector<Node,std::allocator<Node>>::push_back(const _Ty &)' : impossible de convertir l'argument 1 de 'Node *' en 'const _Ty &'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: Raison : impossible de convertir de 'Node *' en 'const _Ty'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: 'Node::Node' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(20): note: est peut-être 'Node::Node(Node &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: 'Node::Node(Node &&)' : impossible de convertir l'argument 1 de 'Node *' en 'Node &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: Raison : impossible de convertir de 'Node *' en 'Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(20): note: ou       'Node::Node(const Node &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: 'Node::Node(const Node &)' : impossible de convertir l'argument 1 de 'Node *' en 'const Node &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: Raison : impossible de convertir de 'Node *' en 'const Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(125): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(124): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(129): error C2664: 'void IntervalTree::insertSorted(std::vector<int,std::allocator<int>> &,int)' : impossible de convertir l'argument 1 de 'int' en 'std::vector<int,std::allocator<int>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(191): note: voir la déclaration de 'IntervalTree::insertSorted'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(129): note: lors de la tentative de mise en correspondance de la liste des arguments '(int, int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): error C2665: 'std::vector<Node,std::allocator<Node>>::push_back' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(939): note: est peut-être 'void std::vector<Node,std::allocator<Node>>::push_back(_Ty &&)'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: 'void std::vector<Node,std::allocator<Node>>::push_back(_Ty &&)' : impossible de convertir l'argument 1 de 'Node *' en '_Ty &&'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: Raison : impossible de convertir de 'Node *' en '_Ty'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: 'Node::Node' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(20): note: est peut-être 'Node::Node(Node &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: 'Node::Node(Node &&)' : impossible de convertir l'argument 1 de 'Node *' en 'Node &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: Raison : impossible de convertir de 'Node *' en 'Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(20): note: ou       'Node::Node(const Node &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: 'Node::Node(const Node &)' : impossible de convertir l'argument 1 de 'Node *' en 'const Node &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: Raison : impossible de convertir de 'Node *' en 'const Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(935): note: ou       'void std::vector<Node,std::allocator<Node>>::push_back(const _Ty &)'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: 'void std::vector<Node,std::allocator<Node>>::push_back(const _Ty &)' : impossible de convertir l'argument 1 de 'Node *' en 'const _Ty &'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: Raison : impossible de convertir de 'Node *' en 'const _Ty'
+        with
+        [
+            _Ty=Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: 'Node::Node' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(20): note: est peut-être 'Node::Node(Node &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: 'Node::Node(Node &&)' : impossible de convertir l'argument 1 de 'Node *' en 'Node &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: Raison : impossible de convertir de 'Node *' en 'Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(20): note: ou       'Node::Node(const Node &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: 'Node::Node(const Node &)' : impossible de convertir l'argument 1 de 'Node *' en 'const Node &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: Raison : impossible de convertir de 'Node *' en 'const Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(136): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(147): error C2664: 'void IntervalTree::removeOne(std::vector<int,std::allocator<int>> &,int)' : impossible de convertir l'argument 1 de 'int' en 'std::vector<int,std::allocator<int>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(196): note: voir la déclaration de 'IntervalTree::removeOne'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(147): note: lors de la tentative de mise en correspondance de la liste des arguments '(int, int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(150): error C2664: 'void IntervalTree::removeOne(std::vector<int,std::allocator<int>> &,int)' : impossible de convertir l'argument 1 de 'int' en 'std::vector<int,std::allocator<int>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(196): note: voir la déclaration de 'IntervalTree::removeOne'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(150): note: lors de la tentative de mise en correspondance de la liste des arguments '(int, int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(164): error C2664: 'void IntervalTree::removeOne(std::vector<int,std::allocator<int>> &,int)' : impossible de convertir l'argument 1 de 'int' en 'std::vector<int,std::allocator<int>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(196): note: voir la déclaration de 'IntervalTree::removeOne'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s18.cpp(164): note: lors de la tentative de mise en correspondance de la liste des arguments '(int, int)'

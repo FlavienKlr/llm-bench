@@ -1,0 +1,21 @@
+s0.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s0.cpp(122): error C2672: 'mru_is' : fonction correspondante surchargée introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s0.cpp(91): note: est peut-être 'bool mru_is(const std::vector<Key,std::allocator<_Ty>> &,std::initializer_list<_Elem>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s0.cpp(122): note: 'bool mru_is(const std::vector<Key,std::allocator<_Ty>> &,std::initializer_list<_Elem>)': paramètre modèle 'Key' ambigu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s0.cpp(122): note: est peut-être 'const char *'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s0.cpp(122): note: ou       'Key'
+        with
+        [
+            Key=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s0.cpp(122): note: 'bool mru_is(const std::vector<Key,std::allocator<_Ty>> &,std::initializer_list<_Elem>)' : nous n’avons pas pu déduire modèle de l'argument '_Elem' de 'const char [2]'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s0.cpp(127): error C2672: 'mru_is' : fonction correspondante surchargée introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s0.cpp(91): note: est peut-être 'bool mru_is(const std::vector<Key,std::allocator<_Ty>> &,std::initializer_list<_Elem>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s0.cpp(127): note: 'bool mru_is(const std::vector<Key,std::allocator<_Ty>> &,std::initializer_list<_Elem>)': paramètre modèle 'Key' ambigu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s0.cpp(127): note: est peut-être 'const char *'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s0.cpp(127): note: ou       'Key'
+        with
+        [
+            Key=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s0.cpp(127): note: 'bool mru_is(const std::vector<Key,std::allocator<_Ty>> &,std::initializer_list<_Elem>)' : nous n’avons pas pu déduire modèle de l'argument '_Elem' de 'const char [2]'.

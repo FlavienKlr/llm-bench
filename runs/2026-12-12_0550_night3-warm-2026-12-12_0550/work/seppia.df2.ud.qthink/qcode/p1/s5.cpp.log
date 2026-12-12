@@ -1,0 +1,16 @@
+s5.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(98): error C2065: 'function' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(98): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(98): error C2143: erreur de syntaxe : absence de ';' avant '{'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(98): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(99): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(100): error C2065: 'self' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(100): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(100): error C3861: 'self' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(100): error C2065: 'self' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(100): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(100): error C3861: 'self' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(100): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(100): error C2541: 'delete' : impossible de détruire des objets qui ne sont pas des pointeurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(101): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(101): error C2059: erreur de syntaxe : ')'

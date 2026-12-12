@@ -1,0 +1,13 @@
+{
+ "imported": true,
+ "imported_from": "qwen4-bench-2026-12-09/results-qcode.jsonl (labels v2-*)",
+ "harness_version": "1",
+ "note": "Compile-and-run test before llm-bench (qcode.py v2, 2026-12-10): same two prompts as harness.QPROMPTS, same 8192-token cap, same MSVC flags (/Zc:lambda /permissive-), server-default sampler, 20 samples per prompt. The earlier v1 labels (3000-token cap, which cut 30-70 % of answers) are not imported. Same engines and models as 2026-12-09_overnight-import.",
+ "scenarios": [
+  "llama.df3.ud.qcode",
+  "llama_base.plain.ud.qcode",
+  "seppia.df2-int8.ud.qcode",
+  "seppia.df2.iq4xs.qcode",
+  "seppia.df2.ud.qcode"
+ ]
+}

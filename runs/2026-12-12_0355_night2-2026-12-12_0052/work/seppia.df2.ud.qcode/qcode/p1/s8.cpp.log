@@ -1,0 +1,30 @@
+s8.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(89): error C2664: 'int IntervalTree::mx(const std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>> &)' : impossible de convertir l'argument 1 de 'const IntervalTree::Node *' en 'const std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(89): note: Raison : impossible de convertir de 'const IntervalTree::Node *' en 'const std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(89): note: 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(const std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>> &)' : impossible de convertir l'argument 1 de 'const IntervalTree::Node *' en 'const std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(89): note: Raison : impossible de convertir de 'const IntervalTree::Node *' en 'const std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(89): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3422): note: est peut-être 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(std::unique_ptr<_Ux,_Dx> &&) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3414): note: ou       'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>> &&) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3411): note: ou       'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(IntervalTree::Node *,std::default_delete<IntervalTree::Node> &&)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3406): note: ou       'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(IntervalTree::Node *,_Dx &&) noexcept'
+        with
+        [
+            _Dx=std::default_delete<IntervalTree::Node>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3402): note: ou       'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(IntervalTree::Node *,const _Dx &) noexcept'
+        with
+        [
+            _Dx=std::default_delete<IntervalTree::Node>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3389): note: ou       'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(std::nullptr_t) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3386): note: ou       'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(void) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(89): note: lors de la tentative de mise en correspondance de la liste des arguments '(const IntervalTree::Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(24): note: voir la déclaration de 'IntervalTree::mx'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(89): note: lors de la tentative de mise en correspondance de la liste des arguments '(const IntervalTree::Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(157): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(157): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(157): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(169): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(169): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s8.cpp(169): error C2059: erreur de syntaxe : ';'

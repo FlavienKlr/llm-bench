@@ -1,0 +1,89 @@
+s19.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(156): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(156): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(156): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(156): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(160): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(160): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(160): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(160): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(166): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(166): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(166): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(166): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(179): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(179): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(179): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(179): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(184): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(184): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(184): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(184): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(188): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(188): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(188): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(188): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(192): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(192): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(192): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(192): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(196): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(196): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(196): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(196): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(210): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(210): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(210): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(210): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(226): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(226): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(226): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(226): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(246): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(246): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(246): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s19.cpp(246): error C2059: erreur de syntaxe : ';'

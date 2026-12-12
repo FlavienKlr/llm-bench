@@ -1,0 +1,31 @@
+s4.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(53): error C2676: '[' binaire : 'std::multiset<IntervalTree::Interval,std::less<IntervalTree::Interval>,std::allocator<IntervalTree::Interval>>' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(53): error C2672: 'std::max' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(88): note: est peut-être '_Ty std::max(std::initializer_list<_Elem>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(53): note: '_Ty std::max(std::initializer_list<_Elem>)' : nous n’avons pas pu déduire modèle de l'argument 'std::initializer_list<_Elem>' de '_Ty'.
+        with
+        [
+            _Ty=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(85): note: ou       '_Ty std::max(std::initializer_list<_Elem>,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(53): note: '_Ty std::max(std::initializer_list<_Elem>,_Pr)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(77): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(53): note: 'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(67): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(53): note: 'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)' : attend des arguments 3 - 1 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(55): error C2676: '[' binaire : 'std::multiset<IntervalTree::Interval,std::less<IntervalTree::Interval>,std::allocator<IntervalTree::Interval>>' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(63): error C2676: '[' binaire : 'std::multiset<IntervalTree::Interval,std::less<IntervalTree::Interval>,std::allocator<IntervalTree::Interval>>' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(65): error C2676: '[' binaire : 'std::multiset<IntervalTree::Interval,std::less<IntervalTree::Interval>,std::allocator<IntervalTree::Interval>>' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(65): error C2672: 'std::max' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(88): note: est peut-être '_Ty std::max(std::initializer_list<_Elem>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(65): note: '_Ty std::max(std::initializer_list<_Elem>)' : nous n’avons pas pu déduire modèle de l'argument 'std::initializer_list<_Elem>' de '_Ty'.
+        with
+        [
+            _Ty=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(85): note: ou       '_Ty std::max(std::initializer_list<_Elem>,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(65): note: '_Ty std::max(std::initializer_list<_Elem>,_Pr)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(77): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(65): note: 'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(67): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s4.cpp(65): note: 'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)' : attend des arguments 3 - 1 fournis.

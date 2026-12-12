@@ -1,0 +1,28 @@
+s2.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(59): error C2039: 'unordered_map' n'est pas membre de 'std'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\iostream(19): note: voir la déclaration de 'std'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(59): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(11): note: lors de la compilation du modèle de classe 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(59): error C2143: erreur de syntaxe : absence de ';' avant '<'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(59): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(59): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(17): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(18): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(17): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(18): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(26): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(27): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(34): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(38): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(26): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(27): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(34): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(38): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(43): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(44): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(46): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(43): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(44): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(46): error C2065: 'map_' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(52): error C3861: 'map_' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s2.cpp(52): error C2065: 'map_' : identificateur non déclaré

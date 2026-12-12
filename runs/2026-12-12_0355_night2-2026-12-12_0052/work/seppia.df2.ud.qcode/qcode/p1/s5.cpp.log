@@ -1,0 +1,59 @@
+s5.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(42): error C2556: 'int IntervalTree::build(int,int)' : la fonction surchargée ne diffère que par le type de retour de 'void IntervalTree::build(int,int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(21): note: voir la déclaration de 'IntervalTree::build'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(42): error C2371: 'IntervalTree::build' : redéfinition ; types de base différents
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(21): note: voir la déclaration de 'IntervalTree::build'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(43): error C2059: erreur de syntaxe : 'if'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(43): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(47): error C3927: '->' : l'utilisation d'un type de retour de fin n'est pas autorisée après un déclarateur qui n'est pas un déclarateur de fonction
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(47): error C3484: erreur de syntaxe : '->' attendu avant le type de retour
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(47): error C3613: type de retour manquant après '->' ('int' pris par défaut)
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(47): error C3646: 'push_back' : spécificateur de substitution inconnu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(47): error C2059: erreur de syntaxe : '('
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(47): error C2334: jetons inattendus avant '{' ; corps apparent de la fonction ignoré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(47): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(47): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(52): error C2059: erreur de syntaxe : 'for'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(52): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(52): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(52): error C2143: erreur de syntaxe : absence de ';' avant '<='
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(52): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(52): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(52): error C2143: erreur de syntaxe : absence de ';' avant '++'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(52): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(52): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(52): error C2334: jetons inattendus avant '{' ; corps apparent de la fonction ignoré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(56): error C2061: erreur de syntaxe : identificateur 'pts'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(56): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(56): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(56): error C2838: 'sort' : nom qualifié non conforme dans une déclaration de membre
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(57): error C3927: '->' : l'utilisation d'un type de retour de fin n'est pas autorisée après un déclarateur qui n'est pas un déclarateur de fonction
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(57): error C3484: erreur de syntaxe : '->' attendu avant le type de retour
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(57): error C3613: type de retour manquant après '->' ('int' pris par défaut)
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(57): error C3646: 'erase' : spécificateur de substitution inconnu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(57): error C2059: erreur de syntaxe : '('
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(57): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(60): error C2131: l'expression n'a pas été évaluée en constante
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(60): note: nous avons rencontré une (sous-)expression non constante
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(60): error C3927: '->' : l'utilisation d'un type de retour de fin n'est pas autorisée après un déclarateur qui n'est pas un déclarateur de fonction
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(60): error C3484: erreur de syntaxe : '->' attendu avant le type de retour
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(60): error C3613: type de retour manquant après '->' ('int' pris par défaut)
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(60): error C3646: 'center' : spécificateur de substitution inconnu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(60): error C2059: erreur de syntaxe : '='
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(60): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(61): error C2059: erreur de syntaxe : 'for'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(61): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(61): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(61): error C2143: erreur de syntaxe : absence de ';' avant '<='
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(61): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(61): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(61): error C2143: erreur de syntaxe : absence de ';' avant '++'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(61): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(61): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(61): error C2334: jetons inattendus avant '{' ; corps apparent de la fonction ignoré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(71): error C2062: type 'void' inattendu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(71): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(73): error C2059: erreur de syntaxe : 'return'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(73): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(75): error C2059: erreur de syntaxe : '}'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p1\s5.cpp(75): error C2143: erreur de syntaxe : absence de ';' avant '}'

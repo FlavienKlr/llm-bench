@@ -1,0 +1,38 @@
+s16.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(67): error C2039: 'function' n'est pas membre de 'std'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(29): note: voir la déclaration de 'std'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(67): error C2065: 'function' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(67): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(67): error C2143: erreur de syntaxe : absence de ';' avant '{'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(68): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(69): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(69): error C3861: 'rec' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(70): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(70): error C3861: 'rec' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(71): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(71): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(72): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(72): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(72): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(72): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(72): error C2672: 'std::max' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(88): note: est peut-être '_Ty std::max(std::initializer_list<_Elem>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(85): note: ou       '_Ty std::max(std::initializer_list<_Elem>,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(72): note: '_Ty std::max(std::initializer_list<_Elem>,_Pr)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(77): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(72): note: 'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(67): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(72): note: 'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)' : attend des arguments 3 - 1 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(73): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(73): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(73): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(73): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(73): error C2672: 'std::max' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(88): note: est peut-être '_Ty std::max(std::initializer_list<_Elem>)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(85): note: ou       '_Ty std::max(std::initializer_list<_Elem>,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(73): note: '_Ty std::max(std::initializer_list<_Elem>,_Pr)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(77): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(73): note: 'const _Ty &std::max(const _Ty &,const _Ty &) noexcept(<expr>)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(67): note: ou       'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(73): note: 'const _Ty &std::max(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)' : attend des arguments 3 - 1 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s16.cpp(75): error C3861: 'rec' : identificateur introuvable

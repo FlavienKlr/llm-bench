@@ -1,0 +1,7 @@
+s18.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s18.cpp(212): error C2440: 'initialisation' : impossible de convertir de '_Ty' en 'int'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s18.cpp(212): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé

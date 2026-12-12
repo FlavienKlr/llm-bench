@@ -1,0 +1,42 @@
+s13.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8923): error C3889: appel à un objet de type classe « std::less<void> » : opérateur d’appel correspondant introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\type_traits(2553): note: est peut-être 'unknown-type std::less<void>::operator ()(_Ty1 &&,_Ty2 &&) noexcept(<expr>) const'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8923): note: La spécialisation du modèle de fonction 'unknown-type std::less<void>::operator ()(_Ty1 &&,_Ty2 &&) noexcept(<expr>) const' a échouée.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8923): note: Avec les arguments template suivants :
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8923): note: '_Ty1=Interval &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8923): note: '_Ty2=Interval &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\type_traits(2555): note: '<' binaire : 'Interval' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8923): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p1\s13.cpp(78): note: voir la référence à l'instanciation de la fonction modèle 'void std::sort<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>>(const _RanIt,const _RanIt)' en cours de compilation
+        with
+        [
+            _Ty=Interval,
+            _RanIt=std::_Vector_iterator<std::_Vector_val<std::_Simple_types<Interval>>>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9090): note: voir la référence à l'instanciation de la fonction modèle 'void std::sort<_RanIt,std::less<void>>(const _RanIt,const _RanIt,_Pr)' en cours de compilation
+        with
+        [
+            _RanIt=std::_Vector_iterator<std::_Vector_val<std::_Simple_types<Interval>>>,
+            _Pr=std::less<void>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9085): note: voir la référence à l'instanciation de la fonction modèle 'void std::_Sort_unchecked<Interval*,_Fn>(_RanIt,_RanIt,__int64,_Pr)' en cours de compilation
+        with
+        [
+            _Fn=std::less<void>,
+            _RanIt=Interval *,
+            _Pr=std::less<void>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9055): note: voir la référence à l'instanciation de la fonction modèle '_BidIt std::_Insertion_sort_unchecked<_RanIt,_Pr>(const _BidIt,const _BidIt,_Pr)' en cours de compilation
+        with
+        [
+            _BidIt=Interval *,
+            _RanIt=Interval *,
+            _Pr=std::less<void>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8927): error C3889: appel à un objet de type classe « std::less<void> » : opérateur d’appel correspondant introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\type_traits(2553): note: est peut-être 'unknown-type std::less<void>::operator ()(_Ty1 &&,_Ty2 &&) noexcept(<expr>) const'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8927): note: La spécialisation du modèle de fonction 'unknown-type std::less<void>::operator ()(_Ty1 &&,_Ty2 &&) noexcept(<expr>) const' a échouée.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8927): note: Avec les arguments template suivants :
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8927): note: '_Ty1=Interval &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(8927): note: '_Ty2=Interval &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\type_traits(2555): note: '<' binaire : 'Interval' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini

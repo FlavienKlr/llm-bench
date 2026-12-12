@@ -1,0 +1,25 @@
+s6.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qthink\qcode\p0\s6.cpp(100): error C2665: 'LruCache<int,std::string>::get' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qthink\qcode\p0\s6.cpp(23): note: est peut-être 'bool LruCache<int,std::string>::get(const Key &,Value &)'
+        with
+        [
+            Key=int,
+            Value=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qthink\qcode\p0\s6.cpp(100): note: 'bool LruCache<int,std::string>::get(const Key &,Value &)' : impossible de convertir l'argument 1 de 'const char [2]' en 'const Key &'
+        with
+        [
+            Key=int,
+            Value=std::string
+        ]
+        and
+        [
+            Key=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qthink\qcode\p0\s6.cpp(100): note: Raison : impossible de convertir de 'const char [2]' en 'const Key'
+        with
+        [
+            Key=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qthink\qcode\p0\s6.cpp(100): note: Aucun contexte dans lequel cette conversion est possible
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qthink\qcode\p0\s6.cpp(100): note: lors de la tentative de mise en correspondance de la liste des arguments '(const char [2], std::string)'

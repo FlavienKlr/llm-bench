@@ -1,0 +1,7 @@
+s1.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s1.cpp(109): error C2512: 'IntervalTree' : aucun constructeur par défaut approprié disponible
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s1.cpp(16): note: voir la déclaration de 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s1.cpp(151): error C2512: 'IntervalTree' : aucun constructeur par défaut approprié disponible
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s1.cpp(16): note: voir la déclaration de 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s1.cpp(166): error C2512: 'IntervalTree' : aucun constructeur par défaut approprié disponible
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.ud.qthink\qcode\p1\s1.cpp(16): note: voir la déclaration de 'IntervalTree'

@@ -1,0 +1,23 @@
+s13.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(107): error C2039: 'function' n'est pas membre de 'std'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(29): note: voir la déclaration de 'std'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(107): error C2065: 'function' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(107): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(107): error C2143: erreur de syntaxe : absence de ';' avant '{'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(108): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(108): error C2561: 'IntervalTree::size' : la fonction doit retourner une valeur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(104): note: voir la déclaration de 'IntervalTree::size'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(110): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(110): error C3861: 'cnt' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(111): error C2065: 'n' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(111): error C3861: 'cnt' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(113): error C3861: 'cnt' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(138): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(138): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(138): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(143): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(143): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(143): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(160): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(160): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(160): error C2059: erreur de syntaxe : ';'

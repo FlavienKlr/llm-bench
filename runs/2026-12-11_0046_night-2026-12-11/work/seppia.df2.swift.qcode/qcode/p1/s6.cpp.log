@@ -1,0 +1,19 @@
+s6.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s6.cpp(176): error C2676: '==' binaire : 'const Interval' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s6.cpp(178): error C2676: '==' binaire : 'const Interval' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s6.cpp(224): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s6.cpp(224): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s6.cpp(224): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s6.cpp(224): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s6.cpp(227): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s6.cpp(227): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s6.cpp(227): error C2676: '==' binaire : '_Ty' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s6.cpp(227): error C2059: erreur de syntaxe : ';'

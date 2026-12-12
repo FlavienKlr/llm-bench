@@ -1,0 +1,7 @@
+s15.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s15.cpp(105): error C2664: 'void IntervalTree::pull(std::unique_ptr<Node,std::default_delete<Node>> &)' : impossible de convertir l'argument 1 de 'Node *' en 'std::unique_ptr<Node,std::default_delete<Node>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s15.cpp(34): note: voir la déclaration de 'IntervalTree::pull'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s15.cpp(105): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s15.cpp(154): error C2664: 'void IntervalTree::pull(std::unique_ptr<Node,std::default_delete<Node>> &)' : impossible de convertir l'argument 1 de 'Node *' en 'std::unique_ptr<Node,std::default_delete<Node>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s15.cpp(34): note: voir la déclaration de 'IntervalTree::pull'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s15.cpp(154): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'

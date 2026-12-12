@@ -1,0 +1,11 @@
+s8.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s8.cpp(281): error C2668: 'ITree::ITree' : appel ambigu à une fonction surchargée
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s8.cpp(251): note: est peut-être 'ITree::ITree(ITree &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s8.cpp(251): note: ou       'ITree::ITree(const ITree &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s8.cpp(210): note: ou       'ITree::ITree(std::vector<std::pair<int,int>,std::allocator<std::pair<int,int>>>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s8.cpp(281): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s8.cpp(288): error C2668: 'ITree::ITree' : appel ambigu à une fonction surchargée
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s8.cpp(251): note: est peut-être 'ITree::ITree(ITree &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s8.cpp(251): note: ou       'ITree::ITree(const ITree &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s8.cpp(210): note: ou       'ITree::ITree(std::vector<std::pair<int,int>,std::allocator<std::pair<int,int>>>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s8.cpp(288): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list)'

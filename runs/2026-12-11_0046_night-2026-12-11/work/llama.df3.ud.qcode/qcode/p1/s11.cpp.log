@@ -1,0 +1,41 @@
+s11.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(47): error C2562: 'IntervalTree::updateMax' : fonction 'void' retournant une valeur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(44): note: voir la déclaration de 'IntervalTree::updateMax'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(59): error C2440: '<function-style-cast>' : impossible de convertir de 'Interval *' en 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(59): note: 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(const std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>> &)' : impossible de convertir l'argument 1 de 'Interval *' en 'const std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(59): note: Raison : impossible de convertir de 'Interval *' en 'const std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3422): note: est peut-être 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(std::unique_ptr<_Ux,_Dx> &&) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3414): note: ou       'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>> &&) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3411): note: ou       'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(IntervalTree::Node *,std::default_delete<IntervalTree::Node> &&)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3406): note: ou       'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(IntervalTree::Node *,_Dx &&) noexcept'
+        with
+        [
+            _Dx=std::default_delete<IntervalTree::Node>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3402): note: ou       'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(IntervalTree::Node *,const _Dx &) noexcept'
+        with
+        [
+            _Dx=std::default_delete<IntervalTree::Node>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3399): note: ou       'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(IntervalTree::Node *) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3389): note: ou       'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(std::nullptr_t) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3386): note: ou       'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(void) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(59): note: lors de la tentative de mise en correspondance de la liste des arguments '(Interval *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(58): error C2440: 'cast de type' : impossible de convertir de '_FwdIt' en 'int'
+        with
+        [
+            _FwdIt=std::_Vector_iterator<std::_Vector_val<std::_Simple_types<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(58): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(69): error C2440: '=' : impossible de convertir de 'void' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(69): note: Les expressions de type void ne peuvent pas être converties en d'autres types
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(78): error C2440: '=' : impossible de convertir de 'void' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(78): note: Les expressions de type void ne peuvent pas être converties en d'autres types
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(82): error C2440: '=' : impossible de convertir de 'void' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(82): note: Les expressions de type void ne peuvent pas être converties en d'autres types
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(120): error C2440: '=' : impossible de convertir de 'void' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(120): note: Les expressions de type void ne peuvent pas être converties en d'autres types
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(130): error C2440: '=' : impossible de convertir de 'void' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(130): note: Les expressions de type void ne peuvent pas être converties en d'autres types
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(134): error C2440: '=' : impossible de convertir de 'void' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(134): note: Les expressions de type void ne peuvent pas être converties en d'autres types

@@ -1,0 +1,121 @@
+s6.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): error C2665: 'std::vector<std::shared_ptr<Node>,std::allocator<std::shared_ptr<Node>>>::push_back' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(939): note: est peut-être 'void std::vector<std::shared_ptr<Node>,std::allocator<std::shared_ptr<Node>>>::push_back(_Ty &&)'
+        with
+        [
+            _Ty=std::shared_ptr<Node>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): note: 'void std::vector<std::shared_ptr<Node>,std::allocator<std::shared_ptr<Node>>>::push_back(_Ty &&)' : impossible de convertir l'argument 1 de 'int' en '_Ty &&'
+        with
+        [
+            _Ty=std::shared_ptr<Node>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): note: Raison : impossible de convertir de 'int' en '_Ty'
+        with
+        [
+            _Ty=std::shared_ptr<Node>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): note: 'std::shared_ptr<Node>::shared_ptr' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1601): note: est peut-être 'std::shared_ptr<Node>::shared_ptr(std::nullptr_t) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): note: 'std::shared_ptr<Node>::shared_ptr(std::nullptr_t) noexcept' : impossible de convertir l'argument 1 de 'int' en 'std::nullptr_t'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): note: seule une constante pointeur null peut être convertie en nullptr_t
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1696): note: ou       'std::shared_ptr<Node>::shared_ptr(std::unique_ptr<_Ux,_Dx> &&)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1672): note: ou       'std::shared_ptr<Node>::shared_ptr(std::shared_ptr<_Ty2> &&) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1662): note: ou       'std::shared_ptr<Node>::shared_ptr(const std::shared_ptr<_Ty2> &) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1652): note: ou       'std::shared_ptr<Node>::shared_ptr(std::shared_ptr<_Ty2> &&,Node *) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1646): note: ou       'std::shared_ptr<Node>::shared_ptr(const std::shared_ptr<_Ty2> &,Node *) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1641): note: ou       'std::shared_ptr<Node>::shared_ptr(std::nullptr_t,_Dx,_Alloc)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1635): note: ou       'std::shared_ptr<Node>::shared_ptr(std::nullptr_t,_Dx)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1629): note: ou       'std::shared_ptr<Node>::shared_ptr(_Ux *,_Dx,_Alloc)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1621): note: ou       'std::shared_ptr<Node>::shared_ptr(_Ux *,_Dx)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(935): note: ou       'void std::vector<std::shared_ptr<Node>,std::allocator<std::shared_ptr<Node>>>::push_back(const _Ty &)'
+        with
+        [
+            _Ty=std::shared_ptr<Node>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): note: 'void std::vector<std::shared_ptr<Node>,std::allocator<std::shared_ptr<Node>>>::push_back(const _Ty &)' : impossible de convertir l'argument 1 de 'int' en 'const _Ty &'
+        with
+        [
+            _Ty=std::shared_ptr<Node>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): note: Raison : impossible de convertir de 'int' en 'const _Ty'
+        with
+        [
+            _Ty=std::shared_ptr<Node>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): note: 'std::shared_ptr<Node>::shared_ptr' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1601): note: est peut-être 'std::shared_ptr<Node>::shared_ptr(std::nullptr_t) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): note: 'std::shared_ptr<Node>::shared_ptr(std::nullptr_t) noexcept' : impossible de convertir l'argument 1 de 'int' en 'std::nullptr_t'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): note: seule une constante pointeur null peut être convertie en nullptr_t
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1696): note: ou       'std::shared_ptr<Node>::shared_ptr(std::unique_ptr<_Ux,_Dx> &&)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1672): note: ou       'std::shared_ptr<Node>::shared_ptr(std::shared_ptr<_Ty2> &&) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1662): note: ou       'std::shared_ptr<Node>::shared_ptr(const std::shared_ptr<_Ty2> &) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1652): note: ou       'std::shared_ptr<Node>::shared_ptr(std::shared_ptr<_Ty2> &&,Node *) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1646): note: ou       'std::shared_ptr<Node>::shared_ptr(const std::shared_ptr<_Ty2> &,Node *) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1641): note: ou       'std::shared_ptr<Node>::shared_ptr(std::nullptr_t,_Dx,_Alloc)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1635): note: ou       'std::shared_ptr<Node>::shared_ptr(std::nullptr_t,_Dx)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1629): note: ou       'std::shared_ptr<Node>::shared_ptr(_Ux *,_Dx,_Alloc)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1621): note: ou       'std::shared_ptr<Node>::shared_ptr(_Ux *,_Dx)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(56): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): error C2665: 'std::vector<std::shared_ptr<Node>,std::allocator<std::shared_ptr<Node>>>::push_back' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(939): note: est peut-être 'void std::vector<std::shared_ptr<Node>,std::allocator<std::shared_ptr<Node>>>::push_back(_Ty &&)'
+        with
+        [
+            _Ty=std::shared_ptr<Node>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): note: 'void std::vector<std::shared_ptr<Node>,std::allocator<std::shared_ptr<Node>>>::push_back(_Ty &&)' : impossible de convertir l'argument 1 de 'int' en '_Ty &&'
+        with
+        [
+            _Ty=std::shared_ptr<Node>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): note: Raison : impossible de convertir de 'int' en '_Ty'
+        with
+        [
+            _Ty=std::shared_ptr<Node>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): note: 'std::shared_ptr<Node>::shared_ptr' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1601): note: est peut-être 'std::shared_ptr<Node>::shared_ptr(std::nullptr_t) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): note: 'std::shared_ptr<Node>::shared_ptr(std::nullptr_t) noexcept' : impossible de convertir l'argument 1 de 'int' en 'std::nullptr_t'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): note: seule une constante pointeur null peut être convertie en nullptr_t
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1696): note: ou       'std::shared_ptr<Node>::shared_ptr(std::unique_ptr<_Ux,_Dx> &&)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1672): note: ou       'std::shared_ptr<Node>::shared_ptr(std::shared_ptr<_Ty2> &&) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1662): note: ou       'std::shared_ptr<Node>::shared_ptr(const std::shared_ptr<_Ty2> &) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1652): note: ou       'std::shared_ptr<Node>::shared_ptr(std::shared_ptr<_Ty2> &&,Node *) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1646): note: ou       'std::shared_ptr<Node>::shared_ptr(const std::shared_ptr<_Ty2> &,Node *) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1641): note: ou       'std::shared_ptr<Node>::shared_ptr(std::nullptr_t,_Dx,_Alloc)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1635): note: ou       'std::shared_ptr<Node>::shared_ptr(std::nullptr_t,_Dx)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1629): note: ou       'std::shared_ptr<Node>::shared_ptr(_Ux *,_Dx,_Alloc)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1621): note: ou       'std::shared_ptr<Node>::shared_ptr(_Ux *,_Dx)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(935): note: ou       'void std::vector<std::shared_ptr<Node>,std::allocator<std::shared_ptr<Node>>>::push_back(const _Ty &)'
+        with
+        [
+            _Ty=std::shared_ptr<Node>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): note: 'void std::vector<std::shared_ptr<Node>,std::allocator<std::shared_ptr<Node>>>::push_back(const _Ty &)' : impossible de convertir l'argument 1 de 'int' en 'const _Ty &'
+        with
+        [
+            _Ty=std::shared_ptr<Node>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): note: Raison : impossible de convertir de 'int' en 'const _Ty'
+        with
+        [
+            _Ty=std::shared_ptr<Node>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): note: 'std::shared_ptr<Node>::shared_ptr' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1601): note: est peut-être 'std::shared_ptr<Node>::shared_ptr(std::nullptr_t) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): note: 'std::shared_ptr<Node>::shared_ptr(std::nullptr_t) noexcept' : impossible de convertir l'argument 1 de 'int' en 'std::nullptr_t'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): note: seule une constante pointeur null peut être convertie en nullptr_t
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1696): note: ou       'std::shared_ptr<Node>::shared_ptr(std::unique_ptr<_Ux,_Dx> &&)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1672): note: ou       'std::shared_ptr<Node>::shared_ptr(std::shared_ptr<_Ty2> &&) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1662): note: ou       'std::shared_ptr<Node>::shared_ptr(const std::shared_ptr<_Ty2> &) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1652): note: ou       'std::shared_ptr<Node>::shared_ptr(std::shared_ptr<_Ty2> &&,Node *) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1646): note: ou       'std::shared_ptr<Node>::shared_ptr(const std::shared_ptr<_Ty2> &,Node *) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1641): note: ou       'std::shared_ptr<Node>::shared_ptr(std::nullptr_t,_Dx,_Alloc)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1635): note: ou       'std::shared_ptr<Node>::shared_ptr(std::nullptr_t,_Dx)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1629): note: ou       'std::shared_ptr<Node>::shared_ptr(_Ux *,_Dx,_Alloc)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1621): note: ou       'std::shared_ptr<Node>::shared_ptr(_Ux *,_Dx)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s6.cpp(57): note: lors de la tentative de mise en correspondance de la liste des arguments '(int)'

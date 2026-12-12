@@ -1,0 +1,107 @@
+s8.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(80): error C2039: 'value' n'est pas membre de 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xstring(589): note: voir la déclaration de 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(81): error C2039: 'value' n'est pas membre de 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xstring(589): note: voir la déclaration de 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(82): error C2039: 'value' n'est pas membre de 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xstring(589): note: voir la déclaration de 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(97): error C2839: type de retour '_Ty *' non valide pour l'opérateur surchargé 'operator ->'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(97): error C2232: '->std::optional<V>::value' : opérande gauche avec type 'class', utilisez '.'
+        with
+        [
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(98): error C2839: type de retour '_Ty *' non valide pour l'opérateur surchargé 'operator ->'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(98): error C2232: '->std::optional<V>::value' : opérande gauche avec type 'class', utilisez '.'
+        with
+        [
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(99): error C2839: type de retour '_Ty *' non valide pour l'opérateur surchargé 'operator ->'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(99): error C2232: '->std::optional<V>::value' : opérande gauche avec type 'class', utilisez '.'
+        with
+        [
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(108): error C2839: type de retour '_Ty *' non valide pour l'opérateur surchargé 'operator ->'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(108): error C2232: '->std::optional<V>::value' : opérande gauche avec type 'class', utilisez '.'
+        with
+        [
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(112): error C2839: type de retour '_Ty *' non valide pour l'opérateur surchargé 'operator ->'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(112): error C2232: '->std::optional<V>::value' : opérande gauche avec type 'class', utilisez '.'
+        with
+        [
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(113): error C2839: type de retour '_Ty *' non valide pour l'opérateur surchargé 'operator ->'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(113): error C2232: '->std::optional<V>::value' : opérande gauche avec type 'class', utilisez '.'
+        with
+        [
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(126): error C2839: type de retour '_Ty *' non valide pour l'opérateur surchargé 'operator ->'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(126): error C2232: '->std::optional<V>::value' : opérande gauche avec type 'class', utilisez '.'
+        with
+        [
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(127): error C2839: type de retour '_Ty *' non valide pour l'opérateur surchargé 'operator ->'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(127): error C2232: '->std::optional<V>::value' : opérande gauche avec type 'class', utilisez '.'
+        with
+        [
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(169): error C2839: type de retour '_Ty *' non valide pour l'opérateur surchargé 'operator ->'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(169): error C2232: '->std::optional<V>::value' : opérande gauche avec type 'class', utilisez '.'
+        with
+        [
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(172): error C2839: type de retour '_Ty *' non valide pour l'opérateur surchargé 'operator ->'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s8.cpp(172): error C2232: '->std::optional<V>::value' : opérande gauche avec type 'class', utilisez '.'
+        with
+        [
+            V=int
+        ]

@@ -1,0 +1,21 @@
+s12.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(59): error C2662: 'int IntervalTree::maxHigh(IntervalTree::Node *)' : impossible de convertir un pointeur 'this' de 'const IntervalTree' en 'IntervalTree &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(59): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(21): note: voir la déclaration de 'IntervalTree::maxHigh'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(59): note: lors de la tentative de mise en correspondance de la liste des arguments '(IntervalTree::Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(66): error C2662: 'int IntervalTree::maxHigh(IntervalTree::Node *)' : impossible de convertir un pointeur 'this' de 'const IntervalTree' en 'IntervalTree &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(66): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(21): note: voir la déclaration de 'IntervalTree::maxHigh'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(66): note: lors de la tentative de mise en correspondance de la liste des arguments '(IntervalTree::Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(131): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(131): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(131): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(143): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(143): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(143): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(149): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(149): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(149): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(164): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(164): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s12.cpp(164): error C2059: erreur de syntaxe : ';'

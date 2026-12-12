@@ -1,0 +1,3 @@
+s10.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s10.cpp(97): error C3861: 'deleteLeaf' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s10.cpp(99): error C3861: 'deleteLeaf' : identificateur introuvable

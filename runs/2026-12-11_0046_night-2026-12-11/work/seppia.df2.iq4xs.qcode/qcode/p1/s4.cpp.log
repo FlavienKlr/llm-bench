@@ -1,0 +1,29 @@
+s4.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(127): error C2660: 'IntervalTree::insert' : la fonction ne prend pas 2 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(127): note: voir la déclaration de 'IntervalTree::insert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(127): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *, const Interval)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(127): error C2440: '=' : impossible de convertir de 'void' en 'Node *'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(127): note: Les expressions de type void ne peuvent pas être converties en d'autres types
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(128): error C2660: 'IntervalTree::erase' : la fonction ne prend pas 2 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(128): note: voir la déclaration de 'IntervalTree::erase'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(128): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *, const Interval)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(128): error C2440: '=' : impossible de convertir de 'void' en 'Node *'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(128): note: Les expressions de type void ne peuvent pas être converties en d'autres types
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(131): error C2660: 'IntervalTree::query' : la fonction ne prend pas 3 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(129): note: voir la déclaration de 'IntervalTree::query'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(131): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *const , int, std::vector<Interval,std::allocator<Interval>>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(210): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(210): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(210): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(215): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(215): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(215): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(226): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(226): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(226): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(230): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(230): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(230): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(261): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(261): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s4.cpp(261): error C2059: erreur de syntaxe : ';'

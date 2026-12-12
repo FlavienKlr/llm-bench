@@ -1,0 +1,3 @@
+s6.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p0\s6.cpp(164): error C2512: 'std::lock_guard<std::mutex>' : aucun constructeur par défaut approprié disponible
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\mutex(429): note: voir la déclaration de 'std::lock_guard<std::mutex>'

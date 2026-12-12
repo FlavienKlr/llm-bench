@@ -1,0 +1,3 @@
+s8.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s8.cpp(55): error C2440: '=' : impossible de convertir de 'bool' en 'IntervalTree::Node *'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s8.cpp(55): note: La conversion d'un type intégral en un type pointeur nécessite un reinterpret_cast, un cast de style C ou un cast de style fonction entre parenthèses.

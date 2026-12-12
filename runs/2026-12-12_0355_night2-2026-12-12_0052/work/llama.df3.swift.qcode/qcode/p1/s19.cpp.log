@@ -1,0 +1,63 @@
+s19.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(98): error C2440: 'initialisation' : impossible de convertir de 'std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>' en 'std::vector<Interval<T>,std::allocator<Interval<T>>>'
+        with
+        [
+            T=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(98): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(98): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(108): note: voir la référence à l'instanciation classe modèle 'IntervalTree<int>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(96): note: pendant la compilation de la fonction membre classe modèle 'bool IntervalTree<int>::erase(const Interval<T> &)'
+        with
+        [
+            T=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(131): note: voir la première référence à « IntervalTree<int>::erase » dans « main »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): error C2678: '!=' binaire : aucun opérateur trouvé qui accepte un opérande de partie gauche de type 'std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>' (ou il n'existe pas de conversion acceptable)
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(1045): note: peut être 'bool std::operator !=(std::monostate,std::monostate) noexcept' [trouvé à l'aide d'une recherche dépendante d'un argument]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(std::monostate,std::monostate) noexcept' : impossible de convertir l'argument 1 de 'std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>' en 'std::monostate'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(576): note: ou       'bool std::operator !=(const std::pair<_Ty1,_Ty2> &,const std::pair<_Uty1,_Uty2> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(const std::pair<_Ty1,_Ty2> &,const std::pair<_Uty1,_Uty2> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::pair<_Ty1,_Ty2> &' de 'std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(2107): note: ou       'bool std::operator !=(const std::reverse_iterator<_BidIt> &,const std::reverse_iterator<_BidIt2> &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(const std::reverse_iterator<_BidIt> &,const std::reverse_iterator<_BidIt2> &) noexcept(<expr>)' : nous n’avons pas pu déduire modèle de l'argument 'const std::reverse_iterator<_BidIt> &' de 'std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(4654): note: ou       'bool std::operator !=(const std::move_iterator<_Iter> &,const std::move_iterator<_Iter2> &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(const std::move_iterator<_Iter> &,const std::move_iterator<_Iter2> &) noexcept(<expr>)' : nous n’avons pas pu déduire modèle de l'argument 'const std::move_iterator<_Iter> &' de 'std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(1060): note: ou       'bool std::operator !=(const std::allocator<_Ty> &,const std::allocator<_Other> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(const std::allocator<_Ty> &,const std::allocator<_Other> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::allocator<_Ty> &' de 'std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\__msvc_string_view.hpp(2013): note: ou       'bool std::operator !=(const std::basic_string_view<_Elem,_Traits>,const std::basic_string_view<_Elem,_Traits>) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(const std::basic_string_view<_Elem,_Traits>,const std::basic_string_view<_Elem,_Traits>) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string_view<_Elem,_Traits>' de 'std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\__msvc_string_view.hpp(2019): note: ou       'bool std::operator !=(const _Identity<std::basic_string_view<_Elem,_Traits>>::type,const std::basic_string_view<_Elem,_Traits>) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(const _Identity<std::basic_string_view<_Elem,_Traits>>::type,const std::basic_string_view<_Elem,_Traits>) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string_view<_Elem,_Traits>' de 'std::vector<Interval<T>,std::allocator<Interval<T>>>'.
+        with
+        [
+            T=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\__msvc_string_view.hpp(2025): note: ou       'bool std::operator !=(const std::basic_string_view<_Elem,_Traits>,const _Identity<std::basic_string_view<_Elem,_Traits>>::type) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(const std::basic_string_view<_Elem,_Traits>,const _Identity<std::basic_string_view<_Elem,_Traits>>::type) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string_view<_Elem,_Traits>' de 'std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\tuple(1040): note: ou       'bool std::operator !=(const std::tuple<_Types...> &,const std::tuple<_Types...> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(const std::tuple<_Types...> &,const std::tuple<_Types...> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::tuple<_Types...> &' de 'std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xstring(3421): note: ou       'bool std::operator !=(const std::basic_string<_Elem,_Traits,_Alloc> &,const std::basic_string<_Elem,_Traits,_Alloc> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(const std::basic_string<_Elem,_Traits,_Alloc> &,const std::basic_string<_Elem,_Traits,_Alloc> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string<_Elem,_Traits,_Alloc> &' de 'std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xstring(3427): note: ou       'bool std::operator !=(const _Elem *const ,const std::basic_string<_Elem,_Traits,_Alloc> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(const _Elem *const ,const std::basic_string<_Elem,_Traits,_Alloc> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const _Elem *const ' de 'std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xstring(3433): note: ou       'bool std::operator !=(const std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem *const ) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(const std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem *const ) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string<_Elem,_Traits,_Alloc> &' de 'std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(2289): note: ou       'bool std::operator !=(const std::vector<_Ty,_Alloc> &,const std::vector<_Ty,_Alloc> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(const std::vector<_Ty,_Alloc> &,const std::vector<_Ty,_Alloc> &)': paramètre modèle '_Ty' ambigu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: est peut-être 'Interval<T>'
+        with
+        [
+            T=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: ou       'IntervalTree<int>::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: 'bool std::operator !=(const std::vector<_Ty,_Alloc> &,const std::vector<_Ty,_Alloc> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::vector<_Ty,_Alloc> &' de 'std::vector<Interval<T>,std::allocator<Interval<T>>>'.
+        with
+        [
+            T=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s19.cpp(100): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::vector<IntervalTree<int>::Node,std::allocator<IntervalTree<int>::Node>>, std::vector<Interval<T>,std::allocator<Interval<T>>>)'
+        with
+        [
+            T=int
+        ]

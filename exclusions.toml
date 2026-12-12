@@ -1,0 +1,36 @@
+# Results left out of pooled numbers, with the reason. pool.py applies this file by default and lists every
+# exclusion it applied under each report; `pool.py --no-exclusions` shows everything.
+#
+# Rules decided BEFORE running (apply to every future run, enforced by bench.py / pool.py):
+#   - busy:  the idle guard saw other GPU work (or --allow-busy was used): records flagged busy, dropped.
+#   - spill: v3+ only. Windows' shared GPU memory grew by more than 256 MiB while the server ran, i.e. VRAM
+#            overflowed into system RAM (WDDM spills silently and everything slows to PCIe speed). Dropped.
+#            "vram_near_full" (peak within 512 MiB of the card's total) is a warning only, never a reason.
+#   - cold:  v3+ warms every model file into the OS cache before each scenario; a run made with --no-warm is
+#            not pooled with warm runs.
+#
+# Entries below were decided AFTER seeing the data (runs made before these rules existed). Each says so,
+# with the evidence. `metrics` (optional, fnmatch patterns) limits an entry to some metrics; default = all.
+
+[[exclude]]
+run = "2026-12-12_0355_night2"
+scenarios = ["llama.*", "llama_base.*"]
+metrics = ["tg *", "ttft *", "J/*", "turns/min", "turn s", "turn p95 s", "agg tok/s *", "ttft max *", "s per answer*"]
+reason = "cold OS file cache: llama.cpp reads its 20 GB engram table lazily, and after a night of other 20-50 GB files the same baseline ran 10-20 % slower (175 / 158 tok/s against 196-203 / 192-199 on every other night). A controlled rerun with the file read in first (night3-warm) restored the usual numbers. The cause applies to every llama-server run of that night, so all its llama.cpp speed metrics are out, including those that did not look slow; pass counts and token counts are kept (a cold cache cannot change answers)."
+decided = "after"
+
+[[exclude]]
+run = "2026-12-11_0046_night"
+scenarios = ["llama.df3-ub512.ud.lanes"]
+reason = "anomalous, cause unknown: DFlash2 came out slower than no drafter with 1 request (136 against 172 tok/s), against every other measurement of the two (210 against 156 in the 3-run data). Peak VRAM was 30.5 GB of 32.6 GB, so a spill is possible but not shown."
+decided = "after"
+
+[[exclude]]
+run = "*"
+scenarios = ["llama.df3.ud.lanes"]
+reason = "VRAM overflow: -ub 2048 compute buffers x 16 slots + drafter peaked at 32151 MiB and spilled into shared memory (88 tok/s with one request). Scenario kept in the suite under the 'overflow' tag for the record."
+decided = "after"
+
+# Not excluded, reported run by run instead: seppia.df2.ud.agent4 (automatic KV parking, no explicit budget) is
+# bimodal. Parking turned itself off for lack of pinnable RAM in 2 of 3 runs (20.9 and 21.1 turns/min; the 12-12 log
+# says "host KV parking disabled (unable to allocate ...)") and worked once (62.7). Its pooled mean means nothing.

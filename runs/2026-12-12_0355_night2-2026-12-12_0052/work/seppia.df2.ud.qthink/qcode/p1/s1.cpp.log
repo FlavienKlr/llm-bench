@@ -1,0 +1,5 @@
+s1.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s1.cpp(148): error C3493: impossible de capturer implicitement 'rng' car aucun mode de capture par défaut n'a été spécifié
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s1.cpp(148): error C3493: impossible de capturer implicitement 'rng' car aucun mode de capture par défaut n'a été spécifié
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s1.cpp(148): error C2326: 'auto main::<lambda_2>::operator ()(Interval,Interval) const' : la fonction ne peut pas accéder à 'rng'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s1.cpp(148): error C2326: 'auto main::<lambda_2>::operator ()(Interval,Interval) const' : la fonction ne peut pas accéder à 'rng'

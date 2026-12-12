@@ -1,0 +1,67 @@
+START 00:46:29 42 scenarios ~174 min
+ABORT-NOT-IDLE before llama_base.plain.ud.single (1182 MiB used, 39% util). Resume later: python bench.py run qwen4 --resume 2026-12-11_0046_night-2026-12-11
+START 00:47:06 42 scenarios ~174 min
+[1/42] 00:47:10 llama_base.plain.ud.single
+[2/42] 00:50:10 llama.df3.ud.single
+[3/42] 00:52:26 seppia.plain.ud.single
+[4/42] 00:54:01 seppia.df2.ud.single
+[5/42] 00:55:20 llama_base.plain.iq4xs.single
+[6/42] 00:58:11 llama.df3.iq4xs.single
+[7/42] 01:00:23 seppia.df2.iq4xs.single
+[8/42] 01:01:39 llama.df3.ud.agent1
+[9/42] 01:02:45 seppia.df2.ud.agent1
+[10/42] 01:03:27 llama.df3.ud.agent4
+[11/42] 01:06:57 seppia.df2.ud.agent4
+[12/42] 01:08:37 seppia.df2-park8g.ud.agent4
+[13/42] 01:10:14 llama.df3.iq4xs.agent1
+[14/42] 01:11:16 llama.df3.iq4xs.agent4
+[15/42] 01:14:07 seppia.df2-park8g.iq4xs.agent4
+[16/42] 01:15:37 llama.df3.ud.lanes
+[17/42] 01:17:51 seppia.df2.ud.lanes
+[18/42] 01:18:38 llama.df3-cmoe8g.ud.single
+[19/42] 01:20:54 llama.df3-cmoe8g.iq4xs.single
+[20/42] 01:22:56 seppia.df2-vram12g.ud.single
+START 00:52:47 40 scenarios ~208 min
+[1/40] 00:52:52 llama.df3-ub512.ud.lanes
+[2/40] 00:54:18 llama.plain-ub512.ud.lanes
+[3/40] 00:55:14 seppia.df2-vram12g.ud.single
+[4/40] 00:56:34 seppia.df2-vram16g.ud.single
+[5/40] 00:57:37 seppia.df2-vram12g.iq4xs.single
+[6/40] 00:58:32 seppia.df2-vram10g.iq4xs.single
+[7/40] 00:59:29 seppia.df2-seal3.ud.1m
+[8/40] 01:07:43 seppia.df2-seal3.iq4xs.1m
+[9/40] 01:15:44 seppia.df2-seal3.ud.needle
+[10/40] 01:18:15 seppia.df2-seal3.iq4xs.needle
+[11/40] 01:20:43 llama.plain.ud.needle262k
+[12/40] 01:22:03 llama.plain.iq4xs.needle262k
+[13/40] 01:23:07 llama.df3-kvram.ud.1m
+[14/40] 02:15:07 llama.df3.ud.vision
+[15/40] 02:15:40 seppia.df2.ud.vision
+[16/40] 02:16:04 seppia.df2-vision.ud.single
+[17/40] 02:16:43 llama_ppl.ud.ppl
+[18/40] 02:17:26 llama_ppl.iq4xs.ppl
+[19/40] 02:18:00 seppia_ppl.ud.ppl
+[20/40] 02:30:15 seppia_ppl.iq4xs.ppl
+[21/40] 02:41:53 llama.df3.ud.qcode
+[22/40] 02:46:59 seppia.df2.ud.qcode
+[23/40] 02:49:37 seppia.df2.iq4xs.qcode
+[24/40] 02:52:13 llama.df3.iq4xs.qcode
+[25/40] 02:57:32 llama.df3.ud.think
+[26/40] 03:00:13 seppia.df2.ud.think
+[27/40] 03:01:24 llama.df3.ud.agent1think
+[28/40] 03:04:52 seppia.df2.ud.agent1think
+[29/40] 03:06:29 llama.df3.ud.qthink
+[30/40] 03:21:31 seppia.df2.ud.qthink
+[31/40] 03:29:42 llama.df3.swift.single
+[32/40] 03:32:27 seppia.df2.swift.single
+[33/40] 03:33:45 seppia.plain.swift.single
+[34/40] 03:35:14 llama_ppl.swift.ppl
+[35/40] 03:35:47 llama.df3.swift.qcode
+[36/40] 03:39:51 seppia.df2.swift.qcode
+[37/40] 03:42:28 llama.df3.swift.think
+[38/40] 03:44:21 seppia.df2.swift.think
+[39/40] 03:45:26 llama.df3.swift.qthink
+[40/40] 03:52:24 seppia.df2.swift.qthink
+DONE 03:55:21
+START 05:45:51 1 scenarios ~70 min
+[1/1] 05:45:56 llama.df3-kvram.ud.needle1m

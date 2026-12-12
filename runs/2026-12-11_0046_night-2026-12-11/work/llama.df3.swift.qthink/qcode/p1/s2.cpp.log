@@ -1,0 +1,50 @@
+s2.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(126): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(126): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(127): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(128): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(129): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(135): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(136): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(140): error C2143: erreur de syntaxe : absence de ';' avant '{'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(140): error C2947: '>' attendu pour terminer template-argument-list, '>>' trouvé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(126): error C2062: type '<erreur>' inattendu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(140): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(143): error C2059: erreur de syntaxe : 'for'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(143): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(143): error C2143: erreur de syntaxe : absence de ';' avant '<'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(143): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(143): error C2059: erreur de syntaxe : '<'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(143): error C2059: erreur de syntaxe : '++'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(143): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(143): error C2143: erreur de syntaxe : absence de ';' avant '{'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(143): error C2447: '{' : en-tête de fonction manquant (liste formelle à l'ancien format ?)
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(148): error C2062: type 'void' inattendu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(158): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(158): error C2365: 'check' : redéfinition ; la précédente définition était 'variable'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(149): note: voir la déclaration de 'check'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(160): error C2059: erreur de syntaxe : 'for'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(160): error C2143: erreur de syntaxe : absence de ')' avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(160): error C2143: erreur de syntaxe : absence de ';' avant '<'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(160): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(160): error C2086: 'int i' : redéfinition
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(143): note: voir la déclaration de 'i'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(160): error C2059: erreur de syntaxe : '<'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(160): error C2059: erreur de syntaxe : '++'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(160): error C2059: erreur de syntaxe : ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(160): error C2143: erreur de syntaxe : absence de ';' avant '{'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(160): error C2447: '{' : en-tête de fonction manquant (liste formelle à l'ancien format ?)
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(164): error C2062: type 'void' inattendu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(165): error C3927: '->' : l'utilisation d'un type de retour de fin n'est pas autorisée après un déclarateur qui n'est pas un déclarateur de fonction
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(165): error C3484: erreur de syntaxe : '->' attendu avant le type de retour
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(165): error C3613: type de retour manquant après '->' ('int' pris par défaut)
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(165): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(165): error C2371: 'model' : redéfinition ; types de base différents
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(142): note: voir la déclaration de 'model'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(165): error C2146: erreur de syntaxe : absence de ';' avant l'identificateur 'swap'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(166): error C2062: type 'void' inattendu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(167): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(167): error C2365: 'check' : redéfinition ; la précédente définition était 'variable'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(149): note: voir la déclaration de 'check'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(168): error C2447: '{' : en-tête de fonction manquant (liste formelle à l'ancien format ?)
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s2.cpp(173): fatal error C1004: fin de fichier inattendue rencontrée

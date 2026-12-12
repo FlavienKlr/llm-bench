@@ -1,0 +1,25 @@
+s4.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(86): error C2011: 'IntervalTree::CNode' : redéfinition du type 'struct'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(32): note: voir la déclaration de 'IntervalTree::CNode'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(48): error C2027: utilisation du type non défini 'IntervalTree::CNode'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(32): note: voir la déclaration de 'IntervalTree::CNode'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(50): error C3536: 'nd' : ne peut pas être utilisé avant d'avoir été initialisé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(98): error C2027: utilisation du type non défini 'IntervalTree::CNode'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(32): note: voir la déclaration de 'IntervalTree::CNode'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(99): error C2027: utilisation du type non défini 'IntervalTree::CNode'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(32): note: voir la déclaration de 'IntervalTree::CNode'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(101): error C2027: utilisation du type non défini 'IntervalTree::CNode'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(32): note: voir la déclaration de 'IntervalTree::CNode'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(177): error C2011: 'IntervalTree' : redéfinition du type 'class'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(17): note: voir la déclaration de 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(213): error C2079: 't' utilise une class de 'IntervalTree' non défini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(216): error C3536: 'r' : ne peut pas être utilisé avant d'avoir été initialisé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(221): error C2079: 't' utilise une class de 'IntervalTree' non défini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(226): error C3536: 'r' : ne peut pas être utilisé avant d'avoir été initialisé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(237): error C2079: 't' utilise une class de 'IntervalTree' non défini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(241): error C3536: 'r' : ne peut pas être utilisé avant d'avoir été initialisé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(250): error C2079: 't' utilise une class de 'IntervalTree' non défini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(257): error C3536: 'r' : ne peut pas être utilisé avant d'avoir été initialisé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(258): error C2109: un indice requiert un type tableau ou pointeur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(268): error C2079: 't' utilise une class de 'IntervalTree' non défini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(273): error C3536: 'r' : ne peut pas être utilisé avant d'avoir été initialisé

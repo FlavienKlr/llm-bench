@@ -1,0 +1,117 @@
+s0.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(40): error C3254: 'IntervalTree' : la classe contient une substitution explicite 'insert', mais ne dérive pas d'une interface qui contient la déclaration de fonction
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(40): error C2838: 'insert' : nom qualifié non conforme dans une déclaration de membre
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(62): error C3254: 'IntervalTree' : la classe contient une substitution explicite 'erase', mais ne dérive pas d'une interface qui contient la déclaration de fonction
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(62): error C2838: 'erase' : nom qualifié non conforme dans une déclaration de membre
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(74): error C3254: 'IntervalTree' : la classe contient une substitution explicite 'query', mais ne dérive pas d'une interface qui contient la déclaration de fonction
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(74): error C2838: 'query' : nom qualifié non conforme dans une déclaration de membre
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(83): error C2039: 'minStart' n'est pas membre de 'IntervalTree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(14): note: voir la déclaration de 'IntervalTree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(41): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(42): error C2065: 'left' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(42): error C2065: 'right' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(43): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(44): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(44): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(44): error C2672: 'std::sort' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9098): note: est peut-être 'void std::sort(_ExPo &&,const _RanIt,const _RanIt) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(44): note: 'void std::sort(_ExPo &&,const _RanIt,const _RanIt) noexcept' : attend des arguments 3 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9095): note: ou       'void std::sort(_ExPo &&,_RanIt,_RanIt,_Pr) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(44): note: 'void std::sort(_ExPo &&,_RanIt,_RanIt,_Pr) noexcept' : attend des arguments 4 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9089): note: ou       'void std::sort(const _RanIt,const _RanIt)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(44): note: 'void std::sort(const _RanIt,const _RanIt)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9081): note: ou       'void std::sort(const _RanIt,const _RanIt,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(44): note: 'void std::sort(const _RanIt,const _RanIt,_Pr)' : attend des arguments 3 - 1 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(45): error C3861: 'pushUp' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(48): error C3861: 'lSize' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(49): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(49): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(50): error C2065: 'left' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(50): error C2065: 'left' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(50): error C2065: 'left' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(51): error C2065: 'left' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(52): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(53): error C2065: 'right' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(53): error C2065: 'right' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(53): error C2065: 'right' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(54): error C2065: 'right' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(56): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(57): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(57): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(57): error C2672: 'std::sort' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9098): note: est peut-être 'void std::sort(_ExPo &&,const _RanIt,const _RanIt) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(57): note: 'void std::sort(_ExPo &&,const _RanIt,const _RanIt) noexcept' : attend des arguments 3 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9095): note: ou       'void std::sort(_ExPo &&,_RanIt,_RanIt,_Pr) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(57): note: 'void std::sort(_ExPo &&,_RanIt,_RanIt,_Pr) noexcept' : attend des arguments 4 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9089): note: ou       'void std::sort(const _RanIt,const _RanIt)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(57): note: 'void std::sort(const _RanIt,const _RanIt)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9081): note: ou       'void std::sort(const _RanIt,const _RanIt,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(57): note: 'void std::sort(const _RanIt,const _RanIt,_Pr)' : attend des arguments 3 - 1 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(59): error C3861: 'pushUp' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(63): error C3861: 'lSize' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(64): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(64): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(65): error C2065: 'left' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(65): error C2065: 'left' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(66): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(67): error C2065: 'right' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(67): error C2065: 'right' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(69): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(69): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(69): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(69): error C2660: 'remove' : la fonction ne prend pas 2 arguments
+C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stdio.h(369): note: voir la déclaration de 'remove'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(5108): note: est peut-être '_FwdIt std::remove(_ExPo &&,_FwdIt,_FwdIt,const _Ty &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(69): note: '_FwdIt std::remove(_ExPo &&,_FwdIt,_FwdIt,const _Ty &) noexcept' : attend des arguments 4 - 2 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(2341): note: ou       '_FwdIt std::remove(_FwdIt,const _FwdIt,const _Ty &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(69): note: '_FwdIt std::remove(_FwdIt,const _FwdIt,const _Ty &)' : attend des arguments 3 - 2 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(69): note: lors de la tentative de mise en correspondance de la liste des arguments '()'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(69): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(71): error C3861: 'pushUp' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(75): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(75): error C2530: 'iv' : les références doivent être initialisées
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(75): error C3531: 'iv' : un symbole dont le type contient 'auto' doit avoir un initialiseur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(75): error C2143: erreur de syntaxe : absence de ';' avant ':'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(75): error C2143: erreur de syntaxe : absence de ';' avant ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(78): error C2065: 'left' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(78): error C2065: 'left' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(78): error C2065: 'left' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(79): error C2065: 'right' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(79): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(79): error C2065: 'lsz' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(80): error C2065: 'right' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(80): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(80): error C2065: 'lsz' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(80): error C2065: 'right' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(84): error C2065: 'lo' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(85): error C2065: 'ints' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(85): error C2530: 'iv' : les références doivent être initialisées
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(85): error C3531: 'iv' : un symbole dont le type contient 'auto' doit avoir un initialiseur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(85): error C2143: erreur de syntaxe : absence de ';' avant ':'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(85): error C2143: erreur de syntaxe : absence de ';' avant ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(85): error C2672: 'std::min' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(112): note: est peut-être '_Ty std::min(std::initializer_list<_Elem>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(85): note: '_Ty std::min(std::initializer_list<_Elem>)' : nous n’avons pas pu déduire modèle de l'argument 'std::initializer_list<_Elem>' de 'int'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(109): note: ou       '_Ty std::min(std::initializer_list<_Elem>,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(85): note: '_Ty std::min(std::initializer_list<_Elem>,_Pr)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(101): note: ou       'const _Ty &std::min(const _Ty &,const _Ty &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(85): note: 'const _Ty &std::min(const _Ty &,const _Ty &) noexcept(<expr>)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(91): note: ou       'const _Ty &std::min(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(85): note: 'const _Ty &std::min(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)' : attend des arguments 3 - 1 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(86): error C2065: 'left' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(86): error C2065: 'left' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(86): error C2672: 'std::min' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(112): note: est peut-être '_Ty std::min(std::initializer_list<_Elem>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(86): note: '_Ty std::min(std::initializer_list<_Elem>)' : nous n’avons pas pu déduire modèle de l'argument 'std::initializer_list<_Elem>' de 'int'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(109): note: ou       '_Ty std::min(std::initializer_list<_Elem>,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(86): note: '_Ty std::min(std::initializer_list<_Elem>,_Pr)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(101): note: ou       'const _Ty &std::min(const _Ty &,const _Ty &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(86): note: 'const _Ty &std::min(const _Ty &,const _Ty &) noexcept(<expr>)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(91): note: ou       'const _Ty &std::min(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(86): note: 'const _Ty &std::min(const _Ty &,const _Ty &,_Pr) noexcept(<expr>)' : attend des arguments 3 - 1 fournis.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(138): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(138): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(138): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(162): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(162): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p1\s0.cpp(162): error C2059: erreur de syntaxe : ';'

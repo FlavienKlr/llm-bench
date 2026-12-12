@@ -1,0 +1,32 @@
+# ebench.py (harness v1) labels from the night of 2026-12-09/10 -> llm-bench scenario ids.
+# Only labels whose server command matches the scenario exactly, run with the GPU idle (daytime "-busy" records are skipped).
+# Same measurement code as harness v2, so these compare directly.
+# Excluded: S-plain and S-df2 (first seppia runs, before the unique-first-line fix: rep 1 hit the prompt cache, TTFT 0.02 s at 126K).
+[meta]
+started = "2026-12-09T23:07"
+finished = "2026-12-10T02:00"
+machine = "rtx5090-desktop"
+notes = "Overnight run, GPU idle. Engines and models unchanged since (t4 worktree not rebuilt), so the metadata recorded at import describes them. Some rows have 3 runs merged (labels -r3/-r3b were repeats of the same command)."
+
+[labels]
+"L-base" = "llama_base.plain.ud.single"
+"L-df3-ub2048" = "llama.df3.ud.single"
+"S-plain-r3" = "seppia.plain.ud.single"
+"S-df2-r3" = "seppia.df2.ud.single"
+"S-df2-r3b" = "seppia.df2.ud.single"
+"S-iq4xs-df2" = "seppia.df2.iq4xs.single"
+"S-df2-agent" = "seppia.df2.ud.agent1"
+"L-df3-ub2048-agent" = "llama.df3.ud.agent1"
+"L-df3-ub2048-agent4" = "llama.df3.ud.agent4"
+"S-df2-agent4" = "seppia.df2.ud.agent4"
+"S-df2-agent4-park8gb" = "seppia.df2-park8g.ud.agent4"
+"S-df2-lanes" = "seppia.df2.ud.lanes"
+"S-df2-lanes16" = "seppia.df2.ud.lanes"
+"S-df2-vram12gb-b" = "seppia.df2-vram12g.ud.single"
+"S-df2-vram16gb-b" = "seppia.df2-vram16g.ud.single"
+"S-iq4xs-df2-vram12gb" = "seppia.df2-vram12g.iq4xs.single"
+"S-iq4xs-df2-vram10gb" = "seppia.df2-vram10g.iq4xs.single"
+"S-df2-seal3-1M" = "seppia.df2-seal3.ud.1m"
+"S-iq4xs-df2-seal3-1M" = "seppia.df2-seal3.iq4xs.1m"
+"S-df2-seal3-needle" = "seppia.df2-seal3.ud.needle"
+"S-iq4xs-df2-seal3-needle" = "seppia.df2-seal3.iq4xs.needle"

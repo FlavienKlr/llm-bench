@@ -1,0 +1,22 @@
+s1.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s1.cpp(53): error C2665: 'std::lock_guard<std::mutex>::lock_guard' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\mutex(444): note: est peut-être 'std::lock_guard<std::mutex>::lock_guard(const std::lock_guard<std::mutex> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s1.cpp(53): note: 'std::lock_guard<std::mutex>::lock_guard(const std::lock_guard<std::mutex> &)' : impossible de convertir l'argument 1 de 'const std::mutex' en 'const std::lock_guard<std::mutex> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s1.cpp(53): note: Raison : impossible de convertir de 'const std::mutex' en 'const std::lock_guard<std::mutex>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s1.cpp(53): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\mutex(433): note: ou       'std::lock_guard<std::mutex>::lock_guard(_Mutex &)'
+        with
+        [
+            _Mutex=std::mutex
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s1.cpp(53): note: 'std::lock_guard<std::mutex>::lock_guard(_Mutex &)' : impossible de convertir l'argument 1 de 'const std::mutex' en '_Mutex &'
+        with
+        [
+            _Mutex=std::mutex
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s1.cpp(53): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s1.cpp(53): note: lors de la tentative de mise en correspondance de la liste des arguments '(const std::mutex)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s1.cpp(53): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s1.cpp(82): note: voir la référence à l'instanciation classe modèle 'LRUCache<int,std::string>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s1.cpp(52): note: pendant la compilation de la fonction membre classe modèle 'size_t LRUCache<int,std::string>::size(void) const'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qcode\qcode\p0\s1.cpp(86): note: voir la première référence à « LRUCache<int,std::string>::size » dans « test_update_existing »

@@ -1,0 +1,9 @@
+s11.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s11.cpp(75): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s11.cpp(75): error C2065: 'Interval' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s11.cpp(75): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s11.cpp(75): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s11.cpp(115): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s11.cpp(115): error C2065: 'Interval' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s11.cpp(115): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p1\s11.cpp(115): error C2059: erreur de syntaxe : ';'

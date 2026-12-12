@@ -1,0 +1,3 @@
+s14.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s14.cpp(189): error C2676: '==' binaire : 'Interval' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s14.cpp(190): error C2676: '==' binaire : 'Interval' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini

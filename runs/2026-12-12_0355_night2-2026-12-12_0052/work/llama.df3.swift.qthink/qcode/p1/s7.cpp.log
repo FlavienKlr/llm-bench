@@ -1,0 +1,7 @@
+s7.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qthink\qcode\p1\s7.cpp(136): error C2440: '<function-style-cast>' : impossible de convertir de 'initializer list' en 'Interval'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qthink\qcode\p1\s7.cpp(136): note: 'Interval::Interval' : la fonction ne prend pas 2 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qthink\qcode\p1\s7.cpp(136): note: lors de la tentative de mise en correspondance de la liste des arguments '(int, int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qthink\qcode\p1\s7.cpp(166): error C2440: '<function-style-cast>' : impossible de convertir de 'initializer list' en 'Interval'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qthink\qcode\p1\s7.cpp(166): note: 'Interval::Interval' : la fonction ne prend pas 2 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qthink\qcode\p1\s7.cpp(166): note: lors de la tentative de mise en correspondance de la liste des arguments '(int, int)'

@@ -1,0 +1,19 @@
+START 05:50:53 3 scenarios ~8 min
+[1/3] 05:50:57 llama_base.plain.ud.single
+[2/3] 05:54:02 llama.df3.ud.single
+[3/3] 05:56:21 llama.df3.ud.think
+DONE 05:58:25
+START 05:58:31 2 scenarios ~6 min
+[1/2] 05:58:36 llama.df3.swift.single
+[2/2] 06:00:53 llama.df3.swift.think
+DONE 06:02:43
+START 06:02:49 1 scenarios ~2 min
+[1/1] 06:02:54 llama.df3.iq4xs.single
+DONE 06:05:08
+START 06:05:09 2 scenarios ~27 min
+[1/2] 06:05:13 seppia.df2.ud.qthink
+[2/2] 06:12:01 seppia.df2.swift.qthink
+DONE 06:15:43
+START 06:15:43 1 scenarios ~60 min
+[1/1] 06:15:48 llama.plain-kvram.ud.needle1m
+DONE 07:15:39

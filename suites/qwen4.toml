@@ -1,0 +1,753 @@
+# Qwen4-35B-A3B on one GPU: llama.cpp vs seppia (2026-12 bench, formalised).
+# Scenario ids are the stable keys that `compare` matches across runs: never reuse an id for a different setup;
+# change the setup -> new id. Tags pick subsets: quick (~10 min), core, multi, gaming, long, vision, quality,
+# iq4xs, base, think, swift; slow = only with -t slow/all or -o.
+# Sampling everywhere: Qwen's recommended temp 1.0 / top-p 0.95 / top-k 20 / min-p 0 (needles and vision use temp 0).
+
+[suite]
+name = "qwen4"
+model = "Qwen4-35B-A3B"
+
+[vars]
+samp_llama = "--temp 1.0 --top-p 0.95 --top-k 20 --min-p 0.0"
+samp_seppia = "--temperature 1.0 --top-p 0.95 --top-k 20 --min-p 0"
+llama_common = "--ple {model.engram} -ot per_layer_token_embd=CPU --load-mode mmap --lazy-mode on --jinja -t 16 -tb 16 -ngl all -sm none -fa on --fit off -ctk q8_0 -ctv q8_0 {var.samp_llama} --host 127.0.0.1 --port {port} --no-webui --checkpoint-min-step 1024 --ctx-checkpoints 64"
+llama_ub = "-b 2048 -ub 2048"
+llama_df3 = "-md {model.dflash2_gguf} --spec-type draft-dflash2 --spec-draft-n-max 3 -ngld all"
+seppia_common = "--ple-path {model.engram} --port {port} --no-vision --max-queue 128 {var.samp_seppia}"
+seppia_df2 = "--drafter dflash2 --drafter-path {model.dflash2_dir}"
+# Swift-Qwen4: same flags, its own engram table
+llama_common_sw = "--ple {model.swift_engram} -ot per_layer_token_embd=CPU --load-mode mmap --lazy-mode on --jinja -t 16 -tb 16 -ngl all -sm none -fa on --fit off -ctk q8_0 -ctv q8_0 {var.samp_llama} --host 127.0.0.1 --port {port} --no-webui --checkpoint-min-step 1024 --ctx-checkpoints 64"
+seppia_common_sw = "--ple-path {model.swift_engram} --port {port} --no-vision --max-queue 128 {var.samp_seppia}"
+
+# ------------------------------------------------------------------ single stream (code + prose at 0 / 64K / 126K)
+[[scenario]]
+id = "llama_base.plain.ud.single"
+tags = ["core", "base"]
+engine = "llama_base"
+args = "-m {model.ud} {var.llama_common} -c 131072 -np 1"
+mode = "single"
+est_min = 3
+
+[[scenario]]
+id = "llama.df3.ud.single"
+tags = ["quick", "core"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 131072 -np 1 {var.llama_ub} {var.llama_df3}"
+mode = "single"
+est_min = 2.5
+
+[[scenario]]
+id = "seppia.plain.ud.single"
+tags = ["core", "base"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} --drafter none --ctx 262144"
+mode = "single"
+est_min = 2
+
+[[scenario]]
+id = "seppia.df2.ud.single"
+tags = ["quick", "core"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --ctx 262144"
+mode = "single"
+est_min = 1.5
+
+[[scenario]]
+id = "llama_base.plain.iq4xs.single"
+tags = ["iq4xs", "base"]
+engine = "llama_base"
+args = "-m {model.iq4xs} {var.llama_common} -c 131072 -np 1"
+mode = "single"
+est_min = 3
+
+[[scenario]]
+id = "llama.df3.iq4xs.single"
+tags = ["core", "iq4xs"]
+engine = "llama"
+args = "-m {model.iq4xs} {var.llama_common} -c 131072 -np 1 {var.llama_ub} {var.llama_df3}"
+mode = "single"
+est_min = 2.5
+
+[[scenario]]
+id = "seppia.df2.iq4xs.single"
+tags = ["core", "iq4xs"]
+engine = "seppia"
+args = "serve {model.iq4xs} {var.seppia_common} {var.seppia_df2} --ctx 262144"
+mode = "single"
+est_min = 1.5
+
+# ------------------------------------------------------------------ agents (20 turns, growing context, prefix reuse)
+[[scenario]]
+id = "llama.df3.ud.agent1"
+tags = ["quick", "core", "multi"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 131072 -np 1 {var.llama_ub} {var.llama_df3}"
+mode = "agent"
+params = { lanes = 1 }
+est_min = 1
+
+[[scenario]]
+id = "seppia.df2.ud.agent1"
+tags = ["quick", "core", "multi"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --ctx 262144"
+mode = "agent"
+params = { lanes = 1 }
+est_min = 0.5
+
+[[scenario]]
+id = "llama.df3.ud.agent4"
+tags = ["core", "multi"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 262144 -np 4 -kvu {var.llama_ub} {var.llama_df3}"
+mode = "agent"
+params = { lanes = 4 }
+est_min = 3.5
+
+[[scenario]]
+id = "seppia.df2.ud.agent4"
+tags = ["multi"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --ctx 262144"
+mode = "agent"
+params = { lanes = 4 }
+est_min = 4
+
+[[scenario]]
+id = "seppia.df2-park8g.ud.agent4"
+tags = ["core", "multi"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --kv-host-budget 8gb --ctx 262144"
+mode = "agent"
+params = { lanes = 4 }
+est_min = 1.5
+
+[[scenario]]
+id = "llama.df3.iq4xs.agent1"
+tags = ["iq4xs", "multi"]
+engine = "llama"
+args = "-m {model.iq4xs} {var.llama_common} -c 131072 -np 1 {var.llama_ub} {var.llama_df3}"
+mode = "agent"
+params = { lanes = 1 }
+est_min = 1
+
+[[scenario]]
+id = "llama.df3.iq4xs.agent4"
+tags = ["iq4xs", "multi"]
+engine = "llama"
+args = "-m {model.iq4xs} {var.llama_common} -c 262144 -np 4 -kvu {var.llama_ub} {var.llama_df3}"
+mode = "agent"
+params = { lanes = 4 }
+est_min = 3.5
+
+[[scenario]]
+id = "seppia.df2-park8g.iq4xs.agent4"
+tags = ["iq4xs", "multi"]
+engine = "seppia"
+args = "serve {model.iq4xs} {var.seppia_common} {var.seppia_df2} --kv-host-budget 8gb --ctx 262144"
+mode = "agent"
+params = { lanes = 4 }
+est_min = 1.5
+
+# ------------------------------------------------------------------ independent users (concurrent requests, 1K prompt each)
+# Overflows 32 GB (peak 32151 MiB on 2026-12-11: -ub 2048 compute buffers x 16 slots + drafter) and spills to
+# shared memory: 88 tok/s with one request. Kept for the record; use the default-micro-batch ids below.
+[[scenario]]
+id = "llama.df3.ud.lanes"
+tags = ["overflow"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 131072 -np 16 -kvu {var.llama_ub} {var.llama_df3}"
+mode = "lanes"
+params = { conc = "1,2,4,8,16", n = 512, tasks = "code" }
+est_min = 2.5
+
+# Same setup as the article's 3-run concurrency data (default -b/-ub), measured on this harness.
+[[scenario]]
+id = "llama.df3-ub512.ud.lanes"
+tags = ["core", "multi"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 131072 -np 16 -kvu {var.llama_df3}"
+mode = "lanes"
+params = { conc = "1,2,4,8,16", n = 512, tasks = "code" }
+est_min = 2.5
+
+[[scenario]]
+id = "llama.plain-ub512.ud.lanes"
+tags = ["multi", "base"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 131072 -np 16 -kvu"
+mode = "lanes"
+params = { conc = "1,2,4,8,16", n = 512, tasks = "code" }
+est_min = 2.5
+
+[[scenario]]
+id = "seppia.df2.ud.lanes"
+tags = ["core", "multi"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --ctx 262144"
+mode = "lanes"
+params = { conc = "1,2,4,8,16", n = 512, tasks = "code" }
+est_min = 2
+
+# ------------------------------------------------------------------ gaming / low VRAM (same harness for both engines)
+[[scenario]]
+id = "llama.df3-cmoe8g.ud.single"
+tags = ["gaming"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 131072 -np 1 {var.llama_ub} -cmoe --moe-cache-mib 8192 {var.llama_df3}"
+mode = "single"
+params = { depths = "0,32768" }
+est_min = 2.5
+
+[[scenario]]
+id = "llama.df3-cmoe8g.iq4xs.single"
+tags = ["gaming", "iq4xs"]
+engine = "llama"
+args = "-m {model.iq4xs} {var.llama_common} -c 131072 -np 1 {var.llama_ub} -cmoe --moe-cache-mib 8192 {var.llama_df3}"
+mode = "single"
+params = { depths = "0,32768" }
+est_min = 2.5
+
+[[scenario]]
+id = "seppia.df2-vram12g.ud.single"
+tags = ["gaming"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --vram-budget 12gb --ctx 131072"
+mode = "single"
+params = { depths = "0,32768" }
+est_min = 1
+
+[[scenario]]
+id = "seppia.df2-vram16g.ud.single"
+tags = ["gaming"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --vram-budget 16gb --ctx 131072"
+mode = "single"
+params = { depths = "0,32768" }
+est_min = 1
+
+[[scenario]]
+id = "seppia.df2-vram12g.iq4xs.single"
+tags = ["gaming", "iq4xs"]
+engine = "seppia"
+args = "serve {model.iq4xs} {var.seppia_common} {var.seppia_df2} --vram-budget 12gb --ctx 131072"
+mode = "single"
+params = { depths = "0,32768" }
+est_min = 1
+
+[[scenario]]
+id = "seppia.df2-vram10g.iq4xs.single"
+tags = ["gaming", "iq4xs"]
+engine = "seppia"
+args = "serve {model.iq4xs} {var.seppia_common} {var.seppia_df2} --vram-budget 10gb --ctx 131072"
+mode = "single"
+params = { depths = "0,32768" }
+est_min = 1
+
+# ------------------------------------------------------------------ long context (to 1M) and retrieval
+[[scenario]]
+id = "seppia.df2-seal3.ud.1m"
+tags = ["long"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --quant kv=seal3 --ctx 1048576"
+mode = "single"
+params = { depths = "500000,1000000", reps = 2 }
+est_min = 9
+
+[[scenario]]
+id = "seppia.df2-seal3.iq4xs.1m"
+tags = ["long", "iq4xs"]
+engine = "seppia"
+args = "serve {model.iq4xs} {var.seppia_common} {var.seppia_df2} --quant kv=seal3 --ctx 1048576"
+mode = "single"
+params = { depths = "500000,1000000", reps = 2 }
+est_min = 9
+
+[[scenario]]
+id = "seppia.df2-seal3.ud.needle"
+tags = ["long"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --quant kv=seal3 --ctx 1048576"
+mode = "needle"
+params = { depths = "250000,500000,1000000" }
+est_min = 3
+
+[[scenario]]
+id = "seppia.df2-seal3.iq4xs.needle"
+tags = ["long", "iq4xs"]
+engine = "seppia"
+args = "serve {model.iq4xs} {var.seppia_common} {var.seppia_df2} --quant kv=seal3 --ctx 1048576"
+mode = "needle"
+params = { depths = "250000,500000,1000000" }
+est_min = 3
+
+[[scenario]]
+id = "llama.plain.ud.needle262k"
+tags = ["long"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 262144 -np 1 {var.llama_ub}"
+mode = "needle"
+params = { depths = "32768,131072,250000" }
+est_min = 3
+
+[[scenario]]
+id = "llama.plain.iq4xs.needle262k"
+tags = ["long", "iq4xs"]
+engine = "llama"
+args = "-m {model.iq4xs} {var.llama_common} -c 262144 -np 1 {var.llama_ub}"
+mode = "needle"
+params = { depths = "32768,131072,250000" }
+est_min = 3
+
+[[scenario]]
+id = "llama.df3-kvram.ud.1m"
+tags = ["long", "slow"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 1048576 -np 1 --kv-offload-sparse {var.llama_ub} {var.llama_df3}"
+mode = "single"
+params = { depths = "1000000", tasks = "code", reps = 1 }
+est_min = 55   # measured 2026-12-12: prefill ~50 min
+
+# Without the drafter: the DFlash2 version peaks at ~31.5 GB and spills once the desktop takes a bit more VRAM.
+[[scenario]]
+id = "llama.plain-kvram.ud.needle1m"
+tags = ["long", "slow"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 1048576 -np 1 --kv-offload-sparse {var.llama_ub}"
+mode = "needle"
+params = { depths = "500000,1000000" }
+est_min = 60
+
+[[scenario]]
+id = "llama.df3-kvram.ud.needle1m"
+tags = ["long", "slow"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 1048576 -np 1 --kv-offload-sparse {var.llama_ub} {var.llama_df3}"
+mode = "needle"
+params = { depths = "500000,1000000" }
+est_min = 70   # measured 2026-12-12: 1M prefill with KV in RAM + DFlash2 ~50 min
+
+# ------------------------------------------------------------------ vision (same mmproj, same images, keyword-checked answers)
+[[scenario]]
+id = "llama.df3.ud.vision"
+tags = ["vision"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 65536 -np 1 {var.llama_ub} {var.llama_df3} --mmproj {model.mmproj}"
+mode = "vision"
+est_min = 2
+
+[[scenario]]
+id = "seppia.df2.ud.vision"
+tags = ["vision"]
+engine = "seppia"
+args = "serve {model.ud} --ple-path {model.engram} --port {port} --max-queue 128 {var.samp_seppia} --vision {model.mmproj} {var.seppia_df2} --ctx 65536"
+mode = "vision"
+est_min = 2
+
+[[scenario]]
+id = "seppia.df2-vision.ud.single"
+tags = ["vision"]
+engine = "seppia"
+args = "serve {model.ud} --ple-path {model.engram} --port {port} --max-queue 128 {var.samp_seppia} --vision {model.mmproj} {var.seppia_df2} --ctx 65536"
+mode = "single"
+params = { depths = "0,32768" }
+est_min = 1.5
+
+# ------------------------------------------------------------------ quality
+# Perplexity: llama-perplexity and seppia ppl score differently (second half of each window vs every token):
+# compare each engine with itself, never across engines.
+[[scenario]]
+id = "llama_ppl.ud.ppl"
+tags = ["quality"]
+engine = "llama_ppl"
+args = "-m {model.ud} --ple {model.engram} -ot per_layer_token_embd=CPU --load-mode mmap -ngl all -fa on -c 4096 -b 4096 -ub 2048 -f {data}/ppl-corpus.txt"
+mode = "ppl"
+est_min = 1
+
+[[scenario]]
+id = "llama_ppl.iq4xs.ppl"
+tags = ["quality", "iq4xs"]
+engine = "llama_ppl"
+args = "-m {model.iq4xs} --ple {model.engram} -ot per_layer_token_embd=CPU --load-mode mmap -ngl all -fa on -c 4096 -b 4096 -ub 2048 -f {data}/ppl-corpus.txt"
+mode = "ppl"
+est_min = 1
+
+[[scenario]]
+id = "seppia_ppl.ud.ppl"
+tags = ["quality", "slow"]
+engine = "seppia_ppl"
+args = "ppl {model.ud} --ple-path {model.engram} --corpus {data}/ppl-corpus.txt --window 4096 --stride 4096 --no-vision"
+mode = "ppl"
+est_min = 12
+
+[[scenario]]
+id = "seppia_ppl.iq4xs.ppl"
+tags = ["quality", "iq4xs", "slow"]
+engine = "seppia_ppl"
+args = "ppl {model.iq4xs} --ple-path {model.engram} --corpus {data}/ppl-corpus.txt --window 4096 --stride 4096 --no-vision"
+mode = "ppl"
+est_min = 12
+
+# Compile-and-run: 2 C++ tasks x 20 samples (MSVC or g++ per machine.toml). ~10% spread between identical runs.
+[[scenario]]
+id = "llama.df3.ud.qcode"
+tags = ["quality"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 32768 -np 1 {var.llama_ub} {var.llama_df3}"
+mode = "quality"
+est_min = 7
+
+[[scenario]]
+id = "seppia.df2.ud.qcode"
+tags = ["quality"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --ctx 65536"
+mode = "quality"
+est_min = 4
+
+[[scenario]]
+id = "seppia.df2.iq4xs.qcode"
+tags = ["quality", "iq4xs"]
+engine = "seppia"
+args = "serve {model.iq4xs} {var.seppia_common} {var.seppia_df2} --ctx 65536"
+mode = "quality"
+est_min = 4
+
+[[scenario]]
+id = "llama.df3.iq4xs.qcode"
+tags = ["quality", "iq4xs"]
+engine = "llama"
+args = "-m {model.iq4xs} {var.llama_common} -c 32768 -np 1 {var.llama_ub} {var.llama_df3}"
+mode = "quality"
+est_min = 7
+
+# ------------------------------------------------------------------ thinking on (how the model is really used)
+# Everything above runs with thinking off. With it on, most generated tokens are reasoning, and drafter acceptance on
+# reasoning text can differ from code/prose. Reasoning effort "high" (Qwen4's default), reasoning deltas count as tokens.
+# .think = single stream, 2048 generated tokens (mostly reasoning) at 0 and 64K, same prompts as .single.
+# .qthink = compile-and-run with thinking on (32K cap, 2 tasks x 10 samples): pass rate, tokens and seconds per answer.
+[[scenario]]
+id = "llama.df3.ud.think"
+tags = ["think", "core"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 131072 -np 1 {var.llama_ub} {var.llama_df3}"
+mode = "single"
+params = { think = "high", depths = "0,65536", n = 2048 }
+est_min = 3
+
+[[scenario]]
+id = "seppia.df2.ud.think"
+tags = ["think", "core"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --ctx 262144"
+mode = "single"
+params = { think = "high", depths = "0,65536", n = 2048 }
+est_min = 2
+
+# .agent1think = the 20-turn agent with thinking on: cap 2048 tokens per turn (reasoning + answer), only the answer
+# goes back into the history (clients that resend reasoning would grow the context faster).
+[[scenario]]
+id = "llama.df3.ud.agent1think"
+tags = ["think", "multi"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 131072 -np 1 {var.llama_ub} {var.llama_df3}"
+mode = "agent"
+params = { lanes = 1, think = "high", n = 2048 }
+est_min = 4
+
+[[scenario]]
+id = "seppia.df2.ud.agent1think"
+tags = ["think", "multi"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --ctx 262144"
+mode = "agent"
+params = { lanes = 1, think = "high", n = 2048 }
+est_min = 3
+
+[[scenario]]
+id = "llama.df3.ud.qthink"
+tags = ["think", "quality"]
+engine = "llama"
+args = "-m {model.ud} {var.llama_common} -c 40960 -np 1 {var.llama_ub} {var.llama_df3}"
+mode = "quality"
+params = { think = "high", samples = 10 }
+est_min = 18
+
+[[scenario]]
+id = "seppia.df2.ud.qthink"
+tags = ["think", "quality", "swift"]
+engine = "seppia"
+args = "serve {model.ud} {var.seppia_common} {var.seppia_df2} --ctx 65536"
+mode = "quality"
+params = { think = "high", samples = 10 }
+est_min = 15
+
+# ------------------------------------------------------------------ Swift-Qwen4 (ukisai fine-tune of Qwen4-35B-A3B)
+# Same architecture and file layout, fine-tuned for shorter reasoning ("54% fewer thinking tokens", uploader's numbers).
+# Q4_K_XL (Unsloth-dynamic recipe, like UD-Q4_K_XL) with its own Q8_0 engram table. Questions: does the stock DFlash2
+# drafter still get accepted on a fine-tune (single, vs the .ud ids), does quality hold (ppl, qcode), and with thinking
+# on, does it really need fewer tokens and less wall time per solved task (qthink: same engine and effort for both).
+[[scenario]]
+id = "llama.df3.swift.single"
+tags = ["swift"]
+engine = "llama"
+args = "-m {model.swift} {var.llama_common_sw} -c 131072 -np 1 {var.llama_ub} {var.llama_df3}"
+mode = "single"
+est_min = 2.5
+
+[[scenario]]
+id = "seppia.df2.swift.single"
+tags = ["swift"]
+engine = "seppia"
+args = "serve {model.swift} {var.seppia_common_sw} {var.seppia_df2} --ctx 262144"
+mode = "single"
+est_min = 1.5
+
+[[scenario]]
+id = "seppia.plain.swift.single"
+tags = ["swift"]
+engine = "seppia"
+args = "serve {model.swift} {var.seppia_common_sw} --drafter none --ctx 262144"
+mode = "single"
+est_min = 2
+
+[[scenario]]
+id = "llama_ppl.swift.ppl"
+tags = ["swift", "quality"]
+engine = "llama_ppl"
+args = "-m {model.swift} --ple {model.swift_engram} -ot per_layer_token_embd=CPU --load-mode mmap -ngl all -fa on -c 4096 -b 4096 -ub 2048 -f {data}/ppl-corpus.txt"
+mode = "ppl"
+est_min = 1
+
+[[scenario]]
+id = "llama.df3.swift.qcode"
+tags = ["swift", "quality"]
+engine = "llama"
+args = "-m {model.swift} {var.llama_common_sw} -c 32768 -np 1 {var.llama_ub} {var.llama_df3}"
+mode = "quality"
+est_min = 7
+
+[[scenario]]
+id = "seppia.df2.swift.qcode"
+tags = ["swift", "quality"]
+engine = "seppia"
+args = "serve {model.swift} {var.seppia_common_sw} {var.seppia_df2} --ctx 65536"
+mode = "quality"
+est_min = 4
+
+[[scenario]]
+id = "llama.df3.swift.think"
+tags = ["swift", "think"]
+engine = "llama"
+args = "-m {model.swift} {var.llama_common_sw} -c 131072 -np 1 {var.llama_ub} {var.llama_df3}"
+mode = "single"
+params = { think = "high", depths = "0,65536", n = 2048 }
+est_min = 3
+
+[[scenario]]
+id = "seppia.df2.swift.think"
+tags = ["swift", "think"]
+engine = "seppia"
+args = "serve {model.swift} {var.seppia_common_sw} {var.seppia_df2} --ctx 262144"
+mode = "single"
+params = { think = "high", depths = "0,65536", n = 2048 }
+est_min = 2
+
+[[scenario]]
+id = "llama.df3.swift.qthink"
+tags = ["swift", "think", "quality"]
+engine = "llama"
+args = "-m {model.swift} {var.llama_common_sw} -c 40960 -np 1 {var.llama_ub} {var.llama_df3}"
+mode = "quality"
+params = { think = "high", samples = 10 }
+est_min = 15
+
+[[scenario]]
+id = "seppia.df2.swift.qthink"
+tags = ["swift", "think", "quality"]
+engine = "seppia"
+args = "serve {model.swift} {var.seppia_common_sw} {var.seppia_df2} --ctx 65536"
+mode = "quality"
+params = { think = "high", samples = 10 }
+est_min = 12
+
+# ------------------------------------------------------------------ vLLM (WSL2 + Docker, pinned image; vllm/serve.sh)
+# Different weights from the GGUF runs: local-inference-lab NVFP4 (ModelOpt: NVFP4 experts, MXFP8 attention), NVFP4 KV.
+# Compare engines on speed, and on quality only through needles / qcode. Sampler forced server-side by serve.sh.
+# Load includes CUDA-graph capture (minutes); each scenario ends with the container removed and WSL shut down.
+[[scenario]]
+id = "vllm.plain.nvfp4.single"
+tags = ["vllm"]
+engine = "vllm"
+args = "--port {port} --seqs 1 --len 262144"
+mode = "single"
+est_min = 6
+
+[[scenario]]
+id = "vllm.mtp1.nvfp4.single"
+tags = ["vllm"]
+engine = "vllm"
+args = "--port {port} --seqs 1 --len 262144 --mtp 1"
+mode = "single"
+est_min = 6
+
+[[scenario]]
+id = "vllm.mtp1.nvfp4.agent1"
+tags = ["vllm", "multi"]
+engine = "vllm"
+args = "--port {port} --seqs 4 --len 262144 --mtp 1"
+mode = "agent"
+params = { lanes = 1 }
+est_min = 4
+
+[[scenario]]
+id = "vllm.mtp1.nvfp4.agent4"
+tags = ["vllm", "multi"]
+engine = "vllm"
+args = "--port {port} --seqs 4 --len 262144 --mtp 1"
+mode = "agent"
+params = { lanes = 4 }
+est_min = 6
+
+[[scenario]]
+id = "vllm.plain.nvfp4.lanes"
+tags = ["vllm", "multi"]
+engine = "vllm"
+args = "--port {port} --seqs 40 --len 32768"
+mode = "lanes"
+params = { conc = "1,2,4,8,16,32", n = 512, tasks = "code" }
+est_min = 5
+
+[[scenario]]
+id = "vllm.mtp1.nvfp4.lanes"
+tags = ["vllm", "multi"]
+engine = "vllm"
+args = "--port {port} --seqs 40 --len 32768 --mtp 1"
+mode = "lanes"
+params = { conc = "1,2,4,8,16,32", n = 512, tasks = "code" }
+est_min = 5
+
+[[scenario]]
+id = "vllm.plain.nvfp4.needle262k"
+tags = ["vllm", "long"]
+engine = "vllm"
+args = "--port {port} --seqs 1 --len 262144"
+mode = "needle"
+params = { depths = "32768,131072,250000" }
+est_min = 6
+
+[[scenario]]
+id = "vllm.plain.nvfp4.1m"
+tags = ["vllm", "long"]
+engine = "vllm"
+args = "--port {port} --seqs 1 --len 1048576 --util 0.95"
+mode = "single"
+params = { depths = "500000,1000000", reps = 2 }
+est_min = 15
+
+[[scenario]]
+id = "vllm.plain.nvfp4.needle1m"
+tags = ["vllm", "long"]
+engine = "vllm"
+args = "--port {port} --seqs 1 --len 1048576 --util 0.95"
+mode = "needle"
+params = { depths = "250000,500000,1000000" }
+est_min = 10
+
+[[scenario]]
+id = "vllm.mtp1.nvfp4.qcode"
+tags = ["vllm", "quality"]
+engine = "vllm"
+args = "--port {port} --seqs 4 --len 32768 --mtp 1"
+mode = "quality"
+est_min = 8
+
+# ------------------------------------------------------------------ TensorFold + FITQ (WSL2, tensorfold/serve.sh -> their tools/start.sh)
+# aktor-lab/Qwen4-TensorFold-FITQ @ 68afe67, engine c2211054, 4.00 bpw FITQ pack + FITQ-6 DFlash2 drafter (with their
+# suffix matcher), FP8 KV. Different weights from the GGUF runs: compare speed directly, quality via needles / qcode.
+[[scenario]]
+id = "tf.df2.fitq4.single"
+tags = ["tensorfold"]
+engine = "tensorfold"
+args = "--port {port}"
+mode = "single"
+est_min = 4
+
+[[scenario]]
+id = "tf.plain.fitq4.single"
+tags = ["tensorfold"]
+engine = "tensorfold"
+args = "--port {port} -- --no-drafts"
+mode = "single"
+est_min = 4
+
+[[scenario]]
+id = "tf.df2.fitq4.agent1"
+tags = ["tensorfold", "multi"]
+engine = "tensorfold"
+args = "--port {port}"
+mode = "agent"
+params = { lanes = 1 }
+est_min = 3
+
+[[scenario]]
+id = "tf.df2.fitq4.agent4"
+tags = ["tensorfold", "multi"]
+engine = "tensorfold"
+args = "--port {port} -- --parallel 4 --context 98304"
+mode = "agent"
+params = { lanes = 4 }
+est_min = 5
+
+[[scenario]]
+id = "tf.df2.fitq4.lanes"
+tags = ["tensorfold", "multi"]
+engine = "tensorfold"
+args = "--port {port} -- --parallel 16 --context 32768"
+mode = "lanes"
+params = { conc = "1,2,4,8,16", n = 512, tasks = "code" }
+est_min = 4
+
+[[scenario]]
+id = "tf.plain.fitq4.lanes"
+tags = ["tensorfold", "multi"]
+engine = "tensorfold"
+args = "--port {port} -- --no-drafts --parallel 16 --context 32768"
+mode = "lanes"
+params = { conc = "1,2,4,8,16", n = 512, tasks = "code" }
+est_min = 4
+
+[[scenario]]
+id = "tf.df2.fitq4.needle262k"
+tags = ["tensorfold", "long"]
+engine = "tensorfold"
+args = "--port {port} -- --context 262144"
+mode = "needle"
+params = { depths = "32768,131072,250000" }
+est_min = 5
+
+[[scenario]]
+id = "tf.df2-16g.fitq4.single"
+tags = ["tensorfold", "gaming"]
+engine = "tensorfold"
+args = "--port {port} --preset rtx-16gb-quality"
+mode = "single"
+params = { depths = "0,32768" }
+est_min = 4
+
+[[scenario]]
+id = "tf.df2.fitq4.vision"
+tags = ["tensorfold", "vision"]
+engine = "tensorfold"
+args = "--port {port} -- --vision --context 65536"
+mode = "vision"
+est_min = 3
+
+[[scenario]]
+id = "tf.df2.fitq4.qcode"
+tags = ["tensorfold", "quality"]
+engine = "tensorfold"
+args = "--port {port} -- --context 32768"
+mode = "quality"
+est_min = 8

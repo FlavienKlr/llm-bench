@@ -1,0 +1,7 @@
+s14.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s14.cpp(107): error C2672: 'contains' : fonction correspondante surchargée introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s14.cpp(68): note: est peut-être 'bool contains(LRUCache<K,V> &,const K &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s14.cpp(107): note: 'bool contains(LRUCache<K,V> &,const K &)': paramètre modèle 'K' ambigu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s14.cpp(107): note: est peut-être 'char [2]'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s14.cpp(107): note: ou       'std::string'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s14.cpp(107): note: 'bool contains(LRUCache<K,V> &,const K &)' : nous n’avons pas pu déduire modèle de l'argument 'const K &' de 'const char [2]'.

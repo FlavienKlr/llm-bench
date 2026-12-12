@@ -1,0 +1,43 @@
+s6.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s6.cpp(139): error C2678: '!' binaire : aucun opérateur trouvé qui accepte un opérande de partie gauche de type '_Ty' (ou il n'existe pas de conversion acceptable)
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s6.cpp(139): note: est peut-être 'built-in C++ operator!(bool)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s6.cpp(139): note: '!' : impossible de convertir l'argument 1 de '_Ty' en 'bool'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s6.cpp(139): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s6.cpp(139): error C2088: impossible d’appliquer l’opérateur intégré « ! » à un opérande de type « _Ty »
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s6.cpp(140): error C2678: '!' binaire : aucun opérateur trouvé qui accepte un opérande de partie gauche de type '_Ty' (ou il n'existe pas de conversion acceptable)
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s6.cpp(140): note: est peut-être 'built-in C++ operator!(bool)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s6.cpp(140): note: '!' : impossible de convertir l'argument 1 de '_Ty' en 'bool'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s6.cpp(140): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s6.cpp(140): error C2088: impossible d’appliquer l’opérateur intégré « ! » à un opérande de type « _Ty »
+        with
+        [
+            _Ty=Interval
+        ]

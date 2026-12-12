@@ -1,0 +1,44 @@
+s9.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(39): error C2679: '=' binaire : aucun opérateur trouvé qui accepte un opérande de partie droite de type '_BidIt' (ou il n'existe pas de conversion acceptable)
+        with
+        [
+            _BidIt=std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(65): note: est peut-être 'LRUCache<int,std::string>::Node &LRUCache<int,std::string>::Node::operator =(LRUCache<int,std::string>::Node &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(39): note: 'LRUCache<int,std::string>::Node &LRUCache<int,std::string>::Node::operator =(LRUCache<int,std::string>::Node &&)' : impossible de convertir l'argument 2 de '_BidIt' en 'LRUCache<int,std::string>::Node &&'
+        with
+        [
+            _BidIt=std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(39): note: Raison : impossible de convertir de '_BidIt' en 'LRUCache<int,std::string>::Node'
+        with
+        [
+            _BidIt=std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(39): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(65): note: ou       'LRUCache<int,std::string>::Node &LRUCache<int,std::string>::Node::operator =(const LRUCache<int,std::string>::Node &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(39): note: 'LRUCache<int,std::string>::Node &LRUCache<int,std::string>::Node::operator =(const LRUCache<int,std::string>::Node &)' : impossible de convertir l'argument 2 de '_BidIt' en 'const LRUCache<int,std::string>::Node &'
+        with
+        [
+            _BidIt=std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(39): note: Raison : impossible de convertir de '_BidIt' en 'const LRUCache<int,std::string>::Node'
+        with
+        [
+            _BidIt=std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(39): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(39): note: lors de la tentative de mise en correspondance de la liste des arguments '(LRUCache<int,std::string>::Node, _BidIt)'
+        with
+        [
+            _BidIt=std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,std::string>>>>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(39): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(96): note: voir la référence à l'instanciation classe modèle 'LRUCache<int,std::string>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(25): note: pendant la compilation de la fonction membre classe modèle 'void LRUCache<int,std::string>::put(const K &,const V &)'
+        with
+        [
+            K=int,
+            V=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s9.cpp(97): note: voir la première référence à « LRUCache<int,std::string>::put » dans « main »

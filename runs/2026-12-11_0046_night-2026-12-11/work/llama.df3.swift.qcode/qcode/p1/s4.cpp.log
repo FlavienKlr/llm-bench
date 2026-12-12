@@ -1,0 +1,44 @@
+s4.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(24): error C2660: 'IntervalTree::median' : la fonction ne prend pas 3 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(10): note: voir la déclaration de 'IntervalTree::median'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(24): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::vector<std::pair<__int64,__int64>,std::allocator<std::pair<__int64,__int64>>>, int, int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(47): error C2039: 'unique_ptr' n'est pas membre de 'std'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\set(22): note: voir la déclaration de 'std'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(47): error C2143: erreur de syntaxe : absence de ';' avant '<'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(47): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(47): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(49): error C2039: 'unique_ptr' n'est pas membre de 'std'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\set(22): note: voir la déclaration de 'std'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(49): error C2143: erreur de syntaxe : absence de ';' avant '<'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(49): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(49): error C2238: jetons inattendus avant ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(58): error C2039: 'unique_ptr' n'est pas membre de 'std'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\set(22): note: voir la déclaration de 'std'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(58): error C2143: erreur de syntaxe : absence de ';' avant '<'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(58): error C4430: spécificateur de type manquant - int est pris en compte par défaut. Remarque : C++ ne prend pas en charge int par défaut
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(58): error C2334: jetons inattendus avant '{' ; corps apparent de la fonction ignoré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(81): error C2039: 'L' n'est pas membre de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(42): note: voir la déclaration de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(81): error C2039: 'L' n'est pas membre de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(42): note: voir la déclaration de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(81): error C3861: 'build' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(82): error C2039: 'L' n'est pas membre de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(42): note: voir la déclaration de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(85): error C2039: 'R' n'est pas membre de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(42): note: voir la déclaration de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(85): error C2039: 'R' n'est pas membre de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(42): note: voir la déclaration de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(85): error C3861: 'build' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(86): error C2039: 'R' n'est pas membre de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(42): note: voir la déclaration de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(101): error C2039: 'L' n'est pas membre de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(42): note: voir la déclaration de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(107): error C2039: 'R' n'est pas membre de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(42): note: voir la déclaration de 'ITree::Node'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(114): error C2065: 'root' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(114): error C2065: 'root' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(114): error C3861: 'build' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(115): error C2065: 'root' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(120): error C2065: 'root' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(120): error C3861: 'build' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p1\s4.cpp(125): error C2065: 'root' : identificateur non déclaré

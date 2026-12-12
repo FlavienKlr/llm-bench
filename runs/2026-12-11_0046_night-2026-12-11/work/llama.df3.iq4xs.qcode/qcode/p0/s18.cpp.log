@@ -1,0 +1,6 @@
+s18.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p0\s18.cpp(166): error C3878: erreur de syntaxe : jeton inattendu « rng » après « expression »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p0\s18.cpp(166): error C2760: erreur de syntaxe : ')' était inattendu ici; ';' attendu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p0\s18.cpp(166): error C3878: erreur de syntaxe : jeton inattendu « ) » après « expression-statement »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p0\s18.cpp(180): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p0\s18.cpp(182): error C3536: 'worker' : ne peut pas être utilisé avant d'avoir été initialisé

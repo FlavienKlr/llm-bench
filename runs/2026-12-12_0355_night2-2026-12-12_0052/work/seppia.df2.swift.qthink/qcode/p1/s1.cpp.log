@@ -1,0 +1,3 @@
+s1.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s1.cpp(206): error C2065: 'a' : identificateur non déclaré
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qthink\qcode\p1\s1.cpp(206): error C2065: 'b' : identificateur non déclaré

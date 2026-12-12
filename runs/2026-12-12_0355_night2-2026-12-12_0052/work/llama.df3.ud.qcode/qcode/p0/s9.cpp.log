@@ -1,0 +1,16 @@
+s9.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s9.cpp(38): error C2039: 'second' n'est pas membre de 'LRUCache<std::string,int>::Entry'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s9.cpp(59): note: voir la déclaration de 'LRUCache<std::string,int>::Entry'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s9.cpp(38): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s9.cpp(137): note: voir la référence à l'instanciation classe modèle 'LRUCache<std::string,int>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s9.cpp(34): note: pendant la compilation de la fonction membre classe modèle 'std::optional<V> LRUCache<std::string,V>::get(const K &)'
+        with
+        [
+            V=int,
+            K=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s9.cpp(139): note: voir la première référence à « LRUCache<std::string,int>::get » dans « test_get_nonexistent »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s9.cpp(39): error C2039: 'second' n'est pas membre de 'LRUCache<std::string,int>::Entry'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s9.cpp(59): note: voir la déclaration de 'LRUCache<std::string,int>::Entry'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s9.cpp(40): error C2039: 'first' n'est pas membre de 'LRUCache<std::string,int>::Entry'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s9.cpp(59): note: voir la déclaration de 'LRUCache<std::string,int>::Entry'

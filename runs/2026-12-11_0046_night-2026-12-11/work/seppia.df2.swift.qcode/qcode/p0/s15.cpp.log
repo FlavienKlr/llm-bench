@@ -1,0 +1,17 @@
+s15.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\mutex(486): error C2662: 'void std::_Mutex_base::unlock(void) noexcept' : impossible de convertir un pointeur 'this' de '_Mutex' en 'std::_Mutex_base &'
+        with
+        [
+            _Mutex=const std::mutex
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\mutex(486): note: La conversion perd les qualificateurs
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\mutex(70): note: voir la déclaration de 'std::_Mutex_base::unlock'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\mutex(486): note: lors de la tentative de mise en correspondance de la liste des arguments '()'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\mutex(486): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p0\s15.cpp(85): note: voir la référence à l'instanciation classe modèle 'LRUCache<int,std::string>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p0\s15.cpp(47): note: pendant la compilation de la fonction membre classe modèle 'size_t LRUCache<int,std::string>::size(void) const'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p0\s15.cpp(92): note: voir la première référence à « LRUCache<int,std::string>::size » dans « test_erase »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p0\s15.cpp(48): note: voir la référence à l'instanciation classe modèle 'std::scoped_lock<const std::mutex>' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\mutex(485): note: pendant la compilation de la fonction membre classe modèle 'std::scoped_lock<const std::mutex>::~scoped_lock(void) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p0\s15.cpp(48): note: voir la première référence à « std::scoped_lock<const std::mutex>::~scoped_lock » dans « LRUCache<int,std::string>::size »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.swift.qcode\qcode\p0\s15.cpp(92): note: voir la première référence à « LRUCache<int,std::string>::size » dans « test_erase »

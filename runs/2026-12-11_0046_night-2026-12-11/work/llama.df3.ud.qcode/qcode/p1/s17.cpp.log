@@ -1,0 +1,2 @@
+s17.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s17.cpp(1): fatal error C1083: Impossible d'ouvrir le fichier include : 'bits/stdc++.h' : No such file or directory

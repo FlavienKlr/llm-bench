@@ -1,0 +1,11 @@
+s17.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s17.cpp(118): error C2660: 'IntervalTree::insert' : la fonction ne prend pas 2 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s17.cpp(118): note: voir la déclaration de 'IntervalTree::insert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s17.cpp(118): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *, const Interval)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s17.cpp(118): error C2440: '=' : impossible de convertir de 'void' en 'Node *'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s17.cpp(118): note: Les expressions de type void ne peuvent pas être converties en d'autres types
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s17.cpp(119): error C2660: 'IntervalTree::erase' : la fonction ne prend pas 2 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s17.cpp(119): note: voir la déclaration de 'IntervalTree::erase'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s17.cpp(119): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *, const Interval)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s17.cpp(119): error C2440: '=' : impossible de convertir de 'void' en 'Node *'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s17.cpp(119): note: Les expressions de type void ne peuvent pas être converties en d'autres types

@@ -1,0 +1,583 @@
+s6.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(34): error C2228: la partie gauche de '.low' doit avoir un class/struct/union
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(34): note: le type est « _Ty »
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): error C2665: 'std::vector<Interval,std::allocator<Interval>>::push_back' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(939): note: est peut-être 'void std::vector<Interval,std::allocator<Interval>>::push_back(_Ty &&)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: 'void std::vector<Interval,std::allocator<Interval>>::push_back(_Ty &&)' : impossible de convertir l'argument 1 de '_Ty' en '_Ty &&'
+        with
+        [
+            _Ty=Interval
+        ]
+        and
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: Raison : impossible de convertir de '_Ty' en '_Ty'
+        with
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de '_Ty' en 'Interval &&'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: Raison : impossible de convertir de '_Ty' en 'Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de '_Ty' en 'const Interval &'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: Raison : impossible de convertir de '_Ty' en 'const Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(935): note: ou       'void std::vector<Interval,std::allocator<Interval>>::push_back(const _Ty &)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: 'void std::vector<Interval,std::allocator<Interval>>::push_back(const _Ty &)' : impossible de convertir l'argument 1 de '_Ty' en 'const _Ty &'
+        with
+        [
+            _Ty=Interval
+        ]
+        and
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: Raison : impossible de convertir de '_Ty' en 'const _Ty'
+        with
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de '_Ty' en 'Interval &&'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: Raison : impossible de convertir de '_Ty' en 'Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de '_Ty' en 'const Interval &'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: Raison : impossible de convertir de '_Ty' en 'const Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(35): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(38): error C2039: 'get' n'est pas membre de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(459): note: voir la déclaration de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(40): error C2039: 'get' n'est pas membre de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(459): note: voir la déclaration de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(43): error C2039: 'get' n'est pas membre de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(459): note: voir la déclaration de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): error C2665: 'std::vector<Interval,std::allocator<Interval>>::push_back' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(939): note: est peut-être 'void std::vector<Interval,std::allocator<Interval>>::push_back(_Ty &&)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: 'void std::vector<Interval,std::allocator<Interval>>::push_back(_Ty &&)' : impossible de convertir l'argument 1 de '_Ty' en '_Ty &&'
+        with
+        [
+            _Ty=Interval
+        ]
+        and
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: Raison : impossible de convertir de '_Ty' en '_Ty'
+        with
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de '_Ty' en 'Interval &&'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: Raison : impossible de convertir de '_Ty' en 'Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de '_Ty' en 'const Interval &'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: Raison : impossible de convertir de '_Ty' en 'const Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(935): note: ou       'void std::vector<Interval,std::allocator<Interval>>::push_back(const _Ty &)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: 'void std::vector<Interval,std::allocator<Interval>>::push_back(const _Ty &)' : impossible de convertir l'argument 1 de '_Ty' en 'const _Ty &'
+        with
+        [
+            _Ty=Interval
+        ]
+        and
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: Raison : impossible de convertir de '_Ty' en 'const _Ty'
+        with
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de '_Ty' en 'Interval &&'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: Raison : impossible de convertir de '_Ty' en 'Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de '_Ty' en 'const Interval &'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: Raison : impossible de convertir de '_Ty' en 'const Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(53): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(57): error C2039: 'get' n'est pas membre de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(459): note: voir la déclaration de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(59): error C2039: 'get' n'est pas membre de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(459): note: voir la déclaration de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(87): error C2679: '=' binaire : aucun opérateur trouvé qui accepte un opérande de partie droite de type 'std::vector<Interval,std::allocator<Interval>>' (ou il n'existe pas de conversion acceptable)
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(1547): note: est peut-être 'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(std::initializer_list<_Ty>)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(87): note: 'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(std::initializer_list<_Ty>)' : impossible de convertir l'argument 2 de 'std::vector<Interval,std::allocator<Interval>>' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(87): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(1526): note: ou       'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(const std::vector<int,std::allocator<int>> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(87): note: 'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(const std::vector<int,std::allocator<int>> &)' : impossible de convertir l'argument 2 de 'std::vector<Interval,std::allocator<Interval>>' en 'const std::vector<int,std::allocator<int>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(87): note: Raison : impossible de convertir de 'std::vector<Interval,std::allocator<Interval>>' en 'const std::vector<int,std::allocator<int>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(87): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(800): note: ou       'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(std::vector<int,std::allocator<int>> &&) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(87): note: 'std::vector<int,std::allocator<int>> &std::vector<int,std::allocator<int>>::operator =(std::vector<int,std::allocator<int>> &&) noexcept(<expr>)' : impossible de convertir l'argument 2 de 'std::vector<Interval,std::allocator<Interval>>' en 'std::vector<int,std::allocator<int>> &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(87): note: Raison : impossible de convertir de 'std::vector<Interval,std::allocator<Interval>>' en 'std::vector<int,std::allocator<int>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(87): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(87): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::vector<int,std::allocator<int>>, std::vector<Interval,std::allocator<Interval>>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(88): error C2679: '=' binaire : aucun opérateur trouvé qui accepte un opérande de partie droite de type 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>' (ou il n'existe pas de conversion acceptable)
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(1547): note: est peut-être 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>::operator =(std::initializer_list<_Ty>)'
+        with
+        [
+            _Ty=std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(88): note: 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>::operator =(std::initializer_list<_Ty>)' : impossible de convertir l'argument 2 de 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(88): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(1526): note: ou       'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>::operator =(const std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(88): note: 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>::operator =(const std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &)' : impossible de convertir l'argument 2 de 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>' en 'const std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(88): note: Raison : impossible de convertir de 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>' en 'const std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(88): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(800): note: ou       'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>::operator =(std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &&) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(88): note: 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>::operator =(std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &&) noexcept(<expr>)' : impossible de convertir l'argument 2 de 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>' en 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(88): note: Raison : impossible de convertir de 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>' en 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(88): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(88): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>, std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(89): error C2679: '=' binaire : aucun opérateur trouvé qui accepte un opérande de partie droite de type 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>' (ou il n'existe pas de conversion acceptable)
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(1547): note: est peut-être 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>::operator =(std::initializer_list<_Ty>)'
+        with
+        [
+            _Ty=std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(89): note: 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>::operator =(std::initializer_list<_Ty>)' : impossible de convertir l'argument 2 de 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(89): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(1526): note: ou       'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>::operator =(const std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(89): note: 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>::operator =(const std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &)' : impossible de convertir l'argument 2 de 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>' en 'const std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(89): note: Raison : impossible de convertir de 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>' en 'const std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(89): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(800): note: ou       'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>::operator =(std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &&) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(89): note: 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>::operator =(std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &&) noexcept(<expr>)' : impossible de convertir l'argument 2 de 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>' en 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>> &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(89): note: Raison : impossible de convertir de 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>' en 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(89): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(89): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>, std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): error C2665: 'std::vector<Interval,std::allocator<Interval>>::push_back' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(939): note: est peut-être 'void std::vector<Interval,std::allocator<Interval>>::push_back(_Ty &&)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: 'void std::vector<Interval,std::allocator<Interval>>::push_back(_Ty &&)' : impossible de convertir l'argument 1 de '_Ty' en '_Ty &&'
+        with
+        [
+            _Ty=Interval
+        ]
+        and
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: Raison : impossible de convertir de '_Ty' en '_Ty'
+        with
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de '_Ty' en 'Interval &&'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: Raison : impossible de convertir de '_Ty' en 'Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de '_Ty' en 'const Interval &'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: Raison : impossible de convertir de '_Ty' en 'const Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(935): note: ou       'void std::vector<Interval,std::allocator<Interval>>::push_back(const _Ty &)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: 'void std::vector<Interval,std::allocator<Interval>>::push_back(const _Ty &)' : impossible de convertir l'argument 1 de '_Ty' en 'const _Ty &'
+        with
+        [
+            _Ty=Interval
+        ]
+        and
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: Raison : impossible de convertir de '_Ty' en 'const _Ty'
+        with
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de '_Ty' en 'Interval &&'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: Raison : impossible de convertir de '_Ty' en 'Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de '_Ty' en 'const Interval &'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: Raison : impossible de convertir de '_Ty' en 'const Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(129): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(132): error C2039: 'get' n'est pas membre de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(459): note: voir la déclaration de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(138): error C2039: 'get' n'est pas membre de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(459): note: voir la déclaration de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): error C2665: 'std::vector<Interval,std::allocator<Interval>>::push_back' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(939): note: est peut-être 'void std::vector<Interval,std::allocator<Interval>>::push_back(_Ty &&)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: 'void std::vector<Interval,std::allocator<Interval>>::push_back(_Ty &&)' : impossible de convertir l'argument 1 de '_Ty' en '_Ty &&'
+        with
+        [
+            _Ty=Interval
+        ]
+        and
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: Raison : impossible de convertir de '_Ty' en '_Ty'
+        with
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de '_Ty' en 'Interval &&'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: Raison : impossible de convertir de '_Ty' en 'Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de '_Ty' en 'const Interval &'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: Raison : impossible de convertir de '_Ty' en 'const Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(935): note: ou       'void std::vector<Interval,std::allocator<Interval>>::push_back(const _Ty &)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: 'void std::vector<Interval,std::allocator<Interval>>::push_back(const _Ty &)' : impossible de convertir l'argument 1 de '_Ty' en 'const _Ty &'
+        with
+        [
+            _Ty=Interval
+        ]
+        and
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: Raison : impossible de convertir de '_Ty' en 'const _Ty'
+        with
+        [
+            _Ty=int
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de '_Ty' en 'Interval &&'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: Raison : impossible de convertir de '_Ty' en 'Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(12): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de '_Ty' en 'const Interval &'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: Raison : impossible de convertir de '_Ty' en 'const Interval'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(174): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty)'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(175): error C2039: 'get' n'est pas membre de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(459): note: voir la déclaration de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(176): error C2039: 'get' n'est pas membre de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(459): note: voir la déclaration de 'std::vector<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>,std::allocator<std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(189): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(189): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(189): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(190): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(190): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(190): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(194): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(194): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(194): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(244): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(244): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(244): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(258): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(258): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s6.cpp(258): error C2059: erreur de syntaxe : ';'

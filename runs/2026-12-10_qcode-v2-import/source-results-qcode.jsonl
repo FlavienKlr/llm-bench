@@ -1,0 +1,18 @@
+{"label": "L-ud-df3", "prompt": 0, "n": 20, "compile_fail": 17, "test_fail": 2, "pass": 1, "pass_rate": 0.05}
+{"label": "L-ud-df3", "prompt": 1, "n": 20, "pass": 1, "compile_fail": 15, "test_fail": 4, "pass_rate": 0.05}
+{"label": "S-ud-df2", "prompt": 0, "n": 20, "compile_fail": 19, "pass": 1, "pass_rate": 0.05}
+{"label": "S-ud-df2", "prompt": 1, "n": 20, "compile_fail": 18, "test_fail": 2, "pass_rate": 0.0}
+{"label": "S-ud-df2-int8", "prompt": 0, "n": 20, "compile_fail": 20, "pass_rate": 0.0}
+{"label": "S-ud-df2-int8", "prompt": 1, "n": 20, "compile_fail": 17, "test_fail": 3, "pass_rate": 0.0}
+{"label": "L-nvfp4-df3", "prompt": 0, "n": 20, "test_fail": 1, "compile_fail": 19, "pass_rate": 0.0}
+{"label": "L-nvfp4-df3", "prompt": 1, "n": 20, "compile_fail": 18, "test_fail": 2, "pass_rate": 0.0}
+{"label": "v2-L-ud-base", "prompt": 0, "n": 20, "compile_fail": 9, "pass": 5, "test_fail": 5, "timeout": 1, "pass_rate": 0.25}
+{"label": "v2-L-ud-base", "prompt": 1, "n": 20, "test_fail": 5, "compile_fail": 10, "pass": 5, "pass_rate": 0.25}
+{"label": "v2-L-ud-df3", "prompt": 0, "n": 20, "pass": 8, "compile_fail": 9, "test_fail": 3, "pass_rate": 0.4}
+{"label": "v2-L-ud-df3", "prompt": 1, "n": 20, "compile_fail": 12, "test_fail": 5, "pass": 3, "pass_rate": 0.15}
+{"label": "v2-S-ud-df2", "prompt": 0, "n": 20, "pass": 7, "test_fail": 8, "compile_fail": 5, "pass_rate": 0.35}
+{"label": "v2-S-ud-df2", "prompt": 1, "n": 20, "compile_fail": 12, "test_fail": 5, "pass": 3, "pass_rate": 0.15}
+{"label": "v2-S-ud-df2-int8", "prompt": 0, "n": 20, "test_fail": 7, "pass": 8, "compile_fail": 5, "pass_rate": 0.4}
+{"label": "v2-S-ud-df2-int8", "prompt": 1, "n": 20, "compile_fail": 13, "pass": 3, "test_fail": 4, "pass_rate": 0.15}
+{"label": "v2-S-iq4xs-df2", "prompt": 0, "n": 20, "pass": 11, "compile_fail": 9, "pass_rate": 0.55}
+{"label": "v2-S-iq4xs-df2", "prompt": 1, "n": 20, "compile_fail": 15, "test_fail": 3, "pass": 2, "pass_rate": 0.1}

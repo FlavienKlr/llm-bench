@@ -1,0 +1,12 @@
+s4.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s4.cpp(39): error C2228: la partie gauche de '.first' doit avoir un class/struct/union
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s4.cpp(39): note: le type est « int »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s4.cpp(39): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s4.cpp(87): note: voir la référence à l'instanciation classe modèle 'LRUCache<int,std::string>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s4.cpp(27): note: pendant la compilation de la fonction membre classe modèle 'void LRUCache<int,std::string>::put(const K &,const V &)'
+        with
+        [
+            K=int,
+            V=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s4.cpp(88): note: voir la première référence à « LRUCache<int,std::string>::put » dans « main »

@@ -1,0 +1,3 @@
+s9.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s9.cpp(140): error C3493: impossible de capturer implicitement 'sum' car aucun mode de capture par défaut n'a été spécifié
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p0\s9.cpp(140): error C2326: 'auto main::<lambda_1>::operator ()(void) const' : la fonction ne peut pas accéder à 'sum'

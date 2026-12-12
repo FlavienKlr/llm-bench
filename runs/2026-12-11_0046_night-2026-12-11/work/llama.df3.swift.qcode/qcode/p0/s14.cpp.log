@@ -1,0 +1,8 @@
+s14.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s14.cpp(14): warning C4346: 'decltype::iterator' : le nom dépendant n'est pas un type
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s14.cpp(14): note: préfixer l’identifiant qualifié par « typename » pour indiquer un type
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s14.cpp(14): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s14.cpp(11): note: lors de la compilation du modèle de classe 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s14.cpp(14): error C2923: std::pair' : 'decltype::iterator' n'est pas un argument de type modèle valide pour le paramètre '_Ty2'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s14.cpp(14): note: voir la déclaration de 'decltype::iterator'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s14.cpp(14): error C3203: 'pair' : le paramètre non spécialisé classe modèle ne peut pas être utilisé comme argument modèle pour le paramètre modèle '_Ty', on attendait un type réel.

@@ -1,0 +1,176 @@
+s4.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): error C2664: 'bool LruCache<std::string,int>::get(const Key &,Value &)' : impossible de convertir l'argument 2 de 'std::string' en 'Value &'
+        with
+        [
+            Key=std::string,
+            Value=int
+        ]
+        and
+        [
+            Value=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: Une référence non const peut uniquement être liée à lvalue
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(21): note: voir la déclaration de 'LruCache<std::string,int>::get'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: lors de la tentative de mise en correspondance de la liste des arguments '(const char [2], std::string)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): error C2678: '==' binaire : aucun opérateur trouvé qui accepte un opérande de partie gauche de type 'std::string' (ou il n'existe pas de conversion acceptable)
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(1036): note: peut être 'bool std::operator ==(std::monostate,std::monostate) noexcept' [trouvé à l'aide d'une recherche dépendante d'un argument]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(std::monostate,std::monostate) noexcept' : impossible de convertir l'argument 1 de 'std::string' en 'std::monostate'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\thread(267): note: ou       'bool std::operator ==(std::thread::id,std::thread::id) noexcept' [trouvé à l'aide d'une recherche dépendante d'un argument]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(std::thread::id,std::thread::id) noexcept' : impossible de convertir l'argument 1 de 'std::string' en 'std::thread::id'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(560): note: ou       'bool std::operator ==(const std::pair<_Ty1,_Ty2> &,const std::pair<_Uty1,_Uty2> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::pair<_Ty1,_Ty2> &,const std::pair<_Uty1,_Uty2> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::pair<_Ty1,_Ty2> &' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(2095): note: ou       'bool std::operator ==(const std::reverse_iterator<_BidIt> &,const std::reverse_iterator<_BidIt2> &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::reverse_iterator<_BidIt> &,const std::reverse_iterator<_BidIt2> &) noexcept(<expr>)' : nous n’avons pas pu déduire modèle de l'argument 'const std::reverse_iterator<_BidIt> &' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(4641): note: ou       'bool std::operator ==(const std::move_iterator<_Iter> &,const std::move_iterator<_Iter2> &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::move_iterator<_Iter> &,const std::move_iterator<_Iter2> &) noexcept(<expr>)' : nous n’avons pas pu déduire modèle de l'argument 'const std::move_iterator<_Iter> &' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(1054): note: ou       'bool std::operator ==(const std::allocator<_Ty> &,const std::allocator<_Other> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::allocator<_Ty> &,const std::allocator<_Other> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::allocator<_Ty> &' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\tuple(1026): note: ou       'bool std::operator ==(const std::tuple<_Types...> &,const std::tuple<_Types...> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::tuple<_Types...> &,const std::tuple<_Types...> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::tuple<_Types...> &' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(1890): note: ou       'bool std::operator ==(const std::list<_Ty,_Alloc> &,const std::list<_Ty,_Alloc> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::list<_Ty,_Alloc> &,const std::list<_Ty,_Alloc> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::list<_Ty,_Alloc> &' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\__msvc_string_view.hpp(1995): note: ou       'bool std::operator ==(const std::basic_string_view<_Elem,_Traits>,const std::basic_string_view<_Elem,_Traits>) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::basic_string_view<_Elem,_Traits>,const std::basic_string_view<_Elem,_Traits>) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string_view<_Elem,_Traits>' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\__msvc_string_view.hpp(2001): note: ou       'bool std::operator ==(const _Identity<std::basic_string_view<_Elem,_Traits>>::type,const std::basic_string_view<_Elem,_Traits>) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const _Identity<std::basic_string_view<_Elem,_Traits>>::type,const std::basic_string_view<_Elem,_Traits>) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string_view<_Elem,_Traits>' de 'int'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\__msvc_string_view.hpp(2007): note: ou       'bool std::operator ==(const std::basic_string_view<_Elem,_Traits>,const _Identity<std::basic_string_view<_Elem,_Traits>>::type) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::basic_string_view<_Elem,_Traits>,const _Identity<std::basic_string_view<_Elem,_Traits>>::type) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string_view<_Elem,_Traits>' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xstring(3390): note: ou       'bool std::operator ==(const std::basic_string<_Elem,_Traits,_Alloc> &,const std::basic_string<_Elem,_Traits,_Alloc> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::basic_string<_Elem,_Traits,_Alloc> &,const std::basic_string<_Elem,_Traits,_Alloc> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string<_Elem,_Traits,_Alloc> &' de 'int'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xstring(3396): note: ou       'bool std::operator ==(const std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem *const ) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem *const ) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const _Elem *const ' de 'int'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xstring(3415): note: ou       'bool std::operator ==(const _Elem *const ,const std::basic_string<_Elem,_Traits,_Alloc> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const _Elem *const ,const std::basic_string<_Elem,_Traits,_Alloc> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const _Elem *const ' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1911): note: ou       'bool std::operator ==(const std::shared_ptr<_Ty> &,const std::shared_ptr<_Ty0> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::shared_ptr<_Ty> &,const std::shared_ptr<_Ty0> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::shared_ptr<_Ty> &' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1948): note: ou       'bool std::operator ==(const std::shared_ptr<_Ty> &,std::nullptr_t) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::shared_ptr<_Ty> &,std::nullptr_t) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::shared_ptr<_Ty> &' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1959): note: ou       'bool std::operator ==(std::nullptr_t,const std::shared_ptr<_Ty> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(std::nullptr_t,const std::shared_ptr<_Ty> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::shared_ptr<_Ty> &' de 'int'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3702): note: ou       'bool std::operator ==(const std::unique_ptr<_Ty,_Dx> &,const std::unique_ptr<_Ty2,_Dx2> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::unique_ptr<_Ty,_Dx> &,const std::unique_ptr<_Ty2,_Dx2> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::unique_ptr<_Ty,_Dx> &' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3748): note: ou       'bool std::operator ==(const std::unique_ptr<_Ty,_Dx> &,std::nullptr_t) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::unique_ptr<_Ty,_Dx> &,std::nullptr_t) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::unique_ptr<_Ty,_Dx> &' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3754): note: ou       'bool std::operator ==(std::nullptr_t,const std::unique_ptr<_Ty,_Dx> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(std::nullptr_t,const std::unique_ptr<_Ty,_Dx> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::unique_ptr<_Ty,_Dx> &' de 'int'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(2274): note: ou       'bool std::operator ==(const std::vector<_Ty,_Alloc> &,const std::vector<_Ty,_Alloc> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::vector<_Ty,_Alloc> &,const std::vector<_Ty,_Alloc> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::vector<_Ty,_Alloc> &' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(532): note: ou       'bool std::operator ==(const std::unordered_map<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &,const std::unordered_map<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::unordered_map<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &,const std::unordered_map<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::unordered_map<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &' de 'std::string'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(903): note: ou       'bool std::operator ==(const std::unordered_multimap<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &,const std::unordered_multimap<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: 'bool std::operator ==(const std::unordered_multimap<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &,const std::unordered_multimap<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::unordered_multimap<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &' de 'std::string'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(94): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::string, int)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(97): error C2664: 'bool LruCache<std::string,int>::get(const Key &,Value &)' : impossible de convertir l'argument 2 de 'std::string' en 'Value &'
+        with
+        [
+            Key=std::string,
+            Value=int
+        ]
+        and
+        [
+            Value=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(97): note: Une référence non const peut uniquement être liée à lvalue
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(21): note: voir la déclaration de 'LruCache<std::string,int>::get'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(97): note: lors de la tentative de mise en correspondance de la liste des arguments '(const char [2], std::string)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(99): error C2664: 'bool LruCache<std::string,int>::get(const Key &,Value &)' : impossible de convertir l'argument 2 de 'std::string' en 'Value &'
+        with
+        [
+            Key=std::string,
+            Value=int
+        ]
+        and
+        [
+            Value=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(99): note: Une référence non const peut uniquement être liée à lvalue
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(21): note: voir la déclaration de 'LruCache<std::string,int>::get'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(99): note: lors de la tentative de mise en correspondance de la liste des arguments '(const char [2], std::string)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(143): error C3493: impossible de capturer implicitement 'cap' car aucun mode de capture par défaut n'a été spécifié
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(143): error C2326: 'auto test_concurrent_access::<lambda_1>::operator ()(void) const' : la fonction ne peut pas accéder à 'cap'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(162): error C2039: 'sort' n'est pas membre de 'std'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(23): note: voir la déclaration de 'std'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(162): error C3861: 'sort' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): error C2039: 'adjacent_find' n'est pas membre de 'std'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(23): note: voir la déclaration de 'std'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): error C3861: 'adjacent_find' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): error C2679: '==' binaire : aucun opérateur trouvé qui accepte un opérande de partie droite de type 'std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>' (ou il n'existe pas de conversion acceptable)
+        with
+        [
+            _Ty=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(1036): note: peut être 'bool std::operator ==(std::monostate,std::monostate) noexcept' [trouvé à l'aide d'une recherche dépendante d'un argument]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(std::monostate,std::monostate) noexcept' : impossible de convertir l'argument 2 de 'std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>' en 'std::monostate'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\thread(267): note: ou       'bool std::operator ==(std::thread::id,std::thread::id) noexcept' [trouvé à l'aide d'une recherche dépendante d'un argument]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(std::thread::id,std::thread::id) noexcept' : impossible de convertir l'argument 2 de 'std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>' en 'std::thread::id'
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(560): note: ou       'bool std::operator ==(const std::pair<_Ty1,_Ty2> &,const std::pair<_Uty1,_Uty2> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::pair<_Ty1,_Ty2> &,const std::pair<_Uty1,_Uty2> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::pair<_Ty1,_Ty2> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(2095): note: ou       'bool std::operator ==(const std::reverse_iterator<_BidIt> &,const std::reverse_iterator<_BidIt2> &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::reverse_iterator<_BidIt> &,const std::reverse_iterator<_BidIt2> &) noexcept(<expr>)' : nous n’avons pas pu déduire modèle de l'argument 'const std::reverse_iterator<_BidIt> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(4641): note: ou       'bool std::operator ==(const std::move_iterator<_Iter> &,const std::move_iterator<_Iter2> &) noexcept(<expr>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::move_iterator<_Iter> &,const std::move_iterator<_Iter2> &) noexcept(<expr>)' : nous n’avons pas pu déduire modèle de l'argument 'const std::move_iterator<_Iter> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(1054): note: ou       'bool std::operator ==(const std::allocator<_Ty> &,const std::allocator<_Other> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::allocator<_Ty> &,const std::allocator<_Other> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::allocator<_Ty> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\tuple(1026): note: ou       'bool std::operator ==(const std::tuple<_Types...> &,const std::tuple<_Types...> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::tuple<_Types...> &,const std::tuple<_Types...> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::tuple<_Types...> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(1890): note: ou       'bool std::operator ==(const std::list<_Ty,_Alloc> &,const std::list<_Ty,_Alloc> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::list<_Ty,_Alloc> &,const std::list<_Ty,_Alloc> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::list<_Ty,_Alloc> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\__msvc_string_view.hpp(1995): note: ou       'bool std::operator ==(const std::basic_string_view<_Elem,_Traits>,const std::basic_string_view<_Elem,_Traits>) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::basic_string_view<_Elem,_Traits>,const std::basic_string_view<_Elem,_Traits>) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string_view<_Elem,_Traits>' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\__msvc_string_view.hpp(2001): note: ou       'bool std::operator ==(const _Identity<std::basic_string_view<_Elem,_Traits>>::type,const std::basic_string_view<_Elem,_Traits>) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const _Identity<std::basic_string_view<_Elem,_Traits>>::type,const std::basic_string_view<_Elem,_Traits>) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string_view<_Elem,_Traits>' de 'std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>'.
+        with
+        [
+            _Ty=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\__msvc_string_view.hpp(2007): note: ou       'bool std::operator ==(const std::basic_string_view<_Elem,_Traits>,const _Identity<std::basic_string_view<_Elem,_Traits>>::type) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::basic_string_view<_Elem,_Traits>,const _Identity<std::basic_string_view<_Elem,_Traits>>::type) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string_view<_Elem,_Traits>' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xstring(3390): note: ou       'bool std::operator ==(const std::basic_string<_Elem,_Traits,_Alloc> &,const std::basic_string<_Elem,_Traits,_Alloc> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::basic_string<_Elem,_Traits,_Alloc> &,const std::basic_string<_Elem,_Traits,_Alloc> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string<_Elem,_Traits,_Alloc> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xstring(3396): note: ou       'bool std::operator ==(const std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem *const ) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem *const ) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::basic_string<_Elem,_Traits,_Alloc> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xstring(3415): note: ou       'bool std::operator ==(const _Elem *const ,const std::basic_string<_Elem,_Traits,_Alloc> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const _Elem *const ,const std::basic_string<_Elem,_Traits,_Alloc> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const _Elem *const ' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1911): note: ou       'bool std::operator ==(const std::shared_ptr<_Ty> &,const std::shared_ptr<_Ty0> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::shared_ptr<_Ty> &,const std::shared_ptr<_Ty0> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::shared_ptr<_Ty> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1948): note: ou       'bool std::operator ==(const std::shared_ptr<_Ty> &,std::nullptr_t) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::shared_ptr<_Ty> &,std::nullptr_t) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::shared_ptr<_Ty> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(1959): note: ou       'bool std::operator ==(std::nullptr_t,const std::shared_ptr<_Ty> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(std::nullptr_t,const std::shared_ptr<_Ty> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::shared_ptr<_Ty> &' de 'std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>'.
+        with
+        [
+            _Ty=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3702): note: ou       'bool std::operator ==(const std::unique_ptr<_Ty,_Dx> &,const std::unique_ptr<_Ty2,_Dx2> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::unique_ptr<_Ty,_Dx> &,const std::unique_ptr<_Ty2,_Dx2> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::unique_ptr<_Ty,_Dx> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3748): note: ou       'bool std::operator ==(const std::unique_ptr<_Ty,_Dx> &,std::nullptr_t) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::unique_ptr<_Ty,_Dx> &,std::nullptr_t) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::unique_ptr<_Ty,_Dx> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3754): note: ou       'bool std::operator ==(std::nullptr_t,const std::unique_ptr<_Ty,_Dx> &) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(std::nullptr_t,const std::unique_ptr<_Ty,_Dx> &) noexcept' : nous n’avons pas pu déduire modèle de l'argument 'const std::unique_ptr<_Ty,_Dx> &' de 'std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>'.
+        with
+        [
+            _Ty=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(2274): note: ou       'bool std::operator ==(const std::vector<_Ty,_Alloc> &,const std::vector<_Ty,_Alloc> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::vector<_Ty,_Alloc> &,const std::vector<_Ty,_Alloc> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::vector<_Ty,_Alloc> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(532): note: ou       'bool std::operator ==(const std::unordered_map<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &,const std::unordered_map<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::unordered_map<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &,const std::unordered_map<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::unordered_map<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &' de '<erreur>'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\unordered_map(903): note: ou       'bool std::operator ==(const std::unordered_multimap<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &,const std::unordered_multimap<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: 'bool std::operator ==(const std::unordered_multimap<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &,const std::unordered_multimap<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &)' : nous n’avons pas pu déduire modèle de l'argument 'const std::unordered_multimap<_Kty,_Ty,_Hasher,_Keyeq,_Alloc> &' de '<erreur>'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s4.cpp(163): note: lors de la tentative de mise en correspondance de la liste des arguments '(<erreur>, std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>)'
+        with
+        [
+            _Ty=int
+        ]

@@ -1,0 +1,21 @@
+s11.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(73): error C2662: 'int IntervalTree::nodeMaxEnd(Node *)' : impossible de convertir un pointeur 'this' de 'const IntervalTree' en 'IntervalTree &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(73): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(29): note: voir la déclaration de 'IntervalTree::nodeMaxEnd'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(73): note: lors de la tentative de mise en correspondance de la liste des arguments '(Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(126): error C2678: '||' binaire : aucun opérateur trouvé qui accepte un opérande de partie gauche de type '_Ty' (ou il n'existe pas de conversion acceptable)
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(126): note: est peut-être 'built-in C++ operator||(bool, bool)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(126): note: '||' : impossible de convertir l'argument 1 de '_Ty' en 'bool'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s11.cpp(126): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty, bool)'
+        with
+        [
+            _Ty=Interval
+        ]

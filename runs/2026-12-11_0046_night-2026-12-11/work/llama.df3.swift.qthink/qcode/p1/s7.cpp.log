@@ -1,0 +1,5 @@
+s7.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s7.cpp(121): error C2171: l’opérateur « ! » ne peut pas s’appliquer à un opérande de type « void »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s7.cpp(121): error C2296: « || » : non valide, car l’opérande gauche a le type « void »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s7.cpp(157): error C2451: une expression conditionnelle de type 'void' est non valide
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qthink\qcode\p1\s7.cpp(157): note: Les expressions de type void ne peuvent pas être converties en d'autres types

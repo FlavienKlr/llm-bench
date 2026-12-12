@@ -1,0 +1,16 @@
+s0.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s0.cpp(23): error C2440: 'initialisation' : impossible de convertir de '_Ty' en 'int &'
+        with
+        [
+            _Ty=IntervalTree::Node
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s0.cpp(23): note: Une référence non const peut uniquement être liée à lvalue
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s0.cpp(50): error C2672: 'std::sort' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9098): note: est peut-être 'void std::sort(_ExPo &&,const _RanIt,const _RanIt) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s0.cpp(50): note: 'void std::sort(_ExPo &&,const _RanIt,const _RanIt) noexcept' : attend des arguments 3 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9095): note: ou       'void std::sort(_ExPo &&,_RanIt,_RanIt,_Pr) noexcept'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s0.cpp(50): note: 'void std::sort(_ExPo &&,_RanIt,_RanIt,_Pr) noexcept' : attend des arguments 4 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9089): note: ou       'void std::sort(const _RanIt,const _RanIt)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s0.cpp(50): note: 'void std::sort(const _RanIt,const _RanIt)' : attend des arguments 2 - 1 fournis.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\algorithm(9081): note: ou       'void std::sort(const _RanIt,const _RanIt,_Pr)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s0.cpp(50): note: 'void std::sort(const _RanIt,const _RanIt,_Pr)' : attend des arguments 3 - 1 fournis.

@@ -1,0 +1,8 @@
+s2.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qthink\qcode\p1\s2.cpp(38): error C2672: 'std::make_unique' : fonction correspondante surchargée introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3676): note: est peut-être 'void std::make_unique(_Types ...)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qthink\qcode\p1\s2.cpp(38): note: 'void std::make_unique(_Types ...)' : nous n’avons pas pu déduire modèle de l'argument '_Ty'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3670): note: ou       'std::unique_ptr<_Ty,std::default_delete<_Ty>> std::make_unique(const size_t)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qthink\qcode\p1\s2.cpp(38): note: 'std::unique_ptr<_Ty,std::default_delete<_Ty>> std::make_unique(const size_t)' : nous n’avons pas pu déduire modèle de l'argument '_Ty'.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3665): note: ou       'std::unique_ptr<_Ty,std::default_delete<_Ty>> std::make_unique(_Types ...)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qthink\qcode\p1\s2.cpp(38): note: 'std::unique_ptr<_Ty,std::default_delete<_Ty>> std::make_unique(_Types ...)' : nous n’avons pas pu déduire modèle de l'argument '_Ty'.

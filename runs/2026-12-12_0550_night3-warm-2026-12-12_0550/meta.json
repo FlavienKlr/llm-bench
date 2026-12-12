@@ -1,0 +1,75 @@
+{
+ "machine": "rtx5090-desktop",
+ "host": "HOST",
+ "os": "Windows-11-10.0.26300-SP0",
+ "cpu": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+ "cpu_count": 32,
+ "ram_gb": 64,
+ "gpu": "NVIDIA GeForce RTX 5090, 621.47, 32607 MiB, 575.00 W, 5, 16",
+ "cuda": "12.0",
+ "python": "3.14.10",
+ "harness_version": "2",
+ "harness_fp": "4431787946e4",
+ "bench_commit": "",
+ "suite": "qwen4.toml",
+ "suite_fp": "e2ae76a8fcc0",
+ "prompt_pack": {
+  "size": 16104772,
+  "fp": "7d0c3081da0477cc"
+ },
+ "engines": {
+  "llama": {
+   "kind": "llama",
+   "exe": "~\\Documents\\Projects\\tooling\\llama.cpp-qwen4-t4\\build-t4\\bin\\Release\\llama-server.exe",
+   "version": "version: 1.1.1-dev (build 13114, commit 3b602ce5b)\nbuilt with MSVC 19.51.36246.0 for x64",
+   "commit": "3b602ce5bd",
+   "describe": "known-good-2026-12-09-dirty",
+   "dirty_files": 30,
+   "patch_fp": "96987a1a33af",
+   "patch_file": "patches/llama.diff",
+   "patch_saved_later": "2026-12-12, from the same worktree (patch_fp verified identical)",
+   "prs": [
+    "#33695 (Qwen4 DFlash2)",
+    "#33738",
+    "#33774 (--kv-offload-sparse)"
+   ]
+  },
+  "llama_base": {
+   "kind": "llama",
+   "exe": "~\\Documents\\Projects\\tooling\\llama.cpp-known-good-2026-12-09\\llama-server.exe",
+   "version": "version: 1.1.1-dev (build 13114, commit 3b602ce5b)\nbuilt with MSVC 19.51.36246.0 for x64"
+  }
+ },
+ "models": {
+  "dflash2_gguf": {
+   "path": "~\\models-local\\Qwen4-35B-A3B-DFlash2-Q8_0.gguf",
+   "size": 431124640,
+   "fp": "65f4e616dce20150"
+  },
+  "engram": {
+   "path": "~\\.cache\\huggingface\\hub\\models--unsloth--Qwen4-35B-A3B-GGUF\\snapshots\\85a51187d937d87d799be9a10fa30732ee31432c\\engram\\Qwen4-35B-A3B-engram-Q8_0.gguf_file",
+   "size": 21760487616,
+   "fp": "1f798db93b4525da"
+  },
+  "ud": {
+   "path": "~\\.cache\\huggingface\\hub\\models--unsloth--Qwen4-35B-A3B-GGUF\\snapshots\\85a51187d937d87d799be9a10fa30732ee31432c\\UD-Q4_K_XL\\Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+   "size": 24719106144,
+   "fp": "c069c7541f3c0872"
+  }
+ },
+ "started": "2026-12-12T05:50:53",
+ "tags": null,
+ "only": [
+  "llama_base.plain.ud.single",
+  "llama.df3.ud.single",
+  "llama.df3.ud.think"
+ ],
+ "allow_busy": false,
+ "scenarios": [
+  "llama_base.plain.ud.single",
+  "llama.df3.ud.single",
+  "llama.df3.ud.think"
+ ],
+ "note": "warm engram cache before each block",
+ "finished": "2026-12-12T07:15:39"
+}

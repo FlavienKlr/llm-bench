@@ -1,0 +1,4 @@
+s19.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p0\s19.cpp(40): error C2760: erreur de syntaxe : '{' était inattendu ici; 'expression' attendu
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p0\s19.cpp(40): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.iq4xs.qcode\qcode\p0\s19.cpp(10): note: lors de la compilation du modèle de classe 'LRUCache'

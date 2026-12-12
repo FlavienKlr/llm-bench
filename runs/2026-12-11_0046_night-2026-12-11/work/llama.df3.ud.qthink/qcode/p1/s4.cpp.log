@@ -1,0 +1,11 @@
+s4.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qthink\qcode\p1\s4.cpp(104): error C2512: 'IntervalTree' : aucun constructeur par défaut approprié disponible
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qthink\qcode\p1\s4.cpp(16): note: voir la déclaration de 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qthink\qcode\p1\s4.cpp(144): error C2512: 'IntervalTree' : aucun constructeur par défaut approprié disponible
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qthink\qcode\p1\s4.cpp(16): note: voir la déclaration de 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qthink\qcode\p1\s4.cpp(154): error C2512: 'IntervalTree' : aucun constructeur par défaut approprié disponible
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qthink\qcode\p1\s4.cpp(16): note: voir la déclaration de 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qthink\qcode\p1\s4.cpp(163): error C2512: 'IntervalTree' : aucun constructeur par défaut approprié disponible
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qthink\qcode\p1\s4.cpp(16): note: voir la déclaration de 'IntervalTree'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qthink\qcode\p1\s4.cpp(171): error C2512: 'IntervalTree' : aucun constructeur par défaut approprié disponible
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qthink\qcode\p1\s4.cpp(16): note: voir la déclaration de 'IntervalTree'

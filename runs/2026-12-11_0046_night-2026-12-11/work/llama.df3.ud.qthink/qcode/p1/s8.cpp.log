@@ -1,0 +1,3 @@
+s8.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qthink\qcode\p1\s8.cpp(66): error C3493: impossible de capturer implicitement 'iv' car aucun mode de capture par défaut n'a été spécifié
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qthink\qcode\p1\s8.cpp(66): error C2326: 'auto IntervalTree::eraseDown::<lambda_1>::operator ()(std::vector<Interval,std::allocator<Interval>> &) const' : la fonction ne peut pas accéder à 'iv'

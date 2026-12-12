@@ -1,0 +1,4 @@
+s11.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s11.cpp(58): error C3083: 'mutable_std' : le symbole situé à gauche de '::' doit être un type
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s11.cpp(58): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s11.cpp(11): note: lors de la compilation du modèle de classe 'LRUCache'

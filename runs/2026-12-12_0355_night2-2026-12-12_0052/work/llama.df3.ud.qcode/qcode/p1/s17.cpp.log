@@ -1,0 +1,2 @@
+s17.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p1\s17.cpp(150): error C2676: '==' binaire : 'Interval' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini

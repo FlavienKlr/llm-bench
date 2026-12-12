@@ -1,0 +1,19 @@
+s11.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s11.cpp(82): error C2676: '==' binaire : 'const Interval' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s11.cpp(150): error C2676: '==' binaire : 'const Interval' ne définit pas cet opérateur ou une conversion vers un type acceptable pour l'opérateur prédéfini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s11.cpp(192): error C2678: '||' binaire : aucun opérateur trouvé qui accepte un opérande de partie gauche de type '_Ty' (ou il n'existe pas de conversion acceptable)
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s11.cpp(192): note: est peut-être 'built-in C++ operator||(bool, bool)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s11.cpp(192): note: '||' : impossible de convertir l'argument 1 de '_Ty' en 'bool'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s11.cpp(192): note: lors de la tentative de mise en correspondance de la liste des arguments '(_Ty, bool)'
+        with
+        [
+            _Ty=Interval
+        ]

@@ -1,0 +1,41 @@
+s9.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5837): error C3889: appel à un objet de type classe « std::equal_to<void> » : opérateur d’appel correspondant introuvable
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(881): note: est peut-être 'unknown-type std::equal_to<void>::operator ()(_Ty1 &&,_Ty2 &&) noexcept(<expr>) const'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5837): note: La spécialisation du modèle de fonction 'unknown-type std::equal_to<void>::operator ()(_Ty1 &&,_Ty2 &&) noexcept(<expr>) const' a échouée.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5837): note: Avec les arguments template suivants :
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5837): note: '_Ty1=const _Ty &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5837): note: '_Ty2=const _Ty &'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(883): note: '==' binaire : aucun opérateur trouvé qui accepte un opérande de partie gauche de type 'const _Ty' (ou il n'existe pas de conversion acceptable)
+        with
+        [
+            _Ty=Interval
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(1036): note: est peut-être 'bool std::operator ==(std::monostate,std::monostate) noexcept'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(883): note: 'bool std::operator ==(std::monostate,std::monostate) noexcept' : impossible de convertir l'argument 1 de 'const _Ty' en 'std::monostate'
+        with
+        [
+            _Ty=Interval
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(883): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(560): note: ou       'bool std::operator ==(const std::pair<_Ty1,_Ty2> &,const std::pair<_Uty1,_Uty2> &)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(883): note: lors de la tentative de mise en correspondance de la liste des arguments '(const _Ty, const _Ty)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5837): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0550_night3-warm-2026-12-12_0550\work\seppia.df2.swift.qthink\qcode\p1\s9.cpp(115): note: voir la référence à l'instanciation de la fonction modèle 'bool std::operator ==<Interval,std::allocator<Interval>>(const std::vector<Interval,std::allocator<Interval>> &,const std::vector<Interval,std::allocator<Interval>> &)' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(2283): note: voir la référence à l'instanciation de la fonction modèle 'bool std::equal<const _Ty*,const _Ty*>(const _InIt1,const _InIt1,const _InIt2)' en cours de compilation
+        with
+        [
+            _Ty=Interval,
+            _InIt1=const Interval *,
+            _InIt2=const Interval *
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xutility(5854): note: voir la référence à l'instanciation de la fonction modèle 'bool std::equal<_InIt1,_InIt2,std::equal_to<void>>(const _InIt1,const _InIt1,const _InIt2,_Pr)' en cours de compilation
+        with
+        [
+            _InIt1=const Interval *,
+            _InIt2=const Interval *,
+            _Pr=std::equal_to<void>
+        ]

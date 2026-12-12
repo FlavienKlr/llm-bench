@@ -1,0 +1,6 @@
+s14.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s14.cpp(65): error C7746: « height » : ne peut pas apparaître dans son propre initialiseur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s14.cpp(65): error C7746: « height » : ne peut pas apparaître dans son propre initialiseur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s14.cpp(65): error C3536: 'height' : ne peut pas être utilisé avant d'avoir été initialisé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s14.cpp(65): error C2326: 'int IntervalTree::getBalance::<lambda_1>::operator ()(IntervalTree::Node *,int) const' : la fonction ne peut pas accéder à 'height'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s14.cpp(65): error C2326: 'int IntervalTree::getBalance::<lambda_1>::operator ()(IntervalTree::Node *,int) const' : la fonction ne peut pas accéder à 'height'

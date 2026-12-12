@@ -1,0 +1,8 @@
+s0.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s0.cpp(35): error C3861: 'eraseNode' : identificateur introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s0.cpp(40): error C2660: 'IntervalTree::queryPoint' : la fonction ne prend pas 3 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s0.cpp(38): note: voir la déclaration de 'IntervalTree::queryPoint'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s0.cpp(40): note: lors de la tentative de mise en correspondance de la liste des arguments '(IntervalTree::Node *, int, std::vector<IntervalTree::Interval,std::allocator<IntervalTree::Interval>>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s0.cpp(94): error C2660: 'IntervalTree::max' : la fonction ne prend pas 1 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s0.cpp(28): note: voir la déclaration de 'IntervalTree::max'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s0.cpp(94): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list)'

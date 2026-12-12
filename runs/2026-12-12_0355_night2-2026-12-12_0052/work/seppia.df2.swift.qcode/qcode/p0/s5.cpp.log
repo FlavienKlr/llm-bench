@@ -1,0 +1,307 @@
+s5.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): error C2661: 'std::pair<K,LRUCache<K,int>::Entry>::pair' : aucune fonction surchargée ne nécessite 2 arguments
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: est peut-être 'std::pair<K,LRUCache<K,int>::Entry>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'std::pair<K,LRUCache<K,int>::Entry>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)' : attend des arguments 4 - 2 fournis.
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<K,LRUCache<K,int>::Entry>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'std::pair<K,LRUCache<K,int>::Entry>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)' : attend des arguments 3 - 2 fournis.
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<K,LRUCache<K,int>::Entry>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'std::pair<K,LRUCache<K,int>::Entry>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)' : attend des arguments 1 - 2 fournis.
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<K,LRUCache<K,int>::Entry>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'std::pair<K,LRUCache<K,int>::Entry>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)' : attend des arguments 1 - 2 fournis.
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<K,LRUCache<K,int>::Entry>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'std::pair<K,LRUCache<K,int>::Entry>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)' : nous n’avons pas pu déduire modèle de l'argument '__formal'.
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(273): note: 'std::enable_if_t<false,int>' : échec de spécialisation du modèle d'alias
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<K,LRUCache<K,int>::Entry>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            K=int,
+            _Ty1=int,
+            _Ty2=LRUCache<int,int>::Entry
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'initialisation' : impossible de convertir de 'const K' en 'const _Ty2 &'
+        with
+        [
+            K=int
+        ]
+        and
+        [
+            _Ty2=LRUCache<int,int>::Entry
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: Raison : impossible de convertir de 'const K' en 'const _Ty2'
+        with
+        [
+            K=int
+        ]
+        and
+        [
+            _Ty2=LRUCache<int,int>::Entry
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'LRUCache<int,int>::Entry::Entry' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s5.cpp(55): note: est peut-être 'LRUCache<int,int>::Entry::Entry(LRUCache<int,int>::Entry &&)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'LRUCache<int,int>::Entry::Entry(LRUCache<int,int>::Entry &&)' : impossible de convertir l'argument 1 de 'const K' en 'LRUCache<int,int>::Entry &&'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: Raison : impossible de convertir de 'const K' en 'LRUCache<int,int>::Entry'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s5.cpp(55): note: ou       'LRUCache<int,int>::Entry::Entry(const LRUCache<int,int>::Entry &)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'LRUCache<int,int>::Entry::Entry(const LRUCache<int,int>::Entry &)' : impossible de convertir l'argument 1 de 'const K' en 'const LRUCache<int,int>::Entry &'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: Raison : impossible de convertir de 'const K' en 'const LRUCache<int,int>::Entry'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: lors de la tentative de mise en correspondance de la liste des arguments '(const K)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<K,LRUCache<K,int>::Entry>::pair(void) noexcept(<expr>)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'std::pair<K,LRUCache<K,int>::Entry>::pair(void) noexcept(<expr>)' : attend des arguments 0 - 2 fournis.
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: lors de la tentative de mise en correspondance de la liste des arguments '(const K, const K)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s5.cpp(81): note: voir la référence à l'instanciation classe modèle 'LRUCache<int,int>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s5.cpp(24): note: pendant la compilation de la fonction membre classe modèle 'void LRUCache<int,int>::put(const K &,const V &)'
+        with
+        [
+            K=int,
+            V=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s5.cpp(116): note: voir la première référence à « LRUCache<int,int>::put » dans « main::<lambda_1>::operator () »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s5.cpp(36): note: voir la référence à l'instanciation de la fonction modèle 'std::pair<K,LRUCache<K,int>::Entry> &std::list<std::pair<K,LRUCache<K,int>::Entry>,std::allocator<std::pair<K,LRUCache<K,int>::Entry>>>::emplace_front<const K&,const V&>(const K &,const V &)' en cours de compilation
+        with
+        [
+            K=int,
+            V=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(998): note: voir la référence à l'instanciation de la fonction modèle 'std::_List_node<_Ty,std::_Default_allocator_traits<_Alloc>::void_pointer> *std::list<_Ty,_Alloc>::_Emplace<const K&,const K&>(std::_List_node<_Ty,std::_Default_allocator_traits<_Alloc>::void_pointer> *const ,const K &,const K &)' en cours de compilation
+        with
+        [
+            _Ty=std::pair<int,LRUCache<int,int>::Entry>,
+            _Alloc=std::allocator<std::pair<int,LRUCache<int,int>::Entry>>,
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(1034): note: voir la référence à l'instanciation de la fonction modèle 'std::_List_node_emplace_op2<std::allocator<std::_List_node<_Ty,std::_Default_allocator_traits<_Alloc>::void_pointer>>>::_List_node_emplace_op2<const K&,const K&>(_Alnode &,const K &,const K &)' en cours de compilation
+        with
+        [
+            _Ty=std::pair<int,LRUCache<int,int>::Entry>,
+            _Alloc=std::allocator<std::pair<int,LRUCache<int,int>::Entry>>,
+            K=int,
+            _Alnode=std::allocator<std::_List_node<std::pair<int,LRUCache<int,int>::Entry>,std::_Default_allocator_traits<std::allocator<std::pair<int,LRUCache<int,int>::Entry>>>::void_pointer>>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(595): note: voir la référence à l'instanciation de la fonction modèle 'void std::_Default_allocator_traits<_Alloc>::construct<_Ty,const K&,const K&>(_Alloc &,_Objty *const ,const K &,const K &)' en cours de compilation
+        with
+        [
+            _Alloc=std::allocator<std::_List_node<std::pair<int,LRUCache<int,int>::Entry>,std::_Default_allocator_traits<std::allocator<std::pair<int,LRUCache<int,int>::Entry>>>::void_pointer>>,
+            _Ty=std::pair<int,LRUCache<int,int>::Entry>,
+            K=int,
+            _Objty=std::pair<int,LRUCache<int,int>::Entry>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): error C2661: 'std::pair<K,LRUCache<K,std::string>::Entry>::pair' : aucune fonction surchargée ne nécessite 2 arguments
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(534): note: est peut-être 'std::pair<K,LRUCache<K,std::string>::Entry>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'std::pair<K,LRUCache<K,std::string>::Entry>::pair(_Tuple1 &,_Tuple2 &,std::integer_sequence<size_t,_Indices1...>,std::integer_sequence<size_t,_Indices2...>)' : attend des arguments 4 - 2 fournis.
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(387): note: ou       'std::pair<K,LRUCache<K,std::string>::Entry>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'std::pair<K,LRUCache<K,std::string>::Entry>::pair(std::piecewise_construct_t,std::tuple<_Types1...>,std::tuple<_Types2...>)' : attend des arguments 3 - 2 fournis.
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(332): note: ou       'std::pair<K,LRUCache<K,std::string>::Entry>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'std::pair<K,LRUCache<K,std::string>::Entry>::pair(std::pair<_Other1,_Other2> &&) noexcept(<expr>)' : attend des arguments 1 - 2 fournis.
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(313): note: ou       'std::pair<K,LRUCache<K,std::string>::Entry>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'std::pair<K,LRUCache<K,std::string>::Entry>::pair(const std::pair<_Other1,_Other2> &) noexcept(<expr>)' : attend des arguments 1 - 2 fournis.
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(274): note: ou       'std::pair<K,LRUCache<K,std::string>::Entry>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'std::pair<K,LRUCache<K,std::string>::Entry>::pair(_Other1 &&,_Other2 &&) noexcept(<expr>)' : nous n’avons pas pu déduire modèle de l'argument '__formal'.
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(273): note: 'std::enable_if_t<false,int>' : échec de spécialisation du modèle d'alias
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(263): note: ou       'std::pair<K,LRUCache<K,std::string>::Entry>::pair(const _Ty1 &,const _Ty2 &) noexcept(<expr>)'
+        with
+        [
+            K=int,
+            _Ty1=int,
+            _Ty2=LRUCache<int,std::string>::Entry
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'initialisation' : impossible de convertir de 'const V' en 'const _Ty2 &'
+        with
+        [
+            V=std::string
+        ]
+        and
+        [
+            _Ty2=LRUCache<int,std::string>::Entry
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: Raison : impossible de convertir de 'const V' en 'const _Ty2'
+        with
+        [
+            V=std::string
+        ]
+        and
+        [
+            _Ty2=LRUCache<int,std::string>::Entry
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\utility(256): note: ou       'std::pair<K,LRUCache<K,std::string>::Entry>::pair(void) noexcept(<expr>)'
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: 'std::pair<K,LRUCache<K,std::string>::Entry>::pair(void) noexcept(<expr>)' : attend des arguments 0 - 2 fournis.
+        with
+        [
+            K=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: lors de la tentative de mise en correspondance de la liste des arguments '(const K, const V)'
+        with
+        [
+            K=int
+        ]
+        and
+        [
+            V=std::string
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xmemory(732): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s5.cpp(67): note: voir la référence à l'instanciation classe modèle 'LRUCache<int,std::string>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s5.cpp(24): note: pendant la compilation de la fonction membre classe modèle 'void LRUCache<int,std::string>::put(const K &,const V &)'
+        with
+        [
+            K=int,
+            V=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s5.cpp(68): note: voir la première référence à « LRUCache<int,std::string>::put » dans « main »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s5.cpp(36): note: voir la référence à l'instanciation de la fonction modèle 'std::pair<K,LRUCache<K,std::string>::Entry> &std::list<std::pair<K,LRUCache<K,std::string>::Entry>,std::allocator<std::pair<K,LRUCache<K,std::string>::Entry>>>::emplace_front<const K&,const V&>(const K &,const V &)' en cours de compilation
+        with
+        [
+            K=int,
+            V=std::string
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(998): note: voir la référence à l'instanciation de la fonction modèle 'std::_List_node<_Ty,std::_Default_allocator_traits<_Alloc>::void_pointer> *std::list<_Ty,_Alloc>::_Emplace<const K&,const V&>(std::_List_node<_Ty,std::_Default_allocator_traits<_Alloc>::void_pointer> *const ,const K &,const V &)' en cours de compilation
+        with
+        [
+            _Ty=std::pair<int,LRUCache<int,std::string>::Entry>,
+            _Alloc=std::allocator<std::pair<int,LRUCache<int,std::string>::Entry>>,
+            K=int,
+            V=std::string
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(1034): note: voir la référence à l'instanciation de la fonction modèle 'std::_List_node_emplace_op2<std::allocator<std::_List_node<_Ty,std::_Default_allocator_traits<_Alloc>::void_pointer>>>::_List_node_emplace_op2<const K&,const V&>(_Alnode &,const K &,const V &)' en cours de compilation
+        with
+        [
+            _Ty=std::pair<int,LRUCache<int,std::string>::Entry>,
+            _Alloc=std::allocator<std::pair<int,LRUCache<int,std::string>::Entry>>,
+            K=int,
+            V=std::string,
+            _Alnode=std::allocator<std::_List_node<std::pair<int,LRUCache<int,std::string>::Entry>,std::_Default_allocator_traits<std::allocator<std::pair<int,LRUCache<int,std::string>::Entry>>>::void_pointer>>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(595): note: voir la référence à l'instanciation de la fonction modèle 'void std::_Default_allocator_traits<_Alloc>::construct<_Ty,const K&,const V&>(_Alloc &,_Objty *const ,const K &,const V &)' en cours de compilation
+        with
+        [
+            _Alloc=std::allocator<std::_List_node<std::pair<int,LRUCache<int,std::string>::Entry>,std::_Default_allocator_traits<std::allocator<std::pair<int,LRUCache<int,std::string>::Entry>>>::void_pointer>>,
+            _Ty=std::pair<int,LRUCache<int,std::string>::Entry>,
+            K=int,
+            V=std::string,
+            _Objty=std::pair<int,LRUCache<int,std::string>::Entry>
+        ]

@@ -1,0 +1,61 @@
+# Copy to machine.toml (not shared: it holds your paths) and fill in what you have.
+# Scenarios whose engine or model is missing here are skipped, so a partial setup still runs.
+
+[machine]
+name = "my-pc-rtx4090"          # shows up in every run's metadata
+port = 8090                     # the bench launches its own server here; must be free
+idle_max_vram_mib = 1500        # above this (desktop + other apps), the run stops instead of recording skewed numbers
+idle_max_util = 15              # % GPU utilisation, same idea
+idle_min_free_ram_gb = 40          # below this free RAM, the run stops (paging, pinned-RAM features switching off)
+
+# kind: llama (llama-server) | seppia | openai (already-running server, set url) | tool (offline command)
+# repo: optional git checkout the exe was built from -> commit + local-patch fingerprint go into the metadata
+[engines.llama]
+kind = "llama"
+exe = "/path/to/llama.cpp/build/bin/llama-server"
+repo = "/path/to/llama.cpp"
+# prs = ["#33695", "#33774"]       # optional, recorded in each run; the saved diff (runs/<run>/patches/) is the exact patch
+
+[engines.llama_ppl]
+kind = "tool"
+exe = "/path/to/llama.cpp/build/bin/llama-perplexity"
+repo = "/path/to/llama.cpp"
+
+[engines.seppia]
+kind = "seppia"
+exe = "/path/to/seppia/build/seppia"
+repo = "/path/to/seppia"
+
+# vLLM in WSL2 + Docker, launched per scenario by vllm/serve.sh (one-time setup: vllm/SETUP.md).
+# [engines.vllm]
+# kind = "docker"
+# exe = 'C:\Windows\System32\wsl.exe'
+# prefix_args = ["-d", "Ubuntu-24.04", "--", "bash", "/mnt/c/path/to/llm-bench/vllm/serve.sh"]
+# model_name = "qwen4"
+# image = "vllm/vllm-openai@sha256:63a160daa7b2c7eac713d2097c6d84d52d4ccf9a935788acdd610a563d39d286"
+# weights = "local-inference-lab/Qwen4-35B-A3B-NVFP4@<revision printed by setup-wsl.sh>"
+# stop = ['C:\Windows\System32\wsl.exe -d Ubuntu-24.04 -- docker rm -f llmbench-vllm', 'C:\Windows\System32\wsl.exe --shutdown']
+
+# Paths may contain one * (newest match wins), e.g. HF snapshot folders.
+# TensorFold (FITQ) in WSL2: enable once tensorfold/setup-wsl.sh is done. Until then its scenarios are skipped.
+# [engines.tensorfold]
+# kind = "docker"
+# exe = 'C:\Windows\System32\wsl.exe'
+# prefix_args = ["-d", "Ubuntu-24.04", "--", "bash", "/mnt/c/path/to/llm-bench/tensorfold/serve.sh"]
+# model_name = "Qwen4-35B-A3B-FITQ-4.00bpw"
+# weights = "aktor-lab/Qwen4-35B-A3B-FITQ-4.00bpw sha256 4067a980 + DFlash2-FITQ-6.00bpw 47406efe; recipes 68afe67, engine c2211054"
+# stop = ['C:\Windows\System32\wsl.exe --shutdown']
+
+[models]
+ud = "/hf/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/*/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf"
+iq4xs = "/hf/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/*/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf"
+engram = "/hf/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/*/engram/Qwen4-35B-A3B-engram-Q8_0.gguf_file"
+mmproj = "/hf/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/*/mmproj-BF16.gguf"
+dflash2_gguf = "/models/Qwen4-35B-A3B-DFlash2-Q8_0.gguf"          # llama.cpp drafter (converted)
+dflash2_dir = "/hf/models--RadixArk--Qwen4-35B-A3B-Dflash2/snapshots/*"   # seppia drafter (safetensors folder)
+
+[quality]                       # compile-and-run test
+kind = "gcc"                    # gcc | msvc
+command = "g++ -std=c++17 -O1 -pthread"
+# kind = "msvc"
+# vcvars = "C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Auxiliary\Build\vcvars64.bat"

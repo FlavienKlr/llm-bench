@@ -1,0 +1,12 @@
+s16.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s16.cpp(33): error C2039: 'first' n'est pas membre de 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xstring(589): note: voir la déclaration de 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s16.cpp(33): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s16.cpp(162): note: voir la référence à l'instanciation classe modèle 'LRUCache<std::string,double>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s16.cpp(23): note: pendant la compilation de la fonction membre classe modèle 'void LRUCache<std::string,double>::put(const K &,const V &)'
+        with
+        [
+            K=std::string,
+            V=double
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p0\s16.cpp(163): note: voir la première référence à « LRUCache<std::string,double>::put » dans « testStringKeys »

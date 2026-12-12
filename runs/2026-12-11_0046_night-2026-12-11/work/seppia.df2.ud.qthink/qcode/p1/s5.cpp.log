@@ -1,0 +1,2 @@
+s5.cpp
+LINK : fatal error LNK1561: le point d'entrée doit être défini

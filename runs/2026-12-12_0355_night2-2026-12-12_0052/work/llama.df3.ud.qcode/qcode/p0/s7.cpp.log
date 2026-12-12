@@ -1,0 +1,40 @@
+s7.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(87): error C2953: 'LRUCache' : modèle de classe déjà défini
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(87): note: voir la déclaration de 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(141): error C2641: impossible de déduire les arguments de modèle pour 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(141): note: 'LRUCache' : fonction correspondante surchargée introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(14): note: est peut-être 'LRUCache<K,V> LRUCache(size_t)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(141): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'K'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(141): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'V'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(87): note: ou       'LRUCache<K,V> LRUCache(LRUCache<K,V>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(141): note: 'LRUCache<K,V> LRUCache(LRUCache<K,V>)' : nous n’avons pas pu déduire modèle de l'argument 'LRUCache<K,V>' de 'int'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(151): error C2641: impossible de déduire les arguments de modèle pour 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(151): note: 'LRUCache' : fonction correspondante surchargée introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(14): note: est peut-être 'LRUCache<K,V> LRUCache(size_t)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(151): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'K'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(151): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'V'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(87): note: ou       'LRUCache<K,V> LRUCache(LRUCache<K,V>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(151): note: 'LRUCache<K,V> LRUCache(LRUCache<K,V>)' : nous n’avons pas pu déduire modèle de l'argument 'LRUCache<K,V>' de 'int'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(163): error C2641: impossible de déduire les arguments de modèle pour 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(163): note: 'LRUCache' : fonction correspondante surchargée introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(14): note: est peut-être 'LRUCache<K,V> LRUCache(size_t)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(163): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'K'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(163): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'V'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(87): note: ou       'LRUCache<K,V> LRUCache(LRUCache<K,V>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(163): note: 'LRUCache<K,V> LRUCache(LRUCache<K,V>)' : nous n’avons pas pu déduire modèle de l'argument 'LRUCache<K,V>' de 'int'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(176): error C2641: impossible de déduire les arguments de modèle pour 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(176): note: 'LRUCache' : fonction correspondante surchargée introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(14): note: est peut-être 'LRUCache<K,V> LRUCache(size_t)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(176): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'K'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(176): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'V'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(87): note: ou       'LRUCache<K,V> LRUCache(LRUCache<K,V>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(176): note: 'LRUCache<K,V> LRUCache(LRUCache<K,V>)' : nous n’avons pas pu déduire modèle de l'argument 'LRUCache<K,V>' de 'int'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(186): error C2641: impossible de déduire les arguments de modèle pour 'LRUCache'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(186): note: 'LRUCache' : fonction correspondante surchargée introuvable
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(14): note: est peut-être 'LRUCache<K,V> LRUCache(size_t)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(186): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'K'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(186): note: 'LRUCache<K,V> LRUCache(size_t)' : nous n’avons pas pu déduire modèle de l'argument 'V'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(87): note: ou       'LRUCache<K,V> LRUCache(LRUCache<K,V>)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(186): note: 'LRUCache<K,V> LRUCache(LRUCache<K,V>)' : nous n’avons pas pu déduire modèle de l'argument 'LRUCache<K,V>' de 'int'.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(203): error C2955: 'LRUCache' : l'utilisation de classe modèle requiert une liste d'arguments modèle
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.ud.qcode\qcode\p0\s7.cpp(87): note: voir la déclaration de 'LRUCache'

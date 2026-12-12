@@ -1,0 +1,9 @@
+s17.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s17.cpp(94): error C2535: 'Node *IntervalTree::insert(Node *,const Interval &)' : fonction membre déjà définie ou déclarée
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s17.cpp(22): note: voir la déclaration de 'IntervalTree::insert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s17.cpp(105): error C2535: 'void IntervalTree::updateMax(Node *)' : fonction membre déjà définie ou déclarée
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s17.cpp(26): note: voir la déclaration de 'IntervalTree::updateMax'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s17.cpp(111): error C2535: 'void IntervalTree::destroy(Node *)' : fonction membre déjà définie ou déclarée
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s17.cpp(27): note: voir la déclaration de 'IntervalTree::destroy'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s17.cpp(118): error C2535: 'void IntervalTree::collectOverlapping(Node *,int,std::vector<Interval,std::allocator<Interval>> &) const' : fonction membre déjà définie ou déclarée
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.iq4xs.qcode\qcode\p1\s17.cpp(25): note: voir la déclaration de 'IntervalTree::collectOverlapping'

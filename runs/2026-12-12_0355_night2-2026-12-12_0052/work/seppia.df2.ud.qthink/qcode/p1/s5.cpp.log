@@ -1,0 +1,51 @@
+s5.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(30): error C2280: 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(const std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>> &)' : tentative de référencement d'une fonction supprimée
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3511): note: voir la déclaration de 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\memory(3511): note: 'std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>::unique_ptr(const std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>> &)' : la fonction a été supprimée explicitement
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(31): error C2660: 'IntervalTree::eraseRec' : la fonction ne prend pas 2 arguments
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(100): note: voir la déclaration de 'IntervalTree::eraseRec'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(31): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::unique_ptr<IntervalTree::Node,std::default_delete<IntervalTree::Node>>, Interval)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): error C3535: impossible de déduire le type de 'auto &&' à partir de 'initializer list'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): error C2440: 'initialisation' : impossible de convertir de 'initializer list' en 'std::initializer_list<int> &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: Raison : impossible de convertir de 'initializer list' en 'std::initializer_list<int>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: Élément '1' : pas de conversion de 'initializer list' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: Élément '2' : pas de conversion de 'initializer list' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: Élément '3' : pas de conversion de 'initializer list' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: Élément '4' : pas de conversion de 'initializer list' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: Élément '5' : pas de conversion de 'initializer list' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: Élément '6' : pas de conversion de 'initializer list' en 'int'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): error C2440: 'initialisation' : impossible de convertir de 'const _Elem' en 'Interval'
+        with
+        [
+            _Elem=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(17): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de 'const _Elem' en 'Interval &&'
+        with
+        [
+            _Elem=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: Raison : impossible de convertir de 'const _Elem' en 'Interval'
+        with
+        [
+            _Elem=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(17): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de 'const _Elem' en 'const Interval &'
+        with
+        [
+            _Elem=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: Raison : impossible de convertir de 'const _Elem' en 'const Interval'
+        with
+        [
+            _Elem=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p1\s5.cpp(148): note: lors de la tentative de mise en correspondance de la liste des arguments '(const _Elem)'
+        with
+        [
+            _Elem=int
+        ]

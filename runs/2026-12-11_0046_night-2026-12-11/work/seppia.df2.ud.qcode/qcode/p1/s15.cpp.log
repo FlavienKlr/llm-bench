@@ -1,0 +1,68 @@
+s15.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(51): error C2663: 'std::vector<Interval,std::allocator<Interval>>::erase' : aucune fonction surchargée n’a de conversion valide pour le pointeur ’this’.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(1769): note: est peut-être 'std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>> std::vector<_Ty,std::allocator<_Ty>>::erase(std::_Vector_const_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>) noexcept(<expr>)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(51): note: 'std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>> std::vector<_Ty,std::allocator<_Ty>>::erase(std::_Vector_const_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>) noexcept(<expr>)' : impossible de convertir un pointeur 'this' de 'const std::vector<Interval,std::allocator<Interval>>' en 'std::vector<Interval,std::allocator<Interval>> &'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(51): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(51): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::_Vector_const_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(52): error C3490: impossible de modifier 'maxHi' car il est accessible via un objet const
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(53): error C3490: impossible de modifier 'maxHi' car il est accessible via un objet const
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(54): error C3490: impossible de modifier 'maxHi' car il est accessible via un objet const
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(67): error C3490: impossible de modifier 'maxHi' car il est accessible via un objet const
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(68): error C3490: impossible de modifier 'maxHi' car il est accessible via un objet const
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(69): error C3490: impossible de modifier 'maxHi' car il est accessible via un objet const
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(79): error C2440: '<function-style-cast>' : impossible de convertir de 'initializer list' en 'std::vector<Interval,std::allocator<Interval>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(79): note: 'std::vector<Interval,std::allocator<Interval>>::vector(std::initializer_list<_Ty>,const _Alloc &)' : impossible de convertir l'argument 1 de 'initializer list' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=Interval,
+            _Alloc=std::allocator<Interval>
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(79): note: Élément '1' : pas de conversion de 'int' en '_Ty'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(79): note: Élément '2' : pas de conversion de 'int' en '_Ty'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(79): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(85): error C2440: '<function-style-cast>' : impossible de convertir de 'initializer list' en 'std::vector<Interval,std::allocator<Interval>>'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(85): note: 'std::vector<Interval,std::allocator<Interval>>::vector(std::initializer_list<_Ty>,const _Alloc &)' : impossible de convertir l'argument 1 de 'initializer list' en 'std::initializer_list<_Ty>'
+        with
+        [
+            _Ty=Interval,
+            _Alloc=std::allocator<Interval>
+        ]
+        and
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(85): note: Élément '1' : pas de conversion de 'int' en '_Ty'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(85): note: Élément '2' : pas de conversion de 'int' en '_Ty'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.ud.qcode\qcode\p1\s15.cpp(85): note: lors de la tentative de mise en correspondance de la liste des arguments '(initializer list)'

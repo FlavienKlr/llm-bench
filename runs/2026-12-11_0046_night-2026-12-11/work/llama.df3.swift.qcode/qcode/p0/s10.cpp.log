@@ -1,0 +1,25 @@
+s10.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s10.cpp(26): error C2039: 'first' n'est pas membre de 'LRUCache<int,std::string>::Entry'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s10.cpp(54): note: voir la déclaration de 'LRUCache<int,std::string>::Entry'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s10.cpp(26): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s10.cpp(86): note: voir la référence à l'instanciation classe modèle 'LRUCache<int,std::string>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s10.cpp(22): note: pendant la compilation de la fonction membre classe modèle 'void LRUCache<int,std::string>::put(const K &,const V &)'
+        with
+        [
+            K=int,
+            V=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s10.cpp(87): note: voir la première référence à « LRUCache<int,std::string>::put » dans « main »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s10.cpp(27): error C2039: 'second' n'est pas membre de 'LRUCache<int,std::string>::Entry'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s10.cpp(54): note: voir la déclaration de 'LRUCache<int,std::string>::Entry'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s10.cpp(32): error C2839: type de retour 'int *' non valide pour l'opérateur surchargé 'operator ->'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.swift.qcode\qcode\p0\s10.cpp(32): error C2039: 'first' n'est pas membre de 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>'
+        with
+        [
+            _Ty=int
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(224): note: voir la déclaration de 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>'
+        with
+        [
+            _Ty=int
+        ]

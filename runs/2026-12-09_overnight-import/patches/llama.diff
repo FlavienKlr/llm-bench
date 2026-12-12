@@ -1,0 +1,2041 @@
+diff --git a/common/arg.cpp b/common/arg.cpp
+index 09650bff6..beb2cc5ad 100644
+--- a/common/arg.cpp
++++ b/common/arg.cpp
+@@ -2414,6 +2414,14 @@ common_params_context common_params_parser_init(common_params & params, llama_ex
+             params.no_kv_offload = !value;
+         }
+     ).set_env("LLAMA_ARG_KV_OFFLOAD"));
++    add_opt(common_arg(
++        {"--kv-offload-sparse"},
++        {"--no-kv-offload-sparse"},
++        string_format("store sparse-attention main KV in zero-copy host-mapped memory while keeping indexer/recurrent state on GPU (default: %s)", params.kv_offload_sparse ? "enabled" : "disabled"),
++        [](common_params & params, bool value) {
++            params.kv_offload_sparse = value;
++        }
++    ).set_env("LLAMA_ARG_KV_OFFLOAD_SPARSE"));
+     add_opt(common_arg(
+         {"--repack"},
+         {"-nr", "--no-repack"},
+@@ -2455,6 +2463,18 @@ common_params_context common_params_parser_init(common_params & params, llama_ex
+             params.cache_type_v = kv_cache_type_from_str(value);
+         }
+     ).set_env("LLAMA_ARG_CACHE_TYPE_V"));
++    add_opt(common_arg(
++        {"-cti", "--cache-type-idx"}, "TYPE",
++        string_format(
++            "KV cache data type for sparse-attention indexer keys\n"
++            "allowed values: %s\n"
++            "(default: same as -ctk)",
++            get_all_kv_cache_types().c_str()
++        ),
++        [](common_params & params, const std::string & value) {
++            params.cache_type_idx = kv_cache_type_from_str(value);
++        }
++    ).set_env("LLAMA_ARG_CACHE_TYPE_IDX"));
+     add_opt(common_arg(
+         {"--hellaswag"},
+         "compute HellaSwag score over random tasks from datafile supplied with -f",
+@@ -4218,6 +4238,16 @@ common_params_context common_params_parser_init(common_params & params, llama_ex
+         }
+     ).set_spec().set_examples({LLAMA_EXAMPLE_SPECULATIVE, LLAMA_EXAMPLE_SERVER, LLAMA_EXAMPLE_CLI}).set_env("LLAMA_ARG_SPEC_DRAFT_N_CPU_MOE"));
+ 
++    add_opt(common_arg(
++        {"--spec-busy-max"}, "N",
++        string_format("start new speculative drafts only while at most N slots are busy, 0 = no limit (default: %d)", params.speculative.n_busy_max),
++        [](common_params & params, int value) {
++            if (value < 0) {
++                throw std::invalid_argument("invalid value");
++            }
++            params.speculative.n_busy_max = value;
++        }
++    ).set_spec().set_examples({LLAMA_EXAMPLE_SERVER}).set_env("LLAMA_ARG_SPEC_BUSY_MAX"));
+     add_opt(common_arg(
+         {"--spec-draft-n-max"}, "N",
+         string_format("number of tokens to draft for speculative decoding (default: %d)", params.speculative.draft.n_max),
+diff --git a/common/common.cpp b/common/common.cpp
+index 89361c9f6..13f4f6252 100644
+--- a/common/common.cpp
++++ b/common/common.cpp
+@@ -1770,13 +1770,15 @@ struct llama_context_params common_context_params_to_llama(const common_params &
+     cparams.cb_eval           = params.cb_eval;
+     cparams.cb_eval_user_data = params.cb_eval_user_data;
+     cparams.offload_kqv       = !params.no_kv_offload;
++    cparams.kv_offload_sparse = params.kv_offload_sparse;
+     cparams.no_perf           = params.no_perf;
+     cparams.op_offload        = !params.no_op_offload;
+     cparams.swa_full          = params.swa_full;
+     cparams.kv_unified        = params.kv_unified;
+ 
+-    cparams.type_k = params.cache_type_k;
+-    cparams.type_v = params.cache_type_v;
++    cparams.type_k   = params.cache_type_k;
++    cparams.type_v   = params.cache_type_v;
++    cparams.type_idx = params.cache_type_idx;
+ 
+     cparams.moe_cache_size      = params.moe_cache_size;
+     cparams.moe_cache_cpu_share = params.moe_cache_cpu_share;
+diff --git a/common/common.h b/common/common.h
+index 1c2b6926e..09f5a1986 100644
+--- a/common/common.h
++++ b/common/common.h
+@@ -412,6 +412,8 @@ struct common_params_speculative {
+ 
+     common_params_speculative_ngram_cache ngram_cache;
+ 
++    int32_t n_busy_max = 0; // start new drafts only while at most this many slots are busy (0 = no limit)
++
+     bool has_dft() const {
+         return !draft.mparams.empty();
+     }
+@@ -610,6 +612,7 @@ struct common_params {
+     bool verbose_prompt    = false; // print prompt tokens before generation
+     bool display_prompt    = true;  // print prompt before generation
+     bool no_kv_offload     = false; // disable KV offloading
++    bool kv_offload_sparse = false; // store sparse-attention main KV in zero-copy host-mapped memory
+     bool warmup            = true;  // warmup run
+     bool check_tensors     = false; // validate tensor data
+     bool no_op_offload     = false; // globally disable offload host tensor operations to device
+@@ -619,8 +622,9 @@ struct common_params {
+ 
+     bool single_turn       = false; // single turn chat conversation
+ 
+-    ggml_type cache_type_k = GGML_TYPE_F16; // KV cache data type for the K
+-    ggml_type cache_type_v = GGML_TYPE_F16; // KV cache data type for the V
++    ggml_type cache_type_k   = GGML_TYPE_F16;   // KV cache data type for the K
++    ggml_type cache_type_v   = GGML_TYPE_F16;   // KV cache data type for the V
++    ggml_type cache_type_idx = GGML_TYPE_COUNT; // KV cache data type for sparse-attention indexer K (GGML_TYPE_COUNT = same as K)
+ 
+     size_t moe_cache_size      = 0;     // GPU cache size in bytes for the MoE experts kept in the CPU, split among the GPUs like the layers
+     float  moe_cache_cpu_share = 0.0f;  // share of the MoE cache misses computed on the CPU instead of uploaded
+diff --git a/common/speculative.cpp b/common/speculative.cpp
+index db54aef53..3fc952d40 100644
+--- a/common/speculative.cpp
++++ b/common/speculative.cpp
+@@ -1,4 +1,5 @@
+ #include "speculative.h"
++#include "../src/llama-ext.h"
+ 
+ #include "common.h"
+ #include "ggml.h"
+@@ -193,6 +194,8 @@ struct common_speculative_impl {
+ 
+     std::vector<size_t> n_acc_tokens_per_pos; // number of tokens accepted per draft position.
+ 
++    std::vector<uint8_t> skip_catchup; // per seq, copied from the draft params before each process() call
++
+     // TODO: track performance of most recent calls
+     const bool gen_perf = true; // whether to generate performance stats.
+ 
+@@ -1077,6 +1080,24 @@ protected:
+ 
+         const llama_model * model_dft = llama_get_model(ctx_dft);
+ 
++        char feature_source[32];
++        const bool declared = llama_model_meta_val_str(model_dft, "dflash.target.feature_source",
++                feature_source, sizeof(feature_source)) >= 0;
++        auto source = LLAMA_LAYER_INPUT_DEFAULT;
++        if (declared) {
++            if (std::strcmp(feature_source, "attn_mix") == 0) {
++                source = LLAMA_LAYER_INPUT_ATTN_MIX;
++            } else if (std::strcmp(feature_source, "mean") != 0) {
++                throw std::runtime_error(std::string("unsupported dflash.target.feature_source: ") + feature_source);
++            }
++        } else if (llama_model_dflash_variant(model_dft) == LLAMA_DFLASH_VARIANT_DFLASH2) {
++            source = llama_model_dflash2_default_layer_input(llama_get_model(ctx_tgt));
++        }
++        llama_set_dflash_layer_inputs(ctx_tgt, model_dft, source);
++        const char * fallback_name = source == LLAMA_LAYER_INPUT_ATTN_MIX ? "attn_mix" : "default";
++        LOG_INF("%s: DFlash target layer input = %s (%s)\n", __func__, declared ? feature_source : fallback_name,
++                declared ? "draft GGUF" : "checkpoint fallback");
++
+         const int32_t n_draft_max = opt.n_draft_max;
+         if (this->params.n_max > n_draft_max || this->params.n_min > n_draft_max) {
+             LOG_WRN("%s: requested draft size (n_max=%d, n_min=%d) exceeds the trained block size %d -- clamping to %d\n",
+@@ -1114,11 +1135,6 @@ protected:
+             }
+         }
+ 
+-        // turn on extraction of the target layers' input embeddings
+-        for (uint32_t k = 0; k < target_layer_ids_n; ++k) {
+-            llama_set_embeddings_layer_inp(ctx_tgt, (uint32_t) target_layer_ids[k], true);
+-        }
+-
+         // the device buffer keeps layers in ascending id order, the fc input expects target_layer_ids order
+         {
+             const char * env = getenv("LLAMA_DFLASH_DEV");
+@@ -2126,6 +2142,10 @@ struct common_speculative_impl_draft_mtp : public common_speculative_impl {
+ 
+         const size_t row_bytes = (size_t) n_embd * sizeof(float);
+ 
++        auto skipped = [&](llama_seq_id s) {
++            return !chain_heads && s < (llama_seq_id) skip_catchup.size() && skip_catchup[s];
++        };
++
+         // if kv is shared with target (e.g Gemma4), then we can skip this catch-up decode
+         if (!is_mem_shared) {
+             batch.clear();
+@@ -2139,7 +2159,7 @@ struct common_speculative_impl_draft_mtp : public common_speculative_impl {
+             if (dev_rows) {
+                 GGML_ASSERT(n_tokens <= n_batch_tgt && "the target batch exceeds the h_nextn device buffer");
+                 for (llama_seq_id seq_id = 0; seq_id < (llama_seq_id) n_seq; ++seq_id) {
+-                    if (i_batch_beg[seq_id] >= 0) {
++                    if (i_batch_beg[seq_id] >= 0 && !skipped(seq_id)) {
+                         llama_set_embeddings_nextn_rows(ctx_tgt, n_batch_tgt + seq_id, 1, pending_h[seq_id].data());
+                     }
+                 }
+@@ -2152,6 +2172,10 @@ struct common_speculative_impl_draft_mtp : public common_speculative_impl {
+ 
+                 const llama_seq_id seq_id = t.seq_id;
+ 
++                if (skipped(seq_id)) {
++                    continue;
++                }
++
+                 // vision tokens carry an embedding instead of an id
+                 const int32_t idx = t.id != LLAMA_TOKEN_NULL
+                     ? batch.add(t.id, t.pos[0], seq_id, false)
+@@ -2171,8 +2195,20 @@ struct common_speculative_impl_draft_mtp : public common_speculative_impl {
+ 
+             auto * mem_dft = llama_get_memory(ctx_dft);
+ 
++            // a skipped catch-up leaves a position gap in the drafter memory, and the batch must continue at pos_max + 1
++            // clear such a sequence, so it starts again (drafts are weaker until it has history again)
++            for (llama_seq_id s = 0; s < (llama_seq_id) n_seq; ++s) {
++                if (i_batch_beg[s] < 0 || skipped(s)) {
++                    continue;
++                }
++                const llama_pos p_max = llama_memory_seq_pos_max(mem_dft, s);
++                if (p_max >= 0 && p_max < batch_in.tokens[i_batch_beg[s]].pos[0] - 1) {
++                    llama_memory_seq_rm(mem_dft, s, -1, -1);
++                }
++            }
++
+             bool ok = true;
+-            for (int head = 0; head < n_mtp_layers; ++head) {
++            for (int head = 0; head < n_mtp_layers && batch.size() > 0; ++head) {
+                 if (chain_heads) {
+                     // ref: https://github.com/ggml-org/llama.cpp/pull/24340/changes#r3413498544
+                     for (llama_seq_id seq_id = 0; seq_id < (llama_seq_id) n_seq; ++seq_id) {
+@@ -2206,6 +2242,11 @@ struct common_speculative_impl_draft_mtp : public common_speculative_impl {
+                 continue;
+             }
+ 
++            // a skipped sequence does not draft in this step, so accept() does not read its rows
++            if (skipped(seq_id)) {
++                continue;
++            }
++
+             const int32_t n_rows = i_batch_end[seq_id] - i_batch_beg[seq_id] + 1;
+             if (is_mem_shared && !batch_in.tokens[i_batch_end[seq_id]].output) {
+                 verify_h_rows[seq_id] = 0;
+@@ -2275,6 +2316,15 @@ struct common_speculative_impl_draft_mtp : public common_speculative_impl {
+                 common_sampler_reset(smpls[seq_id].get());
+             }
+ 
++            // a skipped catch-up can leave a position gap, see process()
++            if (!is_mem_shared) {
++                auto * mem_dft = llama_get_memory(ctx_dft);
++                const llama_pos p_max = llama_memory_seq_pos_max(mem_dft, seq_id);
++                if (p_max >= 0 && p_max < dp.pos0 - 1) {
++                    llama_memory_seq_rm(mem_dft, seq_id, -1, -1);
++                }
++            }
++
+             const int32_t idx = batch.add(dp.id_last, dp.pos0, seq_id, true);
+             batch.set_embd_state(idx, { pending_h[seq_id].data(), 1, (size_t) n_embd });
+ 
+@@ -3555,6 +3605,10 @@ bool common_speculative_process(common_speculative * spec, const common_batch &
+     }
+ 
+     for (auto & impl : spec->impls) {
++        impl->skip_catchup.resize(spec->dparams.size());
++        for (size_t s = 0; s < spec->dparams.size(); ++s) {
++            impl->skip_catchup[s] = spec->dparams[s].skip_catchup;
++        }
+         result = result && impl->process(batch);
+     }
+ 
+diff --git a/common/speculative.h b/common/speculative.h
+index 949114f35..5c1fafc19 100644
+--- a/common/speculative.h
++++ b/common/speculative.h
+@@ -79,6 +79,10 @@ struct common_speculative_draft_params {
+     // the target's temp and seed, read only when the drafter samples probabilistically
+     float    temp = 1.0f;
+     uint32_t seed = LLAMA_DEFAULT_SEED;
++
++    // skip the drafter catch-up for this sequence in the next process() call
++    // set by the caller, draft() does not reset it
++    bool skip_catchup = false;
+ };
+ 
+ common_speculative_draft_params & common_speculative_get_draft_params(common_speculative * spec, llama_seq_id seq_id);
+diff --git a/docs/speculative.md b/docs/speculative.md
+index 3cd77046d..2b44d0f36 100644
+--- a/docs/speculative.md
++++ b/docs/speculative.md
+@@ -293,8 +293,13 @@ Use exactly one of these options:
+                                         (env: LLAMA_ARG_SPEC_TYPE)
+ --spec-default                          use default speculative decoding config
+                                         (enables ngram-mod)
++--spec-busy-max N                       start new speculative drafts only while at most N slots are busy, 0 =
++                                        no limit (default: 0)
++                                        (env: LLAMA_ARG_SPEC_BUSY_MAX)
+ ```
+ 
++`--spec-busy-max` (server only) trades drafting for batching. With several busy slots, each decode step already processes one token per slot, so a draft adds less. On a MoE model each drafted token also loads its own experts, so drafting can lower the total throughput. With `--spec-busy-max 2`, a slot drafts while at most 2 slots are busy. While more slots are busy, a slot that does not draft also skips the MTP drafter catch-up.
++
+ ### Draft Model Parameters
+ 
+ ```
+diff --git a/ggml/src/ggml-cuda/common.cuh b/ggml/src/ggml-cuda/common.cuh
+index 811a8b444..0d4481237 100644
+--- a/ggml/src/ggml-cuda/common.cuh
++++ b/ggml/src/ggml-cuda/common.cuh
+@@ -1653,3 +1653,6 @@ static __inline__ void ggml_cuda_kernel_launch(Kernel kernel, const ggml_cuda_ke
+     kernel<<<launch_params.block_nums, launch_params.block_dims, launch_params.shmem, launch_params.stream>>>(std::forward<Args>(args)... );
+     CUDA_CHECK(cudaGetLastError());
+ }
++
++// Returns true if the buffer is backed by zero-copy host-mapped pinned memory (CUDA*_Mapped).
++bool ggml_backend_buffer_is_cuda_mapped(ggml_backend_buffer_t buffer);
+diff --git a/ggml/src/ggml-cuda/fattn-common.cuh b/ggml/src/ggml-cuda/fattn-common.cuh
+index 98b7308e1..ac22cb226 100644
+--- a/ggml/src/ggml-cuda/fattn-common.cuh
++++ b/ggml/src/ggml-cuda/fattn-common.cuh
+@@ -1305,6 +1305,66 @@ static __global__ void flash_attn_combine_results(
+     dst[tid] = fattn_normalize(VKQ_numerator, VKQ_denominator);
+ }
+ 
++static inline bool ggml_cuda_tensor_is_mapped(const ggml_tensor * t) {
++    if (!t) {
++        return false;
++    }
++    ggml_backend_buffer_t buf = t->view_src ? t->view_src->buffer : t->buffer;
++    return ggml_backend_buffer_is_cuda_mapped(buf);
++}
++
++static __global__ void gather_kv_rows_raw_u4(
++        const char * __restrict__ src,
++        char * __restrict__ dst,
++        const int32_t * __restrict__ rows,
++        const int n_rows,
++        const size_t row_bytes) {
++    const int r = blockIdx.x;
++    if (r >= n_rows) {
++        return;
++    }
++    const int32_t src_row = rows[r];
++    const uint4 * s = (const uint4 *)(src + (size_t)(src_row > 0 ? src_row : 0) * row_bytes);
++    uint4 * d = (uint4 *)(dst + (size_t)r * row_bytes);
++    const int n_vec = (int)(row_bytes / 16);
++    for (int i = threadIdx.x; i < n_vec; i += blockDim.x) {
++        d[i] = s[i];
++    }
++}
++
++static __global__ void gather_kv_rows_raw_u1(
++        const char * __restrict__ src,
++        char * __restrict__ dst,
++        const int32_t * __restrict__ rows,
++        const int n_rows,
++        const size_t row_bytes) {
++    const int r = blockIdx.x;
++    if (r >= n_rows) {
++        return;
++    }
++    const int32_t src_row = rows[r];
++    const char * s = src + (size_t)(src_row > 0 ? src_row : 0) * row_bytes;
++    char * d = dst + (size_t)r * row_bytes;
++    for (size_t i = threadIdx.x; i < row_bytes; i += blockDim.x) {
++        d[i] = s[i];
++    }
++}
++
++static inline void launch_gather_kv_rows_raw(
++        const char * src,
++        char * dst,
++        const int32_t * rows,
++        int n_rows,
++        size_t row_bytes,
++        cudaStream_t stream) {
++    if (row_bytes % 16 == 0) {
++        gather_kv_rows_raw_u4<<<n_rows, 32, 0, stream>>>(src, dst, rows, n_rows, row_bytes);
++    } else {
++        gather_kv_rows_raw_u1<<<n_rows, 64, 0, stream>>>(src, dst, rows, n_rows, row_bytes);
++    }
++    CUDA_CHECK(cudaGetLastError());
++}
++
+ template <int DV, int ncols1, int ncols2, typename T_K_stride, typename T_V_stride>
+ void launch_fattn(
+     ggml_backend_cuda_context & ctx, ggml_tensor * dst, fattn_kernel_t fattn_kernel,
+@@ -1352,6 +1412,8 @@ void launch_fattn(
+     const ggml_cuda_flash_attn_ext_f16_extra_data f16_extra =
+         ggml_cuda_flash_attn_ext_get_f16_extra_data(KQV, need_f16_K, need_f16_V);
+ 
++    ggml_cuda_pool_alloc<char>   K_compact(pool);
++    ggml_cuda_pool_alloc<char>   V_compact(pool);
+     ggml_cuda_pool_alloc<int>    KV_max(pool);
+     ggml_cuda_pool_alloc<float>  dst_tmp(pool);
+     ggml_cuda_pool_alloc<float2> dst_tmp_meta(pool);
+@@ -1366,6 +1428,26 @@ void launch_fattn(
+     size_t nb22 = V->nb[2];
+     size_t nb23 = V->nb[3];
+ 
++    // gather mapped KV rows once into VRAM scratch so GQA heads do not re-read host memory across PCIe (WDDM L2 bypass)
++    const ggml_tensor * kv_rows_for_kernel = kv_rows;
++    const bool mapped_kv = ggml_cuda_tensor_is_mapped(K) || ggml_cuda_tensor_is_mapped(V);
++    if (mapped_kv && kv_rows != nullptr && Q->ne[1] == 1 && Q->ne[3] == 1 &&
++            !(need_f16_K && K->type != GGML_TYPE_F16) && !(need_f16_V && V->type != GGML_TYPE_F16) &&
++            nb11 == (size_t)K->ne[2] * nb12 && nb21 == (size_t)V->ne[2] * nb22) {
++        K_compact.alloc((size_t)n_kv_cols * nb11);
++        launch_gather_kv_rows_raw(K_data, K_compact.ptr, (const int32_t *)kv_rows->data, (int)n_kv_cols, nb11, main_stream);
++        K_data = K_compact.ptr;
++
++        if (V_is_K_view) {
++            V_data = K_data;
++        } else {
++            V_compact.alloc((size_t)n_kv_cols * nb21);
++            launch_gather_kv_rows_raw(V_data, V_compact.ptr, (const int32_t *)kv_rows->data, (int)n_kv_cols, nb21, main_stream);
++            V_data = V_compact.ptr;
++        }
++        kv_rows_for_kernel = nullptr;
++    }
++
+     // sparse: a query tile of ncols1 queries shares one index list, the union of the queries' visible columns
+     int32_t n_kv_max = 0;
+     size_t  n_lists  = 0;
+@@ -1384,7 +1466,6 @@ void launch_fattn(
+     // the kernel reads only the rows listed by kv_rows or by the sparse indices, and row 0 for the padding
+     const int32_t * rows   = kv_rows ? (const int32_t *) kv_rows->data : use_sparse ? KV_max.ptr : nullptr;
+     const int64_t   n_rows = kv_rows ? ggml_nelements(kv_rows) : use_sparse ? int64_t(n_kv_max)*int64_t(n_lists) : 0;
+-
+     if (need_f16_K && K->type != GGML_TYPE_F16) {
+         const size_t bs = ggml_blck_size(K->type);
+         const size_t ts = ggml_type_size(K->type);
+@@ -1627,7 +1708,7 @@ void launch_fattn(
+         mask ? ((const half *) mask->data) : nullptr,
+         sinks ? ((const float *) sinks->data) : nullptr,
+         KV_max.ptr,
+-        kv_rows ? (const int *) kv_rows->data : nullptr,
++        kv_rows_for_kernel ? (const int *) kv_rows_for_kernel->data : nullptr,
+         !stream_k && parallel_blocks > 1 ? dst_tmp.ptr : (float *) KQV->data, dst_tmp_meta.ptr,
+         scale, max_bias, m0, m1, n_head_log2, logit_softcap,
+         Q->ne[0], ne01, Q->ne[2], Q->ne[3],
+diff --git a/ggml/src/ggml-cuda/fattn-vec.cuh b/ggml/src/ggml-cuda/fattn-vec.cuh
+index 0ea46cc9a..28435e6bb 100644
+--- a/ggml/src/ggml-cuda/fattn-vec.cuh
++++ b/ggml/src/ggml-cuda/fattn-vec.cuh
+@@ -574,8 +574,12 @@ void ggml_cuda_flash_attn_ext_vec_case_impl(ggml_backend_cuda_context & ctx, ggm
+     const int nthreads = ggml_cuda_fattn_vec_get_nthreads_host(cc);
+     const int nwarps   = nthreads / WARP_SIZE;
+     fattn_kernel_t fattn_kernel = flash_attn_ext_vec<D, cols_per_block, type_K, type_V, use_logit_softcap, false, false>;
++    const bool mapped_kv = ggml_cuda_tensor_is_mapped(dst->src[1]) || ggml_cuda_tensor_is_mapped(dst->src[2]);
++    const bool use_compact_mapped = mapped_kv && dst->src[5] != nullptr && dst->src[0]->ne[1] == 1 && dst->src[0]->ne[3] == 1 &&
++        dst->src[1]->nb[1] == (size_t)dst->src[1]->ne[2] * dst->src[1]->nb[2] &&
++        dst->src[2]->nb[1] == (size_t)dst->src[2]->ne[2] * dst->src[2]->nb[2];
+     if constexpr (cols_per_block == 1 && !use_logit_softcap) {
+-        if (dst->src[5]) {
++        if (dst->src[5] && !use_compact_mapped) {
+             fattn_kernel = flash_attn_ext_vec<D, cols_per_block, type_K, type_V, use_logit_softcap, false, true>;
+         }
+     }
+diff --git a/ggml/src/ggml-cuda/fattn.cu b/ggml/src/ggml-cuda/fattn.cu
+index 9515082e7..5af5c33a6 100644
+--- a/ggml/src/ggml-cuda/fattn.cu
++++ b/ggml/src/ggml-cuda/fattn.cu
+@@ -896,6 +896,11 @@ size_t ggml_cuda_flash_attn_ext_get_alloc_size(int device, const ggml_tensor * d
+     GGML_ASSERT(K != nullptr);
+     GGML_ASSERT(V != nullptr);
+ 
++    // skip permanent full-cache F16 scratch reservation for mapped KV; decode/prefill use small transient pool buffers
++    if (ggml_cuda_tensor_is_mapped(K) || ggml_cuda_tensor_is_mapped(V)) {
++        return ggml_nbytes(dst);
++    }
++
+     const best_fattn_kernel kernel = ggml_cuda_get_best_fattn_kernel(device, dst);
+ 
+     bool need_f16_K = false;
+@@ -922,9 +927,8 @@ size_t ggml_cuda_flash_attn_ext_get_alloc_size(int device, const ggml_tensor * d
+     return f16_extra.end - (uintptr_t) dst->data;
+ }
+ 
+-void ggml_cuda_flash_attn_ext(ggml_backend_cuda_context & ctx, ggml_tensor * dst) {
+-    ggml_cuda_set_device(ctx.device);
+-    switch (ggml_cuda_get_best_fattn_kernel(ggml_cuda_get_device(), dst)) {
++static void ggml_cuda_flash_attn_ext_dispatch_kernel(ggml_backend_cuda_context & ctx, ggml_tensor * dst, const best_fattn_kernel kernel) {
++    switch (kernel) {
+         case BEST_FATTN_KERNEL_NONE:
+             GGML_ABORT("fatal error");
+         case BEST_FATTN_KERNEL_TILE:
+@@ -939,6 +943,398 @@ void ggml_cuda_flash_attn_ext(ggml_backend_cuda_context & ctx, ggml_tensor * dst
+     }
+ }
+ 
++#if !defined(GGML_USE_MUSA)
++static __device__ __forceinline__ void dequantize_V_f32_4(const void * GGML_CUDA_RESTRICT vx, void * GGML_CUDA_RESTRICT dst, const int64_t i0) {
++    const float * x = (const float *) vx + i0;
++    float * d = (float *) dst;
++#pragma unroll
++    for (int l = 0; l < 4; ++l) {
++        d[l] = x[l];
++    }
++}
++
++template <dequantize_V_t dequant_fn>
++static __global__ void gather_dequant_rows_to_f16(
++        const char * __restrict__ src,
++        half * __restrict__ dst,
++        const int32_t * __restrict__ indices,
++        const int n_live,
++        const int n_live_pad,
++        const int n_elems,
++        const size_t src_row_bytes) {
++#ifdef FP16_AVAILABLE
++    const int r = blockIdx.x;
++    if (r >= n_live_pad) {
++        return;
++    }
++    half2 * drow = (half2 *)(dst + (size_t)r * n_elems);
++    const int n_quads = n_elems / 4;
++    if (r >= n_live) {
++        const half2 zero = __float22half2_rn(make_float2(0.0f, 0.0f));
++        for (int q = threadIdx.x; q < n_quads; q += blockDim.x) {
++            drow[2*q + 0] = zero;
++            drow[2*q + 1] = zero;
++        }
++        return;
++    }
++    const int32_t src_row = indices ? indices[r] : r;
++    const void * srow = src + (size_t)(src_row > 0 ? src_row : 0) * src_row_bytes;
++    for (int q = threadIdx.x; q < n_quads; q += blockDim.x) {
++        float tmp[4];
++        dequant_fn(srow, tmp, (int64_t)q * 4);
++        drow[2*q + 0] = __float22half2_rn(make_float2(tmp[0], tmp[1]));
++        drow[2*q + 1] = __float22half2_rn(make_float2(tmp[2], tmp[3]));
++    }
++#else
++    GGML_UNUSED_VARS(src, dst, indices, n_live, n_live_pad, n_elems, src_row_bytes);
++    NO_DEVICE_CODE;
++#endif // FP16_AVAILABLE
++}
++
++static __global__ void gather_mask_rows_f16(
++        const half * __restrict__ mask_base,
++        half * __restrict__ dst_mask,
++        const int32_t * __restrict__ indices,
++        const int n_live,
++        const int n_live_pad,
++        const int nq_cur,
++        const int64_t s31) {
++    const int r = blockIdx.x * blockDim.x + threadIdx.x;
++    const int q = blockIdx.y;
++    if (r >= n_live_pad || q >= nq_cur) {
++        return;
++    }
++    if (r >= n_live) {
++        dst_mask[(size_t)q * n_live_pad + r] = __float2half(-INFINITY);
++    } else {
++        const int32_t src_col = indices ? indices[r] : r;
++        dst_mask[(size_t)q * n_live_pad + r] = mask_base[q * s31 + src_col];
++    }
++}
++
++static void launch_gather_dequant_to_f16(
++        const ggml_tensor * src,
++        const char * src_base,
++        half * dst_f16,
++        const int32_t * indices,
++        int n_live,
++        int n_live_pad,
++        cudaStream_t stream) {
++    const int n_elems = (int)(src->ne[0] * src->ne[2]);
++    const size_t row_bytes = src->nb[1];
++    GGML_ASSERT(n_elems % 4 == 0);
++    GGML_ASSERT(row_bytes == (size_t)src->ne[2] * src->nb[2]);
++    switch (src->type) {
++        case GGML_TYPE_F32:
++            gather_dequant_rows_to_f16<dequantize_V_f32_4><<<n_live_pad, 128, 0, stream>>>(
++                src_base, dst_f16, indices, n_live, n_live_pad, n_elems, row_bytes);
++            break;
++        case GGML_TYPE_F16:
++            gather_dequant_rows_to_f16<dequantize_V_f16<float, 4>><<<n_live_pad, 128, 0, stream>>>(
++                src_base, dst_f16, indices, n_live, n_live_pad, n_elems, row_bytes);
++            break;
++        case GGML_TYPE_BF16:
++            gather_dequant_rows_to_f16<dequantize_V_bf16<float, 4>><<<n_live_pad, 128, 0, stream>>>(
++                src_base, dst_f16, indices, n_live, n_live_pad, n_elems, row_bytes);
++            break;
++        case GGML_TYPE_F8_E4M3:
++            gather_dequant_rows_to_f16<dequantize_V_f8_e4m3<float, 4>><<<n_live_pad, 128, 0, stream>>>(
++                src_base, dst_f16, indices, n_live, n_live_pad, n_elems, row_bytes);
++            break;
++        case GGML_TYPE_Q4_0:
++            gather_dequant_rows_to_f16<dequantize_V_q4_0<float, 4>><<<n_live_pad, 128, 0, stream>>>(
++                src_base, dst_f16, indices, n_live, n_live_pad, n_elems, row_bytes);
++            break;
++        case GGML_TYPE_Q4_1:
++            gather_dequant_rows_to_f16<dequantize_V_q4_1<float, 4>><<<n_live_pad, 128, 0, stream>>>(
++                src_base, dst_f16, indices, n_live, n_live_pad, n_elems, row_bytes);
++            break;
++        case GGML_TYPE_Q5_0:
++            gather_dequant_rows_to_f16<dequantize_V_q5_0<float, 4>><<<n_live_pad, 128, 0, stream>>>(
++                src_base, dst_f16, indices, n_live, n_live_pad, n_elems, row_bytes);
++            break;
++        case GGML_TYPE_Q5_1:
++            gather_dequant_rows_to_f16<dequantize_V_q5_1<float, 4>><<<n_live_pad, 128, 0, stream>>>(
++                src_base, dst_f16, indices, n_live, n_live_pad, n_elems, row_bytes);
++            break;
++        case GGML_TYPE_Q8_0:
++            gather_dequant_rows_to_f16<dequantize_V_q8_0<float, 4>><<<n_live_pad, 128, 0, stream>>>(
++                src_base, dst_f16, indices, n_live, n_live_pad, n_elems, row_bytes);
++            break;
++        default:
++            GGML_ABORT("mapped KV gather_dequant_to_f16: unsupported KV type %s", ggml_type_name(src->type));
++    }
++    CUDA_CHECK(cudaGetLastError());
++}
++
++static void ggml_cuda_flash_attn_ext_mapped_prefill(ggml_backend_cuda_context & ctx, ggml_tensor * dst) {
++    const ggml_tensor * Q       = dst->src[0];
++    const ggml_tensor * K       = dst->src[1];
++    const ggml_tensor * V       = dst->src[2];
++    const ggml_tensor * mask    = dst->src[3];
++    const ggml_tensor * kv_rows = dst->src[5];
++
++    const bool V_is_K_view = V->view_src && (V->view_src == K || (V->view_src == K->view_src && V->view_offs == K->view_offs));
++
++    ggml_cuda_pool & pool = ctx.pool();
++    cudaStream_t stream = ctx.stream();
++
++    const int64_t n_q       = Q->ne[1];
++    const int64_t n_seq     = Q->ne[3];
++    const int64_t n_kv      = K->ne[1];
++    const int64_t n_k_elems = K->ne[0] * K->ne[2];
++    const int64_t n_v_elems = V->ne[0] * V->ne[2];
++
++    // Direct kv_rows compact path (e.g. decode with F16 KV or a KV quant pair without a vec kernel):
++    if (kv_rows != nullptr) {
++        const int32_t n_live     = (int32_t)kv_rows->ne[0];
++        const int32_t n_live_pad = std::max<int32_t>(256, (n_live + 255) & ~255);
++        ggml_cuda_pool_alloc<half> K_tile_f16(pool, (size_t)n_live_pad * n_k_elems);
++        ggml_cuda_pool_alloc<half> V_tile_f16(pool);
++        if (!V_is_K_view) {
++            V_tile_f16.alloc((size_t)n_live_pad * n_v_elems);
++        }
++        ggml_cuda_pool_alloc<half> mask_tile(pool);
++        if (mask != nullptr && n_live_pad != n_live) {
++            mask_tile.alloc((size_t)n_live_pad * n_q);
++        }
++        const int64_t s31 = mask ? (mask->nb[1] / sizeof(half)) : 0;
++        const int64_t s33 = mask ? (mask->nb[3] / sizeof(half)) : 0;
++
++        for (int64_t seq = 0; seq < n_seq; ++seq) {
++            const char * K_seq = (const char *)K->data + (seq % K->ne[3]) * K->nb[3];
++            const char * V_seq = (const char *)V->data + (seq % V->ne[3]) * V->nb[3];
++            const int32_t * rows_seq = (const int32_t *)((const char *)kv_rows->data + (seq % kv_rows->ne[1]) * kv_rows->nb[1]);
++            launch_gather_dequant_to_f16(K, K_seq, K_tile_f16.ptr, rows_seq, n_live, n_live_pad, stream);
++            if (!V_is_K_view) {
++                launch_gather_dequant_to_f16(V, V_seq, V_tile_f16.ptr, rows_seq, n_live, n_live_pad, stream);
++            }
++
++            ggml_tensor sub_Q = *Q;
++            sub_Q.ne[3]    = 1;
++            sub_Q.data     = (char *)Q->data + seq * Q->nb[3];
++            sub_Q.view_src = nullptr;
++
++            ggml_tensor sub_K = *K;
++            sub_K.type     = GGML_TYPE_F16;
++            sub_K.ne[1]    = n_live_pad;
++            sub_K.ne[3]    = 1;
++            sub_K.nb[0]    = sizeof(half);
++            sub_K.nb[2]    = (size_t)K->ne[0] * sizeof(half);
++            sub_K.nb[1]    = (size_t)K->ne[2] * sub_K.nb[2];
++            sub_K.nb[3]    = (size_t)n_live_pad * sub_K.nb[1];
++            sub_K.data     = K_tile_f16.ptr;
++            sub_K.view_src = nullptr;
++            sub_K.buffer   = nullptr;
++
++            ggml_tensor sub_V = *V;
++            sub_V.type     = GGML_TYPE_F16;
++            sub_V.ne[1]    = n_live_pad;
++            sub_V.ne[3]    = 1;
++            sub_V.nb[0]    = sizeof(half);
++            sub_V.nb[2]    = (size_t)V->ne[0] * sizeof(half);
++            sub_V.nb[1]    = (size_t)V->ne[2] * sub_V.nb[2];
++            sub_V.nb[3]    = (size_t)n_live_pad * sub_V.nb[1];
++            sub_V.data     = V_is_K_view ? K_tile_f16.ptr : V_tile_f16.ptr;
++            sub_V.view_src = V_is_K_view ? &sub_K : nullptr;
++            sub_V.view_offs = 0;
++            sub_V.buffer   = nullptr;
++
++            ggml_tensor sub_mask;
++            if (mask != nullptr) {
++                sub_mask = *mask;
++                sub_mask.ne[0] = n_live_pad;
++                sub_mask.ne[1] = n_q;
++                sub_mask.ne[2] = 1;
++                sub_mask.ne[3] = 1;
++                sub_mask.nb[0] = sizeof(half);
++                sub_mask.nb[1] = (size_t)n_live_pad * sizeof(half);
++                sub_mask.nb[2] = (size_t)n_q * sub_mask.nb[1];
++                sub_mask.nb[3] = sub_mask.nb[2];
++                if (n_live_pad != n_live) {
++                    const half * mask_base = (const half *)mask->data + (seq % mask->ne[3]) * s33;
++                    const dim3 grid((n_live_pad + 255) / 256, (int)n_q, 1);
++                    gather_mask_rows_f16<<<grid, 256, 0, stream>>>(
++                        mask_base, mask_tile.ptr, nullptr, n_live, n_live_pad, (int)n_q, s31);
++                    CUDA_CHECK(cudaGetLastError());
++                    sub_mask.data = mask_tile.ptr;
++                } else {
++                    sub_mask.data = (char *)mask->data + (seq % mask->ne[3]) * mask->nb[3];
++                }
++                sub_mask.view_src = nullptr;
++                sub_mask.buffer   = nullptr;
++            }
++
++            ggml_tensor sub_dst = *dst;
++            sub_dst.ne[3]  = 1;
++            sub_dst.data   = (char *)dst->data + seq * dst->nb[3];
++            sub_dst.src[0] = &sub_Q;
++            sub_dst.src[1] = &sub_K;
++            sub_dst.src[2] = &sub_V;
++            sub_dst.src[3] = mask ? &sub_mask : nullptr;
++            sub_dst.src[5] = nullptr;
++            int32_t zero_n_kv_max = 0;
++            memcpy((char *)sub_dst.op_params + 4 * sizeof(int32_t), &zero_n_kv_max, sizeof(int32_t));
++
++            ggml_cuda_flash_attn_ext_dispatch_kernel(ctx, &sub_dst, ggml_cuda_get_best_fattn_kernel(ggml_cuda_get_device(), &sub_dst));
++        }
++        return;
++    }
++
++    const int32_t G        = (n_q == 1) ? 1 : 8;
++    const int64_t n_groups = (n_q + G - 1) / G;
++    const int64_t n_lists  = n_groups * n_seq;
++
++    const int32_t n_kv_max_query = ggml_get_op_params_i32(dst, 4);
++    const int32_t n_kv_max_group = (mask && n_kv_max_query > 0)
++        ? (int32_t)std::min<int64_t>(n_kv, (int64_t)G * n_kv_max_query)
++        : (int32_t)n_kv;
++
++    ggml_cuda_pool_alloc<int32_t> indices_buf(pool);
++    std::vector<int32_t> h_counts(n_lists, (int32_t)n_kv);
++
++    if (mask != nullptr) {
++        indices_buf.alloc((size_t)n_kv_max_group * n_lists + n_lists);
++        int32_t * d_indices = indices_buf.ptr;
++        int32_t * d_counts  = d_indices + (size_t)n_kv_max_group * n_lists;
++        ggml_cuda_flash_attn_ext_compact_mask(mask, d_indices, d_counts, (int32_t)n_q, G, n_kv_max_group, stream);
++        CUDA_CHECK(cudaMemcpyAsync(h_counts.data(), d_counts, n_lists * sizeof(int32_t), cudaMemcpyDeviceToHost, stream));
++        CUDA_CHECK(cudaStreamSynchronize(stream));
++    }
++
++    int32_t max_live = 0;
++    for (int32_t c : h_counts) {
++        if (c > max_live) {
++            max_live = c;
++        }
++    }
++    const int32_t max_live_pad = std::max<int32_t>(256, (max_live + 255) & ~255);
++
++    ggml_cuda_pool_alloc<half> K_tile_f16(pool, (size_t)max_live_pad * n_k_elems);
++    ggml_cuda_pool_alloc<half> V_tile_f16(pool);
++    if (!V_is_K_view) {
++        V_tile_f16.alloc((size_t)max_live_pad * n_v_elems);
++    }
++    ggml_cuda_pool_alloc<half> mask_tile(pool);
++    if (mask != nullptr) {
++        mask_tile.alloc((size_t)max_live_pad * G);
++    }
++
++    const int64_t s31 = mask ? (mask->nb[1] / sizeof(half)) : 0;
++    const int64_t s33 = mask ? (mask->nb[3] / sizeof(half)) : 0;
++
++    for (int64_t seq = 0; seq < n_seq; ++seq) {
++        const char * K_seq = (const char *)K->data + (seq % K->ne[3]) * K->nb[3];
++        const char * V_seq = (const char *)V->data + (seq % V->ne[3]) * V->nb[3];
++
++        for (int64_t g = 0; g < n_groups; ++g) {
++            const int64_t q0       = g * G;
++            const int32_t nq_cur   = (int32_t)std::min<int64_t>(G, n_q - q0);
++            const int64_t list_idx = seq * n_groups + g;
++            const int32_t n_live   = h_counts[list_idx];
++
++            ggml_tensor sub_dst = *dst;
++            sub_dst.ne[2] = nq_cur;
++            sub_dst.ne[3] = 1;
++            sub_dst.nb[3] = (size_t)nq_cur * sub_dst.nb[2];
++            sub_dst.data  = (char *)dst->data + seq * dst->nb[3] + q0 * dst->nb[2];
++
++            if (n_live == 0) {
++                CUDA_CHECK(cudaMemsetAsync(sub_dst.data, 0, (size_t)nq_cur * sub_dst.nb[2], stream));
++                continue;
++            }
++
++            const int32_t n_live_pad = std::max<int32_t>(256, (n_live + 255) & ~255);
++            const int32_t * grp_indices = mask ? (indices_buf.ptr + list_idx * n_kv_max_group) : nullptr;
++
++            launch_gather_dequant_to_f16(K, K_seq, K_tile_f16.ptr, grp_indices, n_live, n_live_pad, stream);
++            if (!V_is_K_view) {
++                launch_gather_dequant_to_f16(V, V_seq, V_tile_f16.ptr, grp_indices, n_live, n_live_pad, stream);
++            }
++
++            if (mask != nullptr) {
++                const half * mask_base = (const half *)mask->data + (seq % mask->ne[3]) * s33 + q0 * s31;
++                const dim3 grid((n_live_pad + 255) / 256, nq_cur, 1);
++                gather_mask_rows_f16<<<grid, 256, 0, stream>>>(
++                    mask_base, mask_tile.ptr, grp_indices, n_live, n_live_pad, nq_cur, s31);
++                CUDA_CHECK(cudaGetLastError());
++            }
++
++            ggml_tensor sub_Q = *Q;
++            sub_Q.ne[1]    = nq_cur;
++            sub_Q.ne[3]    = 1;
++            sub_Q.data     = (char *)Q->data + seq * Q->nb[3] + q0 * Q->nb[1];
++            sub_Q.view_src = nullptr;
++
++            ggml_tensor sub_K = *K;
++            sub_K.type     = GGML_TYPE_F16;
++            sub_K.ne[1]    = n_live_pad;
++            sub_K.ne[3]    = 1;
++            sub_K.nb[0]    = sizeof(half);
++            sub_K.nb[2]    = (size_t)K->ne[0] * sizeof(half);
++            sub_K.nb[1]    = (size_t)K->ne[2] * sub_K.nb[2];
++            sub_K.nb[3]    = (size_t)n_live_pad * sub_K.nb[1];
++            sub_K.data     = K_tile_f16.ptr;
++            sub_K.view_src = nullptr;
++            sub_K.buffer   = nullptr;
++
++            ggml_tensor sub_V = *V;
++            sub_V.type      = GGML_TYPE_F16;
++            sub_V.ne[1]     = n_live_pad;
++            sub_V.ne[3]     = 1;
++            sub_V.nb[0]     = sizeof(half);
++            sub_V.nb[2]     = (size_t)V->ne[0] * sizeof(half);
++            sub_V.nb[1]     = (size_t)V->ne[2] * sub_V.nb[2];
++            sub_V.nb[3]     = (size_t)n_live_pad * sub_V.nb[1];
++            sub_V.data      = V_is_K_view ? K_tile_f16.ptr : V_tile_f16.ptr;
++            sub_V.view_src  = V_is_K_view ? &sub_K : nullptr;
++            sub_V.view_offs = 0;
++            sub_V.buffer    = nullptr;
++
++            ggml_tensor sub_mask;
++            if (mask != nullptr) {
++                sub_mask = *mask;
++                sub_mask.type     = GGML_TYPE_F16;
++                sub_mask.ne[0]    = n_live_pad;
++                sub_mask.ne[1]    = nq_cur;
++                sub_mask.ne[2]    = 1;
++                sub_mask.ne[3]    = 1;
++                sub_mask.nb[0]    = sizeof(half);
++                sub_mask.nb[1]    = (size_t)n_live_pad * sizeof(half);
++                sub_mask.nb[2]    = (size_t)nq_cur * sub_mask.nb[1];
++                sub_mask.nb[3]    = sub_mask.nb[2];
++                sub_mask.data     = mask_tile.ptr;
++                sub_mask.view_src = nullptr;
++                sub_mask.buffer   = nullptr;
++            }
++
++            sub_dst.src[0] = &sub_Q;
++            sub_dst.src[1] = &sub_K;
++            sub_dst.src[2] = &sub_V;
++            sub_dst.src[3] = mask ? &sub_mask : nullptr;
++            sub_dst.src[5] = nullptr;
++            int32_t zero_n_kv_max = 0;
++            memcpy((char *)sub_dst.op_params + 4 * sizeof(int32_t), &zero_n_kv_max, sizeof(int32_t));
++
++            ggml_cuda_flash_attn_ext_dispatch_kernel(ctx, &sub_dst, ggml_cuda_get_best_fattn_kernel(ggml_cuda_get_device(), &sub_dst));
++        }
++    }
++}
++#endif // !defined(GGML_USE_MUSA)
++
++void ggml_cuda_flash_attn_ext(ggml_backend_cuda_context & ctx, ggml_tensor * dst) {
++    ggml_cuda_set_device(ctx.device);
++    const best_fattn_kernel kernel = ggml_cuda_get_best_fattn_kernel(ggml_cuda_get_device(), dst);
++#if !defined(GGML_USE_MUSA)
++    const bool mapped_kv = ggml_cuda_tensor_is_mapped(dst->src[1]) || ggml_cuda_tensor_is_mapped(dst->src[2]);
++    if (mapped_kv && (dst->src[5] == nullptr || dst->src[0]->ne[1] > 1 || kernel != BEST_FATTN_KERNEL_VEC)) {
++        ggml_cuda_flash_attn_ext_mapped_prefill(ctx, dst);
++        return;
++    }
++#endif // !defined(GGML_USE_MUSA)
++    ggml_cuda_flash_attn_ext_dispatch_kernel(ctx, dst, kernel);
++}
++
+ bool ggml_cuda_flash_attn_ext_supported(int device, const ggml_tensor * dst) {
+     return ggml_cuda_get_best_fattn_kernel(device, dst) != BEST_FATTN_KERNEL_NONE;
+ }
+diff --git a/ggml/src/ggml-cuda/ggml-cuda.cu b/ggml/src/ggml-cuda/ggml-cuda.cu
+index c94ed7c31..6cdfadb2a 100644
+--- a/ggml/src/ggml-cuda/ggml-cuda.cu
++++ b/ggml/src/ggml-cuda/ggml-cuda.cu
+@@ -1031,15 +1031,20 @@ ggml_backend_cuda_context::~ggml_backend_cuda_context() {
+ struct ggml_backend_cuda_buffer_context {
+     int device;
+     void * dev_ptr = nullptr;
++    bool is_mapped = false;
+     std::string name;
+ 
+-    ggml_backend_cuda_buffer_context(int device, void * dev_ptr) :
+-        device(device), dev_ptr(dev_ptr),
+-        name(GGML_CUDA_NAME + std::to_string(device)) {
++    ggml_backend_cuda_buffer_context(int device, void * dev_ptr, bool is_mapped = false) :
++        device(device), dev_ptr(dev_ptr), is_mapped(is_mapped),
++        name(GGML_CUDA_NAME + std::to_string(device) + (is_mapped ? "_Mapped" : "")) {
+     }
+ 
+     ~ggml_backend_cuda_buffer_context() {
+-        CUDA_CHECK(cudaFree(dev_ptr));
++        if (is_mapped) {
++            CUDA_CHECK(cudaFreeHost(dev_ptr));
++        } else {
++            CUDA_CHECK(cudaFree(dev_ptr));
++        }
+     }
+ };
+ 
+@@ -1052,6 +1057,23 @@ static bool ggml_backend_buffer_is_cuda(ggml_backend_buffer_t buffer) {
+     return buffer->iface.free_buffer == ggml_backend_cuda_buffer_free_buffer;
+ }
+ 
++bool ggml_backend_buffer_is_cuda_mapped(ggml_backend_buffer_t buffer) {
++    if (!buffer || !ggml_backend_buffer_is_cuda(buffer)) {
++        return false;
++    }
++    ggml_backend_cuda_buffer_context * ctx = (ggml_backend_cuda_buffer_context *)buffer->context;
++    return ctx->is_mapped;
++}
++
++static inline cudaMemcpyKind ggml_cuda_memcpy_kind(bool any_mapped, cudaMemcpyKind default_kind) {
++#if !defined(GGML_USE_HIP) && !defined(GGML_USE_MUSA)
++    return any_mapped ? cudaMemcpyDefault : default_kind;
++#else
++    GGML_UNUSED(any_mapped);
++    return default_kind;
++#endif
++}
++
+ static void * ggml_backend_cuda_buffer_get_base(ggml_backend_buffer_t buffer) {
+     ggml_backend_cuda_buffer_context * ctx = (ggml_backend_cuda_buffer_context *)buffer->context;
+     return ctx->dev_ptr;
+@@ -1071,9 +1093,13 @@ static enum ggml_status ggml_backend_cuda_buffer_init_tensor(ggml_backend_buffer
+         const size_t padded_size = ggml_backend_buft_get_alloc_size(buffer->buft, tensor);
+ 
+         if (padded_size > original_size) {
+-            ggml_cuda_set_device(ctx->device);
+-            CUDA_CHECK(cudaMemsetAsync((char *)tensor->data + original_size, 0, padded_size - original_size, cudaStreamPerThread));
+-            CUDA_CHECK(cudaStreamSynchronize(cudaStreamPerThread));
++            if (ctx->is_mapped) {
++                memset((char *)tensor->data + original_size, 0, padded_size - original_size);
++            } else {
++                ggml_cuda_set_device(ctx->device);
++                CUDA_CHECK(cudaMemsetAsync((char *)tensor->data + original_size, 0, padded_size - original_size, cudaStreamPerThread));
++                CUDA_CHECK(cudaStreamSynchronize(cudaStreamPerThread));
++            }
+         }
+     }
+     return GGML_STATUS_SUCCESS;
+@@ -1082,6 +1108,11 @@ static enum ggml_status ggml_backend_cuda_buffer_init_tensor(ggml_backend_buffer
+ static void ggml_backend_cuda_buffer_memset_tensor(ggml_backend_buffer_t buffer, ggml_tensor * tensor, uint8_t value, size_t offset, size_t size) {
+     ggml_backend_cuda_buffer_context * ctx = (ggml_backend_cuda_buffer_context *) buffer->context;
+ 
++    if (ctx->is_mapped) {
++        memset((char *) tensor->data + offset, value, size);
++        return;
++    }
++
+     ggml_cuda_set_device(ctx->device);
+     CUDA_CHECK(cudaMemsetAsync((char *) tensor->data + offset, value, size, cudaStreamPerThread));
+     CUDA_CHECK(cudaStreamSynchronize(cudaStreamPerThread));
+@@ -1091,7 +1122,7 @@ static void ggml_backend_cuda_buffer_set_tensor(ggml_backend_buffer_t buffer, gg
+     ggml_backend_cuda_buffer_context * ctx = (ggml_backend_cuda_buffer_context *) buffer->context;
+ 
+     ggml_cuda_set_device(ctx->device);
+-    CUDA_CHECK(cudaMemcpyAsync((char *) tensor->data + offset, data, size, cudaMemcpyHostToDevice, cudaStreamPerThread));
++    CUDA_CHECK(cudaMemcpyAsync((char *) tensor->data + offset, data, size, ggml_cuda_memcpy_kind(ctx->is_mapped, cudaMemcpyHostToDevice), cudaStreamPerThread));
+     CUDA_CHECK(cudaStreamSynchronize(cudaStreamPerThread));
+ }
+ 
+@@ -1099,7 +1130,7 @@ static void ggml_backend_cuda_buffer_get_tensor(ggml_backend_buffer_t buffer, co
+     ggml_backend_cuda_buffer_context * ctx = (ggml_backend_cuda_buffer_context *) buffer->context;
+ 
+     ggml_cuda_set_device(ctx->device);
+-    CUDA_CHECK(cudaMemcpyAsync(data, (const char *) tensor->data + offset, size, cudaMemcpyDeviceToHost, cudaStreamPerThread));
++    CUDA_CHECK(cudaMemcpyAsync(data, (const char *) tensor->data + offset, size, ggml_cuda_memcpy_kind(ctx->is_mapped, cudaMemcpyDeviceToHost), cudaStreamPerThread));
+     CUDA_CHECK(cudaStreamSynchronize(cudaStreamPerThread));
+ }
+ 
+@@ -1109,7 +1140,7 @@ static void ggml_backend_cuda_buffer_set_tensor_2d(ggml_backend_buffer_t buffer,
+ 
+     ggml_cuda_set_device(ctx->device);
+     CUDA_CHECK(cudaMemcpy2DAsync(
+-        (char *) tensor->data + offset, stride_tensor, data, stride_data, size, n_copies, cudaMemcpyHostToDevice, cudaStreamPerThread));
++        (char *) tensor->data + offset, stride_tensor, data, stride_data, size, n_copies, ggml_cuda_memcpy_kind(ctx->is_mapped, cudaMemcpyHostToDevice), cudaStreamPerThread));
+     CUDA_CHECK(cudaStreamSynchronize(cudaStreamPerThread));
+ }
+ 
+@@ -1119,7 +1150,7 @@ static void ggml_backend_cuda_buffer_get_tensor_2d(ggml_backend_buffer_t buffer,
+ 
+     ggml_cuda_set_device(ctx->device);
+     CUDA_CHECK(cudaMemcpy2DAsync(
+-        data, stride_data, (const char *) tensor->data + offset, stride_tensor, size, n_copies, cudaMemcpyDeviceToHost, cudaStreamPerThread));
++        data, stride_data, (const char *) tensor->data + offset, stride_tensor, size, n_copies, ggml_cuda_memcpy_kind(ctx->is_mapped, cudaMemcpyDeviceToHost), cudaStreamPerThread));
+     CUDA_CHECK(cudaStreamSynchronize(cudaStreamPerThread));
+ }
+ 
+@@ -1128,11 +1159,12 @@ static void ggml_backend_cuda_buffer_set_tensor_n(ggml_backend_buffer_t buffer,
+ 
+     ggml_cuda_set_device(ctx->device);
+ 
+-    if (!ggml_cuda_pinned_memory_disabled() &&
++    if (!ctx->is_mapped && !ggml_cuda_pinned_memory_disabled() &&
+             ggml_cuda_set_tensor_n(ctx->device, tensors, data, offsets, sizes, n_tensors)) {
+         return;
+     }
+ 
++    const cudaMemcpyKind kind = ggml_cuda_memcpy_kind(ctx->is_mapped, cudaMemcpyHostToDevice);
+     for (size_t i = 0; i < n_tensors; i++) {
+         if (sizes[i] == 0) {
+             continue;
+@@ -1141,7 +1173,7 @@ static void ggml_backend_cuda_buffer_set_tensor_n(ggml_backend_buffer_t buffer,
+             (char *) tensors[i]->data + offsets[i],
+             data[i],
+             sizes[i],
+-            cudaMemcpyHostToDevice,
++            kind,
+             cudaStreamPerThread));
+     }
+ 
+@@ -1153,11 +1185,12 @@ static void ggml_backend_cuda_buffer_get_tensor_n(ggml_backend_buffer_t buffer,
+ 
+     ggml_cuda_set_device(ctx->device);
+ 
+-    if (!ggml_cuda_pinned_memory_disabled() &&
++    if (!ctx->is_mapped && !ggml_cuda_pinned_memory_disabled() &&
+             ggml_cuda_get_tensor_n(ctx->device, tensors, data, offsets, sizes, n_tensors)) {
+         return;
+     }
+ 
++    const cudaMemcpyKind kind = ggml_cuda_memcpy_kind(ctx->is_mapped, cudaMemcpyDeviceToHost);
+     for (size_t i = 0; i < n_tensors; i++) {
+         if (sizes[i] == 0) {
+             continue;
+@@ -1166,7 +1199,7 @@ static void ggml_backend_cuda_buffer_get_tensor_n(ggml_backend_buffer_t buffer,
+             data[i],
+             (const char *) tensors[i]->data + offsets[i],
+             sizes[i],
+-            cudaMemcpyDeviceToHost,
++            kind,
+             cudaStreamPerThread));
+     }
+ 
+@@ -1182,7 +1215,8 @@ static bool ggml_backend_cuda_buffer_cpy_tensor(ggml_backend_buffer_t buffer, co
+         const int src_physical = ggml_cuda_get_physical_device(src_ctx->device);
+         const int dst_physical = ggml_cuda_get_physical_device(dst_ctx->device);
+         if (src_physical == dst_physical) {
+-            CUDA_CHECK(cudaMemcpyAsync(dst->data, src->data, ggml_nbytes(src), cudaMemcpyDeviceToDevice, cudaStreamPerThread));
++            const cudaMemcpyKind kind = ggml_cuda_memcpy_kind(src_ctx->is_mapped || dst_ctx->is_mapped, cudaMemcpyDeviceToDevice);
++            CUDA_CHECK(cudaMemcpyAsync(dst->data, src->data, ggml_nbytes(src), kind, cudaStreamPerThread));
+         } else {
+ #ifdef GGML_CUDA_NO_PEER_COPY
+             return false;
+@@ -1232,7 +1266,8 @@ static bool ggml_backend_cuda_buffer_cpy_tensor_n(ggml_backend_buffer_t buffer,
+         const int src_physical = ggml_cuda_get_physical_device(src_ctx->device);
+         const int dst_physical = ggml_cuda_get_physical_device(dst_ctx_i->device);
+         if (src_physical == dst_physical) {
+-            CUDA_CHECK(cudaMemcpyAsync(dsts[i]->data, srcs[i]->data, ggml_nbytes(srcs[i]), cudaMemcpyDeviceToDevice, cudaStreamPerThread));
++            const cudaMemcpyKind kind = ggml_cuda_memcpy_kind(src_ctx->is_mapped || dst_ctx_i->is_mapped, cudaMemcpyDeviceToDevice);
++            CUDA_CHECK(cudaMemcpyAsync(dsts[i]->data, srcs[i]->data, ggml_nbytes(srcs[i]), kind, cudaStreamPerThread));
+         } else {
+ #ifdef GGML_CUDA_NO_PEER_COPY
+             GGML_ABORT("peer copy not supported");
+@@ -1249,6 +1284,11 @@ static bool ggml_backend_cuda_buffer_cpy_tensor_n(ggml_backend_buffer_t buffer,
+ static void ggml_backend_cuda_buffer_clear(ggml_backend_buffer_t buffer, uint8_t value) {
+     ggml_backend_cuda_buffer_context * ctx = (ggml_backend_cuda_buffer_context *)buffer->context;
+ 
++    if (ctx->is_mapped) {
++        memset(ctx->dev_ptr, value, buffer->size);
++        return;
++    }
++
+     ggml_cuda_set_device(ctx->device);
+     CUDA_CHECK(cudaMemsetAsync(ctx->dev_ptr, value, buffer->size, cudaStreamPerThread));
+     CUDA_CHECK(cudaStreamSynchronize(cudaStreamPerThread));
+@@ -1283,8 +1323,15 @@ static const char * ggml_backend_cuda_buffer_type_get_name(ggml_backend_buffer_t
+     return ctx->name.c_str();
+ }
+ 
++static const char * ggml_backend_cuda_mapped_buffer_type_get_name(ggml_backend_buffer_type_t buft) {
++    ggml_backend_cuda_buffer_type_context * ctx = (ggml_backend_cuda_buffer_type_context *)buft->context;
++
++    return ctx->name.c_str();
++}
++
+ static bool ggml_backend_buft_is_cuda(ggml_backend_buffer_type_t buft) {
+-    return buft->iface.get_name == ggml_backend_cuda_buffer_type_get_name;
++    return buft->iface.get_name == ggml_backend_cuda_buffer_type_get_name ||
++           buft->iface.get_name == ggml_backend_cuda_mapped_buffer_type_get_name;
+ }
+ 
+ static ggml_backend_buffer_t ggml_backend_cuda_buffer_type_alloc_buffer(ggml_backend_buffer_type_t buft, size_t size) {
+@@ -1368,6 +1415,85 @@ ggml_backend_buffer_type_t ggml_backend_cuda_buffer_type(int device) {
+     return &ggml_backend_cuda_buffer_types[device];
+ }
+ 
++#if !defined(GGML_USE_HIP) && !defined(GGML_USE_MUSA)
++static ggml_backend_buffer_t ggml_backend_cuda_mapped_buffer_type_alloc_buffer(ggml_backend_buffer_type_t buft, size_t size) {
++    ggml_backend_cuda_buffer_type_context * buft_ctx = (ggml_backend_cuda_buffer_type_context *)buft->context;
++
++    ggml_cuda_set_device(buft_ctx->device);
++
++    void * host_ptr = nullptr;
++    cudaError_t err = cudaHostAlloc(&host_ptr, size, cudaHostAllocMapped | cudaHostAllocPortable);
++    if (err != cudaSuccess) {
++        (void)cudaGetLastError();
++        GGML_LOG_ERROR("%s: allocating %.2f MiB mapped host RAM on device %d failed: %s\n",
++                __func__, size / 1024.0 / 1024.0, buft_ctx->device, cudaGetErrorString(err));
++        return nullptr;
++    }
++
++    void * dev_ptr = nullptr;
++    err = cudaHostGetDevicePointer(&dev_ptr, host_ptr, 0);
++    if (err != cudaSuccess || dev_ptr != host_ptr) {
++        (void)cudaGetLastError();
++        GGML_LOG_ERROR("%s: cudaHostGetDevicePointer failed (err=%s, host=%p, dev=%p)\n",
++                __func__, cudaGetErrorString(err), host_ptr, dev_ptr);
++        cudaFreeHost(host_ptr);
++        return nullptr;
++    }
++
++    ggml_backend_cuda_buffer_context * ctx = new ggml_backend_cuda_buffer_context(buft_ctx->device, dev_ptr, /*is_mapped=*/true);
++
++    return ggml_backend_buffer_init(buft, ggml_backend_cuda_buffer_interface, ctx, size);
++}
++
++static const ggml_backend_buffer_type_i ggml_backend_cuda_mapped_buffer_type_interface = {
++    /* .get_name            = */ ggml_backend_cuda_mapped_buffer_type_get_name,
++    /* .alloc_buffer        = */ ggml_backend_cuda_mapped_buffer_type_alloc_buffer,
++    /* .alloc_buffer_n      = */ NULL,
++    /* .get_alignment       = */ ggml_backend_cuda_buffer_type_get_alignment,
++    /* .get_max_size        = */ NULL,
++    /* .get_alloc_size      = */ ggml_backend_cuda_buffer_type_get_alloc_size,
++    /* .get_alloc_size_n    = */ NULL,
++    /* .is_host             = */ NULL,
++};
++
++static ggml_backend_buffer_type_t ggml_backend_cuda_mapped_buffer_type(int device) {
++    static std::mutex mutex;
++    std::lock_guard<std::mutex> lock(mutex);
++
++    if (device < 0 || device >= ggml_backend_cuda_get_device_count()) {
++        return nullptr;
++    }
++
++    const int physical_id = ggml_cuda_get_physical_device(device);
++    cudaDeviceProp prop;
++    if (cudaGetDeviceProperties(&prop, physical_id) != cudaSuccess ||
++            !prop.canMapHostMemory || !prop.unifiedAddressing) {
++        return nullptr;
++    }
++
++    static ggml_backend_buffer_type ggml_backend_cuda_mapped_buffer_types[GGML_CUDA_MAX_DEVICES];
++    static bool initialized = false;
++
++    if (!initialized) {
++        for (int i = 0; i < ggml_backend_cuda_get_device_count(); i++) {
++            ggml_backend_cuda_mapped_buffer_types[i] = {
++                /* .iface    = */ ggml_backend_cuda_mapped_buffer_type_interface,
++                /* .device   = */ ggml_backend_reg_dev_get(ggml_backend_cuda_reg(), i),
++                /* .context  = */ new ggml_backend_cuda_buffer_type_context{i, GGML_CUDA_NAME + std::to_string(i) + "_Mapped"},
++            };
++        }
++        initialized = true;
++    }
++
++    return &ggml_backend_cuda_mapped_buffer_types[device];
++}
++#else
++static ggml_backend_buffer_type_t ggml_backend_cuda_mapped_buffer_type(int device) {
++    GGML_UNUSED(device);
++    return nullptr;
++}
++#endif // !defined(GGML_USE_HIP) && !defined(GGML_USE_MUSA)
++
+ // Communication context for multi-GPU AllReduce during tensor parallelism.
+ //
+ // Created once per meta backend instance.  Resources for the selected mode
+@@ -3078,7 +3204,8 @@ static bool ggml_backend_cuda_cpy_tensor_async(ggml_backend_t backend_src, ggml_
+         const int src_physical = ggml_cuda_get_physical_device(cuda_ctx_src->device);
+         const int dst_physical = ggml_cuda_get_physical_device(cuda_ctx_dst->device);
+         if (src_physical == dst_physical) {
+-            CUDA_CHECK(cudaMemcpyAsync(dst->data, src->data, ggml_nbytes(dst), cudaMemcpyDeviceToDevice, cuda_ctx_src->stream()));
++            const cudaMemcpyKind kind = ggml_cuda_memcpy_kind(buf_ctx_src->is_mapped || buf_ctx_dst->is_mapped, cudaMemcpyDeviceToDevice);
++            CUDA_CHECK(cudaMemcpyAsync(dst->data, src->data, ggml_nbytes(dst), kind, cuda_ctx_src->stream()));
+         } else {
+ #ifdef GGML_CUDA_NO_PEER_COPY
+             return false;
+@@ -3099,7 +3226,8 @@ static bool ggml_backend_cuda_cpy_tensor_async(ggml_backend_t backend_src, ggml_
+         CUDA_CHECK(cudaStreamWaitEvent(cuda_ctx_dst->stream(), cuda_ctx_src->copy_event, 0));
+     } else {
+         // src and dst are on the same backend
+-        CUDA_CHECK(cudaMemcpyAsync(dst->data, src->data, ggml_nbytes(dst), cudaMemcpyDeviceToDevice, cuda_ctx_src->stream()));
++        const cudaMemcpyKind kind = ggml_cuda_memcpy_kind(buf_ctx_src->is_mapped || buf_ctx_dst->is_mapped, cudaMemcpyDeviceToDevice);
++        CUDA_CHECK(cudaMemcpyAsync(dst->data, src->data, ggml_nbytes(dst), kind, cuda_ctx_src->stream()));
+     }
+     return true;
+ }
+@@ -3131,6 +3259,15 @@ static bool ggml_cuda_graph_check_compability(ggml_cgraph * cgraph) {
+         }
+ 
+         // [TAG_MUL_MAT_ID_CUDA_GRAPHS]
++        if (node->op == GGML_OP_FLASH_ATTN_EXT && node->src[1] && node->src[2]) {
++            ggml_backend_buffer_t kbuf = node->src[1]->view_src ? node->src[1]->view_src->buffer : node->src[1]->buffer;
++            ggml_backend_buffer_t vbuf = node->src[2]->view_src ? node->src[2]->view_src->buffer : node->src[2]->buffer;
++            if ((ggml_backend_buffer_is_cuda_mapped(kbuf) || ggml_backend_buffer_is_cuda_mapped(vbuf)) &&
++                    (node->src[5] == nullptr || node->src[0]->ne[1] > 1)) {
++                // mapped prefill reads back sparse row counts from device to size compact F16 tiles
++                use_cuda_graph = false;
++            }
++        }
+         if (node->op == GGML_OP_MUL_MAT_ID) {
+             const int cc = ggml_cuda_info().devices[ggml_cuda_get_device()].cc;
+             if (ggml_cuda_mul_mat_id_needs_sync(node, cc)) {
+@@ -4879,7 +5016,18 @@ static ggml_backend_feature * ggml_backend_cuda_get_features(ggml_backend_reg_t
+     GGML_UNUSED(reg);
+ }
+ 
++static ggml_backend_buffer_type_t ggml_backend_cuda_dev_mapped_buffer_type(ggml_backend_dev_t dev) {
++    if (!dev || !dev->context) {
++        return nullptr;
++    }
++    auto * dev_ctx = (ggml_backend_cuda_device_context *) dev->context;
++    return ggml_backend_cuda_mapped_buffer_type(dev_ctx->device);
++}
++
+ static void * ggml_backend_cuda_reg_get_proc_address(ggml_backend_reg_t reg, const char * name) {
++    if (strcmp(name, "ggml_backend_cuda_dev_mapped_buffer_type") == 0) {
++        return (void *)ggml_backend_cuda_dev_mapped_buffer_type;
++    }
+     GGML_UNUSED(reg);
+     if (strcmp(name, "ggml_backend_comm_init") == 0) {
+         return (void *)ggml_backend_cuda_comm_init;
+diff --git a/include/llama.h b/include/llama.h
+index 893602b1f..63113f8db 100644
+--- a/include/llama.h
++++ b/include/llama.h
+@@ -403,8 +403,9 @@ extern "C" {
+         ggml_backend_sched_eval_callback cb_eval;
+         void * cb_eval_user_data;
+ 
+-        enum ggml_type type_k; // data type for K cache [EXPERIMENTAL]
+-        enum ggml_type type_v; // data type for V cache [EXPERIMENTAL]
++        enum ggml_type type_k;   // data type for K cache [EXPERIMENTAL]
++        enum ggml_type type_v;   // data type for V cache [EXPERIMENTAL]
++        enum ggml_type type_idx; // data type for sparse-attention indexer K cache (GGML_TYPE_COUNT = same as type_k) [EXPERIMENTAL]
+ 
+         size_t moe_cache_size;      // device cache in bytes for the experts kept in host memory, split among the devices like the layers, 0 = disabled [EXPERIMENTAL]
+         float  moe_cache_cpu_share; // share of the MoE cache misses computed on the CPU instead of uploaded, 0 = all uploaded [EXPERIMENTAL]
+@@ -423,9 +424,10 @@ extern "C" {
+         bool swa_full;    // use full-size SWA cache (https://github.com/ggml-org/llama.cpp/pull/13194#issuecomment-2868343055)
+                           // NOTE: setting to false when n_seq_max > 1 can cause bad performance in some cases
+                           //       ref: https://github.com/ggml-org/llama.cpp/pull/13845#issuecomment-2924800573
+-        bool kv_unified;  // use a unified buffer across the input sequences when computing the attention
+-                          // try to disable when n_seq_max > 1 for improved performance when the sequences do not share a large prefix
+-                          // ref: https://github.com/ggml-org/llama.cpp/pull/14363
++        bool kv_unified;        // use a unified buffer across the input sequences when computing the attention
++                                // try to disable when n_seq_max > 1 for improved performance when the sequences do not share a large prefix
++                                // ref: https://github.com/ggml-org/llama.cpp/pull/14363
++        bool kv_offload_sparse; // store sparse-attention main KV in zero-copy host-mapped memory while keeping indexer/recurrent state on GPU [EXPERIMENTAL]
+ 
+         // [EXPERIMENTAL]
+         // backend sampler chain configuration (make sure the caller keeps the sampler chains alive)
+diff --git a/src/llama-context.cpp b/src/llama-context.cpp
+index 4485e4436..ff27e461d 100644
+--- a/src/llama-context.cpp
++++ b/src/llama-context.cpp
+@@ -208,10 +208,11 @@ llama_context::llama_context(
+     cparams.embeddings_nextn        = false;
+     cparams.embeddings_nextn_masked = false;
+     cparams.offload_kqv             = params.offload_kqv;
++    cparams.kv_offload_sparse       = params.kv_offload_sparse;
+     cparams.no_perf                 = params.no_perf;
+ 
+     // +1: id n_layer() taps the output of the last layer ("input" of the head)
+-    cparams.embeddings_layer_inp.resize(hparams.n_layer() + 1, false);
++    cparams.embeddings_layer_inp.resize(hparams.n_layer() + 1, LLAMA_LAYER_INPUT_NONE);
+     cparams.embeddings_layer_inp_dev = false;
+     cparams.embeddings_nextn_dev     = false;
+     cparams.ctx_state_src            = nullptr;
+@@ -518,12 +519,14 @@ llama_context::llama_context(
+     // init the memory module
+     if (!hparams.vocab_only) {
+         llama_memory_params params_mem = {
+-            /*.type_k    =*/ params.type_k,
+-            /*.type_v    =*/ params.type_v,
+-            /*.swa_full  =*/ params.swa_full,
+-            /*.ctx_type  =*/ cparams.ctx_type,
+-            /*.mem_other =*/ llama_get_memory(cparams.ctx_other),
+-            /*.no_alloc  =*/ model.no_alloc(),
++            /*.type_k            =*/ params.type_k,
++            /*.type_v            =*/ params.type_v,
++            /*.type_idx          =*/ params.type_idx,
++            /*.swa_full          =*/ params.swa_full,
++            /*.kv_offload_sparse =*/ params.kv_offload_sparse,
++            /*.ctx_type          =*/ cparams.ctx_type,
++            /*.mem_other         =*/ llama_get_memory(cparams.ctx_other),
++            /*.no_alloc          =*/ model.no_alloc(),
+         };
+ 
+         memory.reset(model.create_memory(params_mem, cparams));
+@@ -1437,12 +1440,12 @@ void llama_context::set_embeddings_nextn(bool value, bool masked) {
+     }
+ }
+ 
+-void llama_context::set_embeddings_layer_inp(uint32_t lid, bool enable) {
+-    LLAMA_LOG_DEBUG("%s: lid = %d, enable = %d\n", __func__, lid, enable);
++void llama_context::set_embeddings_layer_inp(uint32_t lid, llama_layer_input source) {
++    LLAMA_LOG_DEBUG("%s: lid = %u, source = %d\n", __func__, lid, source);
+ 
+     GGML_ASSERT(lid <= model.hparams.n_layer());
+ 
+-    cparams.embeddings_layer_inp[lid] = enable;
++    cparams.embeddings_layer_inp[lid] = source;
+ 
+     // note: without this reserve, the draft acceptance drops to zero. not sure why - this is unexpected
+     sched_need_reserve = true;
+@@ -1509,8 +1512,8 @@ void llama_context::layer_inp_dev_alloc() {
+     }
+ 
+     int64_t n_layer_inp = 0;
+-    for (bool enabled : cparams.embeddings_layer_inp) {
+-        n_layer_inp += enabled ? 1 : 0;
++    for (const auto source : cparams.embeddings_layer_inp) {
++        n_layer_inp += source != LLAMA_LAYER_INPUT_NONE;
+     }
+     if (n_layer_inp == 0) {
+         return;
+@@ -2686,8 +2689,8 @@ uint32_t llama_context::output_reserve(int32_t n_outputs) {
+         embd_nextn.size = (size_t) n_embd_out * n_batch;
+     }
+ 
+-    for (bool enabled : cparams.embeddings_layer_inp) {
+-        if (enabled && !cparams.embeddings_layer_inp_dev) {
++    for (const auto source : cparams.embeddings_layer_inp) {
++        if (source != LLAMA_LAYER_INPUT_NONE && !cparams.embeddings_layer_inp_dev) {
+             embd_layer_inp_float_count += (size_t) n_embd * n_batch;
+         }
+     }
+@@ -2759,7 +2762,7 @@ uint32_t llama_context::output_reserve(int32_t n_outputs) {
+     offset += embd_nextn.size * sizeof(float);
+ 
+     for (uint32_t il = 0; il < embd_layer_inp.size(); ++il) {
+-        if (cparams.embeddings_layer_inp[il] && !cparams.embeddings_layer_inp_dev) {
++        if (cparams.embeddings_layer_inp[il] != LLAMA_LAYER_INPUT_NONE && !cparams.embeddings_layer_inp_dev) {
+             embd_layer_inp[il] = buffer_view<float>{(float *) (base + offset), (size_t) n_embd * n_batch};
+             offset += embd_layer_inp[il].size * sizeof(float);
+         } else {
+@@ -2819,7 +2822,7 @@ bool llama_context::extract_layer_inputs(const llm_graph_result * res, size_t to
+         return extracted;
+     }
+     for (uint32_t il = 0; il < cparams.embeddings_layer_inp.size(); ++il) {
+-        if (!cparams.embeddings_layer_inp[il]) {
++        if (cparams.embeddings_layer_inp[il] == LLAMA_LAYER_INPUT_NONE) {
+             continue;
+         }
+         if (!embd_layer_inp[il].has_data()) {
+@@ -4484,6 +4487,7 @@ llama_context_params llama_context_default_params() {
+         /*.cb_eval_user_data           =*/ nullptr,
+         /*.type_k                      =*/ GGML_TYPE_F16,
+         /*.type_v                      =*/ GGML_TYPE_F16,
++        /*.type_idx                    =*/ GGML_TYPE_COUNT,
+         /*.moe_cache_size              =*/ 0,
+         /*.moe_cache_cpu_share         =*/ 0.0f,
+         /*.abort_callback              =*/ nullptr,
+@@ -4494,6 +4498,7 @@ llama_context_params llama_context_default_params() {
+         /*.op_offload                  =*/ true,
+         /*.swa_full                    =*/ true,
+         /*.kv_unified                  =*/ false,
++        /*.kv_offload_sparse           =*/ false,
+         /*.sampler                     =*/ nullptr,
+         /*.n_sampler                   =*/ 0,
+         /*.ctx_other                   =*/ nullptr,
+@@ -4544,7 +4549,7 @@ llama_context * llama_init_from_model(
+         return nullptr;
+     }
+ 
+-    const bool fp8_cache = params.type_k == GGML_TYPE_F8_E4M3 || params.type_v == GGML_TYPE_F8_E4M3;
++    const bool fp8_cache = params.type_k == GGML_TYPE_F8_E4M3 || params.type_v == GGML_TYPE_F8_E4M3 || params.type_idx == GGML_TYPE_F8_E4M3;
+     // Direct cache consumers do not use the shared attention scaling helpers.
+     if (fp8_cache && (model->hparams.is_mla() ||
+             model->arch == LLM_ARCH_DEEPSEEK32 ||
+@@ -4616,6 +4621,15 @@ llama_context * llama_init_from_model(
+         }
+     }
+ 
++    if (params.type_idx != GGML_TYPE_COUNT && ggml_is_quantized(params.type_idx) && model->hparams.indexer_head_size > 0) {
++        const uint32_t blck_size = ggml_blck_size(params.type_idx);
++        if (model->hparams.indexer_head_size % blck_size != 0) {
++            LLAMA_LOG_ERROR("%s: indexer K cache type %s with block size %u does not divide indexer_head_size=%u\n",
++                __func__, ggml_type_name(params.type_idx), blck_size, model->hparams.indexer_head_size);
++            return nullptr;
++        }
++    }
++
+     if (params.pooling_type != LLAMA_POOLING_TYPE_UNSPECIFIED &&
+         params.pooling_type != model->hparams.pooling_type) {
+         //user-specified pooling-type is different from the model default
+@@ -4800,7 +4814,27 @@ bool llama_supports_embd_row(const llama_context * ctx) {
+ }
+ 
+ void llama_set_embeddings_layer_inp(llama_context * ctx, uint32_t lid, bool value) {
+-    ctx->set_embeddings_layer_inp(lid, value);
++    ctx->set_embeddings_layer_inp(lid, value ? LLAMA_LAYER_INPUT_DEFAULT : LLAMA_LAYER_INPUT_NONE);
++}
++
++void llama_set_dflash_layer_inputs(llama_context * ctx, const llama_model * draft, llama_layer_input source) {
++    const auto & target = ctx->get_model();
++    const bool is_qwen4 = target.arch == LLM_ARCH_QWEN4EXP;
++    if (source == LLAMA_LAYER_INPUT_ATTN_MIX && !is_qwen4) {
++        throw std::runtime_error("DFlash attn_mix capture requires a Qwen4Exp target");
++    }
++
++    const uint32_t n_layer = target.hparams.n_layer();
++    for (const int32_t lid : draft->target_layer_ids) {
++        // Qwen4 exposes block inputs only. Other targets can also expose the input to the head.
++        if (lid < 0 || (uint32_t) lid > n_layer || (is_qwen4 && (uint32_t) lid == n_layer)) {
++            throw std::runtime_error(format("unsupported DFlash target layer %d for %s (%u blocks)",
++                        lid, target.arch_name().c_str(), n_layer));
++        }
++    }
++    for (const int32_t lid : draft->target_layer_ids) {
++        ctx->set_embeddings_layer_inp((uint32_t) lid, source);
++    }
+ }
+ 
+ void llama_set_nextn_layer_offset(llama_context * ctx, int32_t offset) {
+diff --git a/src/llama-context.h b/src/llama-context.h
+index e7ababe51..d953d7c85 100644
+--- a/src/llama-context.h
++++ b/src/llama-context.h
+@@ -123,7 +123,7 @@ struct llama_context {
+ 
+     void set_embeddings (bool value);
+     void set_embeddings_nextn(bool value, bool masked);
+-    void set_embeddings_layer_inp(uint32_t lid, bool enable);
++    void set_embeddings_layer_inp(uint32_t lid, llama_layer_input source);
+     void set_embeddings_layer_inp_dev(bool value);
+ 
+     // whether decode accepts entries whose embd is a row of ctx_other's layer input device buffer
+diff --git a/src/llama-cparams.h b/src/llama-cparams.h
+index d1e7e1284..171d9382c 100644
+--- a/src/llama-cparams.h
++++ b/src/llama-cparams.h
+@@ -1,6 +1,6 @@
+ #pragma once
+ 
+-#include "llama.h"
++#include "llama-ext.h"
+ 
+ #include <cstdint>
+ #include <vector>
+@@ -51,6 +51,7 @@ struct llama_cparams {
+     bool no_perf;
+     bool op_offload;
+     bool kv_unified;
++    bool kv_offload_sparse;  // store sparse-attention main KV in zero-copy host-mapped memory
+     bool kv_quantized;       // quantized K or V cache: the cache may rotate Q/K/V and the attention output
+     bool pipeline_parallel;
+     bool training;           // set by llama_opt_init()
+@@ -59,7 +60,7 @@ struct llama_cparams {
+     size_t moe_cache_size;
+     float  moe_cache_cpu_share;
+ 
+-    std::vector<bool> embeddings_layer_inp; // [n_layer()] extract input embeddings for layer
++    std::vector<llama_layer_input> embeddings_layer_inp; // [n_layer()] extract input embeddings for layer
+     bool embeddings_layer_inp_dev; // write enabled layer inputs to a device buffer instead of host
+     bool embeddings_nextn_dev;     // write the unmasked h_nextn rows to a device buffer instead of host, see llama_set_embeddings_nextn_dev()
+ 
+diff --git a/src/llama-ext.h b/src/llama-ext.h
+index 2dbe9fa2d..7d1412cdf 100644
+--- a/src/llama-ext.h
++++ b/src/llama-ext.h
+@@ -35,6 +35,18 @@ LLAMA_API bool llama_arch_supports_mixed_batch(llm_arch arch);
+ // FIXME temporary function for better error messages
+ LLAMA_API bool llama_arch_supports_save(llm_arch arch);
+ 
++enum llama_layer_input : uint8_t {
++    LLAMA_LAYER_INPUT_NONE,
++    LLAMA_LAYER_INPUT_DEFAULT,
++    LLAMA_LAYER_INPUT_ATTN_MIX,
++};
++
++// Fallback for DFlash2 checkpoints that predate declared capture sources.
++LLAMA_API llama_layer_input llama_model_dflash2_default_layer_input(const llama_model * target);
++
++// Enable the chosen source at each target layer requested by the draft.
++LLAMA_API void llama_set_dflash_layer_inputs(llama_context * ctx, const llama_model * draft, llama_layer_input source);
++
+ // Reserve a new compute graph. It is valid until the next call to llama_graph_reserve.
+ LLAMA_API struct ggml_cgraph * llama_graph_reserve(
+         struct llama_context * ctx,
+diff --git a/src/llama-graph.cpp b/src/llama-graph.cpp
+index a18beb3cc..20c5064be 100644
+--- a/src/llama-graph.cpp
++++ b/src/llama-graph.cpp
+@@ -1686,7 +1686,7 @@ void llm_graph_result::set_outputs(const llm_graph_params & params) {
+     {
+         const auto & embeddings_layer_inp = params.cparams.embeddings_layer_inp;
+         for (size_t il = 0; il < embeddings_layer_inp.size() && !params.cparams.embeddings_layer_inp_dev; ++il) {
+-            if (embeddings_layer_inp[il]) {
++            if (embeddings_layer_inp[il] != LLAMA_LAYER_INPUT_NONE) {
+                 GGML_ASSERT(t_layer_inp[il] != nullptr && "layer input tensor is null");
+                 ggml_set_output(t_layer_inp[il]);
+             }
+@@ -4723,7 +4723,7 @@ void llm_graph_context::build_layer_inp_dev() const {
+     // row layout: [layer_0 | layer_1 | ...] in ascending layer id order
+     int64_t col = 0;
+     for (size_t il = 0; il < cparams.embeddings_layer_inp.size(); ++il) {
+-        if (!cparams.embeddings_layer_inp[il]) {
++        if (cparams.embeddings_layer_inp[il] == LLAMA_LAYER_INPUT_NONE) {
+             continue;
+         }
+ 
+diff --git a/src/llama-kv-cache.cpp b/src/llama-kv-cache.cpp
+index 80742ed2f..544403463 100644
+--- a/src/llama-kv-cache.cpp
++++ b/src/llama-kv-cache.cpp
+@@ -80,7 +80,8 @@ llama_kv_cache::llama_kv_cache(
+     const  layer_reuse_cb & reuse,
+     const  layer_share_cb & share,
+                const char * name_tag,
+-                     bool   is_indexer) :
++                     bool   is_indexer,
++                     bool   offload_mapped) :
+     model(model), hparams(hparams), v_trans(v_trans),
+     n_seq_max(n_seq_max), n_stream(unified ? 1 : n_seq_max), n_swa(n_swa), is_indexer(is_indexer),
+     attn_rot_bufs(no_alloc), swa_type(swa_type), ctxs_bufs(no_alloc),
+@@ -109,8 +110,24 @@ llama_kv_cache::llama_kv_cache(
+     };
+     std::map<ggml_backend_buffer_type_t, ggml_context_ptr, ggml_backend_buft_comparator> ctx_map;
+ 
+-    // create a context for each buffer type
+-    auto ctx_for_buft = [&](ggml_backend_buffer_type_t buft) -> ggml_context * {
++    // create one context per buffer type, or per layer for mapped host KV to stay under WDDM per-allocation caps
++    std::vector<std::pair<ggml_backend_buffer_type_t, ggml_context_ptr>> mapped_ctxs;
++    bool warned_no_mapped = false;
++
++    auto ctx_for_buft = [&](ggml_backend_buffer_type_t buft, bool separate_ctx) -> ggml_context * {
++        if (separate_ctx) {
++            ggml_init_params params = {
++                /*.mem_size   =*/ size_t(2u*(1 + n_stream)*2u*ggml_tensor_overhead()),
++                /*.mem_buffer =*/ NULL,
++                /*.no_alloc   =*/ true,
++            };
++            ggml_context * ctx = ggml_init(params);
++            if (!ctx) {
++                return nullptr;
++            }
++            mapped_ctxs.emplace_back(buft, ctx);
++            return ctx;
++        }
+         auto it = ctx_map.find(buft);
+         if (it == ctx_map.end()) {
+             ggml_init_params params = {
+@@ -213,16 +230,32 @@ llama_kv_cache::llama_kv_cache(
+ 
+         ggml_backend_buffer_type_t buft = ggml_backend_cpu_buffer_type();
+ 
++        bool is_mapped_layer = false;
+         if (offload) {
+             auto * dev = model.dev_layer(il);
+             buft = ggml_backend_dev_buffer_type(dev);
+-
+             dev_name = ggml_backend_dev_name(dev);
++
++            if (offload_mapped && dev) {
++                using fn_dev_mapped_buft_t = ggml_backend_buffer_type_t (*)(ggml_backend_dev_t);
++                auto * reg = ggml_backend_dev_backend_reg(dev);
++                auto fn = reg ? (fn_dev_mapped_buft_t) ggml_backend_reg_get_proc_address(reg, "ggml_backend_cuda_dev_mapped_buffer_type") : nullptr;
++                ggml_backend_buffer_type_t mapped_buft = fn ? fn(dev) : nullptr;
++                if (mapped_buft) {
++                    buft = mapped_buft;
++                    dev_name = ggml_backend_buft_name(buft);
++                    is_mapped_layer = true;
++                } else if (!warned_no_mapped) {
++                    LLAMA_LOG_WARN("%s: backend device %s does not support zero-copy mapped KV buffers; falling back to device VRAM\n",
++                            __func__, dev_name);
++                    warned_no_mapped = true;
++                }
++            }
+         }
+ 
+         LLAMA_LOG_DEBUG("%s: layer %3d: dev = %s\n", __func__, il, dev_name);
+ 
+-        ggml_context * ctx = ctx_for_buft(buft);
++        ggml_context * ctx = ctx_for_buft(buft, is_mapped_layer);
+         if (!ctx) {
+             throw std::runtime_error("failed to create ggml context for kv cache");
+         }
+@@ -279,6 +312,17 @@ llama_kv_cache::llama_kv_cache(
+ 
+         LLAMA_LOG_INFO("%s: %10s KV buffer size = %8.2f MiB\n", __func__, ggml_backend_buffer_name(buf), ggml_backend_buffer_get_size(buf)/1024.0/1024.0);
+     }
++    if (!mapped_ctxs.empty()) {
++        size_t total_mapped = 0;
++        const char * mapped_name = "CUDA_Mapped";
++        for (auto & [buft, ctx] : mapped_ctxs) {
++            ggml_backend_buffer_t buf = ctxs_bufs.emplace(std::move(ctx), buft, "kv cache mapped");
++            total_mapped += ggml_backend_buffer_get_size(buf);
++            mapped_name = ggml_backend_buffer_name(buf);
++        }
++        LLAMA_LOG_INFO("%s: %10s KV buffer size = %8.2f MiB (%zu per-layer pinned host buffers, 0 MiB VRAM)\n",
++                __func__, mapped_name, total_mapped/1024.0/1024.0, mapped_ctxs.size());
++    }
+ 
+     {
+         const size_t memory_size_k = size_k_bytes();
+diff --git a/src/llama-kv-cache.h b/src/llama-kv-cache.h
+index acff46e19..7fd897b34 100644
+--- a/src/llama-kv-cache.h
++++ b/src/llama-kv-cache.h
+@@ -116,7 +116,9 @@ public:
+         // a model can hold more than one cache, so the tensor names have to stay unique
+                  const char *   name_tag = "",
+         // lightning indexer keys are rotated with the indexer RoPE parameters
+-                       bool   is_indexer = false);
++                       bool   is_indexer = false,
++        // allocate K/V tensors in zero-copy host-mapped device memory (per-layer buffers) when supported
++                       bool   offload_mapped = false);
+ 
+     ~llama_kv_cache() = default;
+ 
+diff --git a/src/llama-memory-hybrid-idx.cpp b/src/llama-memory-hybrid-idx.cpp
+index 3866d5980..61874c4fa 100644
+--- a/src/llama-memory-hybrid-idx.cpp
++++ b/src/llama-memory-hybrid-idx.cpp
+@@ -39,14 +39,16 @@ llama_memory_hybrid_idx::llama_memory_hybrid_idx(
+                             /* layer filters */
+     const layer_filter_cb & filter_attn,
+     const layer_filter_cb & filter_recr,
+-    const layer_filter_cb & filter_idx) :
++    const layer_filter_cb & filter_idx,
++                ggml_type   type_idx,
++                     bool   offload_attn_mapped) :
+     llama_memory_hybrid(
+         model,
+         no_alloc,
+         type_k, type_v, v_trans, kv_size, n_swa, swa_type,
+         type_r, type_s, rs_size,
+         n_seq_max, n_rs_seq, rs_replay, offload, unified,
+-        filter_attn, filter_recr),
++        filter_attn, filter_recr, offload_attn_mapped),
+     hparams_idx(model.hparams),
+     mem_idx(filter_idx == nullptr ? nullptr : [&] {
+         // MQA with a single key head of indexer_head_size, as llama_kv_cache_dsa shapes its own
+@@ -63,10 +65,12 @@ llama_memory_hybrid_idx::llama_memory_hybrid_idx(
+         hparams_idx.n_embd_head_k_mla_impl = model.hparams.indexer_head_size;
+         hparams_idx.n_embd_head_v_mla_impl = model.hparams.indexer_head_size;
+ 
+-        LLAMA_LOG_INFO("%s: creating indexer KV cache, size = %u cells\n", __func__, kv_size);
++        const ggml_type idx_type_k = (type_idx != GGML_TYPE_COUNT) ? type_idx : type_k;
++
++        LLAMA_LOG_INFO("%s: creating indexer KV cache, size = %u cells, type = %s\n", __func__, kv_size, ggml_type_name(idx_type_k));
+ 
+         return new llama_kv_cache(
+-            model, no_alloc, hparams_idx, type_k, type_v, v_trans, offload, unified,
++            model, no_alloc, hparams_idx, idx_type_k, type_v, v_trans, offload, unified,
+             kv_size, n_seq_max, n_swa, swa_type,
+             nullptr, filter_idx, nullptr, nullptr, "idx_");
+     }()) {}
+diff --git a/src/llama-memory-hybrid-idx.h b/src/llama-memory-hybrid-idx.h
+index ebd082ab5..1428ade27 100644
+--- a/src/llama-memory-hybrid-idx.h
++++ b/src/llama-memory-hybrid-idx.h
+@@ -40,7 +40,9 @@ public:
+     const layer_filter_cb & filter_attn,
+     const layer_filter_cb & filter_recr,
+                             /* the indexer cache exists only if this is given */
+-    const layer_filter_cb & filter_idx);
++    const layer_filter_cb & filter_idx,
++                ggml_type   type_idx = GGML_TYPE_COUNT,
++                     bool   offload_attn_mapped = false);
+ 
+     // Defined out of line because kpool_layout is incomplete here.
+     ~llama_memory_hybrid_idx();
+diff --git a/src/llama-memory-hybrid.cpp b/src/llama-memory-hybrid.cpp
+index a93e256b0..ecce5224e 100644
+--- a/src/llama-memory-hybrid.cpp
++++ b/src/llama-memory-hybrid.cpp
+@@ -30,7 +30,8 @@ llama_memory_hybrid::llama_memory_hybrid(
+                      bool   unified,
+                             /* layer filters */
+     const layer_filter_cb & filter_attn,
+-    const layer_filter_cb & filter_recr) :
++    const layer_filter_cb & filter_recr,
++                     bool   offload_attn_mapped) :
+     hparams(model.hparams),
+     mem_attn(new llama_kv_cache(
+         model,
+@@ -50,7 +51,10 @@ llama_memory_hybrid::llama_memory_hybrid(
+             [&](int32_t il) { return !hparams.is_recr(il); }
+             : filter_attn,
+         nullptr,
+-        nullptr
++        nullptr,
++        "",
++        false,
++        offload_attn_mapped
+     )),
+     mem_recr(new llama_memory_recurrent(
+         model,
+diff --git a/src/llama-memory-hybrid.h b/src/llama-memory-hybrid.h
+index b4df21f15..8d8680a5d 100644
+--- a/src/llama-memory-hybrid.h
++++ b/src/llama-memory-hybrid.h
+@@ -40,7 +40,8 @@ public:
+                      bool   unified,
+                             /* layer filters */
+     const layer_filter_cb & filter_attn = nullptr,
+-    const layer_filter_cb & filter_recr = nullptr);
++    const layer_filter_cb & filter_recr = nullptr,
++                     bool   offload_attn_mapped = false);
+ 
+     ~llama_memory_hybrid() = default;
+ 
+diff --git a/src/llama-memory.h b/src/llama-memory.h
+index 37d01ed11..3fd9df87f 100644
+--- a/src/llama-memory.h
++++ b/src/llama-memory.h
+@@ -19,10 +19,14 @@ struct llama_memory_params {
+     // kv cache
+     ggml_type type_k;
+     ggml_type type_v;
++    ggml_type type_idx;
+ 
+     // use full-size SWA cache
+     bool swa_full;
+ 
++    // keep sparse-attention main KV in zero-copy host-mapped memory
++    bool kv_offload_sparse;
++
+     llama_context_type ctx_type;
+ 
+     llama_memory_t mem_other;
+diff --git a/src/llama-model.cpp b/src/llama-model.cpp
+index fc63dcead..dab245ff3 100644
+--- a/src/llama-model.cpp
++++ b/src/llama-model.cpp
+@@ -3236,7 +3236,9 @@ llama_memory_i * llama_model::create_memory(const llama_memory_params & params,
+                     /* unified           */ cparams.kv_unified,
+                     /* filter_attn       */ std::move(filter_attn),
+                     /* filter_recr       */ std::move(filter_recr),
+-                    /* filter_idx        */ std::move(filter_idx));
++                    /* filter_idx        */ std::move(filter_idx),
++                    /* type_idx          */ params.type_idx,
++                    /* offload_mapped    */ params.kv_offload_sparse);
+             } break;
+         case LLM_ARCH_MOSHI:
+             {
+@@ -3546,7 +3548,9 @@ llama_memory_i * llama_model::create_memory(const llama_memory_params & params,
+                             /* unified           */ cparams.kv_unified,
+                             /* filter_attn       */ std::move(filter_attn),
+                             /* filter_recr       */ std::move(filter_recr),
+-                            /* filter_idx        */ std::move(filter_idx));
++                            /* filter_idx        */ std::move(filter_idx),
++                            /* type_idx          */ params.type_idx,
++                            /* offload_mapped    */ params.kv_offload_sparse);
+                     } else {
+                         res = new llama_memory_hybrid(
+                             /* model             */ *this,
+@@ -3775,6 +3779,14 @@ llama_dflash_variant llama_model_dflash_variant(const llama_model * model) {
+     return LLAMA_DFLASH_VARIANT_NONE;
+ }
+ 
++llama_layer_input llama_model_dflash2_default_layer_input(const llama_model * target) {
++    // The original RadixArk Qwen4-35B-A3B checkpoint was trained on the input to attention.
++    if (target->arch == LLM_ARCH_QWEN4EXP && target->type == LLM_TYPE_35B_A3B) {
++        return LLAMA_LAYER_INPUT_ATTN_MIX;
++    }
++    return LLAMA_LAYER_INPUT_DEFAULT;
++}
++
+ int32_t llama_model_dflash_selector_top_k(const llama_model * model) {
+     return model->hparams.dflash_selector_top_k;
+ }
+diff --git a/src/models/models.h b/src/models/models.h
+index ebb1f2113..d3bf6cf51 100644
+--- a/src/models/models.h
++++ b/src/models/models.h
+@@ -3191,6 +3191,7 @@ struct llama_model_qwen4exp : public llama_model_base {
+                     ggml_tensor * k_cur,
+                     ggml_tensor * v_cur,
+                     ggml_tensor * sel,
++                    ggml_tensor * kv_rows,
+                         int64_t   n_sel,
+                           float   kq_scale,
+                             int   il);
+@@ -3199,12 +3200,14 @@ struct llama_model_qwen4exp : public llama_model_base {
+         llm_graph_input_kpool * build_inp_kpool(const llama_memory_hybrid_idx_context * mctx_hyb);
+ 
+         // QSA: the additive mask [n_kv, n_tokens] of the top blocks and the tail
++        // (or compact [n_sel_pad, 1] mask + out_kv_rows for single-token decode when kv_offload_sparse is enabled)
+         ggml_tensor * build_qsa_sel(
+   const llama_memory_hybrid_idx_context * mctx_hyb,
+           llm_graph_input_kpool * inp_kpool,
+                     ggml_tensor * cur,
+                     ggml_tensor * inp_pos,
+-                            int   il);
++                            int   il,
++                  ggml_tensor **  out_kv_rows = nullptr);
+ 
+         ggml_tensor * build_layer_attn_linear(
+              llm_graph_input_rs * inp,
+diff --git a/src/models/qwen4exp.cpp b/src/models/qwen4exp.cpp
+index 83c00b2ff..5c0f91ac8 100644
+--- a/src/models/qwen4exp.cpp
++++ b/src/models/qwen4exp.cpp
+@@ -505,7 +505,8 @@ llama_model_qwen4exp::graph::graph(const llm_graph_params & params) :
+     ggml_build_forward_expand(gf, res_hc);
+ 
+     for (int il = 0; il < n_layer; ++il) {
+-        if ((size_t) il < cparams.embeddings_layer_inp.size() && cparams.embeddings_layer_inp[il]) {
++        if ((size_t) il < cparams.embeddings_layer_inp.size() &&
++            cparams.embeddings_layer_inp[il] == LLAMA_LAYER_INPUT_DEFAULT) {
+             res->t_layer_inp[il] = hc_stream_mean(ctx0, res_hc);
+             cb(res->t_layer_inp[il], "layer_inp", il);
+             ggml_build_forward_expand(gf, res->t_layer_inp[il]);
+@@ -523,6 +524,11 @@ llama_model_qwen4exp::graph::graph(const llm_graph_params & params) :
+                 model.layers[il].hc_attn_down_inject,
+                 il);
+         ggml_tensor * cur = attn_mix.cur;
++        if ((size_t) il < cparams.embeddings_layer_inp.size() &&
++            cparams.embeddings_layer_inp[il] == LLAMA_LAYER_INPUT_ATTN_MIX) {
++            res->t_layer_inp[il] = cur;
++            cb(cur, "layer_inp", il);
++        }
+ 
+         ggml_build_forward_expand(gf, cur);
+ 
+@@ -827,7 +833,8 @@ ggml_tensor * llama_model_qwen4exp::graph::build_qsa_sel(
+         llm_graph_input_kpool *                 inp_kpool,
+         ggml_tensor *                           cur,
+         ggml_tensor *                           inp_pos,
+-        int                                     il) {
++        int                                     il,
++        ggml_tensor **                          out_kv_rows) {
+     const llama_kv_cache_context * mctx_idx = mctx_hyb->get_idx();
+ 
+     const int64_t idx_dim = hparams.indexer_head_size;
+@@ -893,6 +900,53 @@ ggml_tensor * llama_model_qwen4exp::graph::build_qsa_sel(
+     // flash attention requires an f16 mask
+     const ggml_type type_mask = cparams.flash_attn ? GGML_TYPE_F16 : GGML_TYPE_F32;
+ 
++    // emit compact kv_rows (padded to FATTN_KQ_STRIDE=256) on single-token decode so CUDA can gather mapped KV once
++    if (out_kv_rows != nullptr && cparams.kv_offload_sparse && n_tokens == 1 && cparams.flash_attn) {
++        // ggml_top_k order is unspecified; sort pool ids ascending so attention reduction is deterministic
++        GGML_ASSERT(n_pool <= (INT64_C(1) << 24));
++        ggml_tensor * top_k_ord = ggml_argsort(ctx0, ggml_cast(ctx0, top_k, GGML_TYPE_F32), GGML_SORT_ORDER_ASC);
++        ggml_tensor * top_k_sorted = ggml_reshape_2d(ctx0,
++                ggml_get_rows(ctx0, ggml_reshape_3d(ctx0, top_k, 1, n_top_pool, n_tokens), top_k_ord),
++                n_top_pool, n_tokens);
++
++        ggml_tensor * sel_idx = ggml_get_rows(ctx0, inp_kpool->pool_idxs,
++                ggml_reshape_1d(ctx0, top_k_sorted, n_top_pool*n_tokens)); // [kpool, n_top_pool]
++        sel_idx = ggml_reshape_2d(ctx0, sel_idx, kpool*n_top_pool, n_tokens);
++        sel_idx = ggml_concat(ctx0, sel_idx, inp_kpool->tail_idxs, 0); // [n_sel, 1]
++        const int64_t n_sel = sel_idx->ne[0];
++        const int64_t n_kv  = inp_kpool->n_kv;
++
++        ggml_tensor * top_score = ggml_get_rows(ctx0, ggml_reshape_3d(ctx0, score, 1, n_pool, n_tokens), top_k_sorted);
++        ggml_tensor * live_pool = ggml_clamp(ctx0, ggml_scale_bias(ctx0, top_score, 1.0f, 1.0f), 0.0f, 1.0f);
++        live_pool = ggml_reshape_2d(ctx0, ggml_repeat_4d(ctx0, live_pool, kpool, n_top_pool, n_tokens, 1), kpool*n_top_pool, n_tokens);
++
++        ggml_tensor * live_tail = ggml_cast(ctx0, inp_kpool->tail_idxs, GGML_TYPE_F32);
++        live_tail = ggml_clamp(ctx0, ggml_scale_bias(ctx0, live_tail, -1.0f, (float) n_kv), 0.0f, 1.0f);
++        ggml_tensor * live = ggml_concat(ctx0, live_pool, live_tail, 0); // [n_sel, 1], strictly 0.0 or 1.0
++
++        ggml_tensor * safe_idx_f = ggml_mul(ctx0, ggml_cast(ctx0, sel_idx, GGML_TYPE_F32), live);
++        // live=1 -> 0.0f -> 0.0h; live=0 -> -1e9f -> -inf in IEEE-754 F16
++        ggml_tensor * mask_f16 = ggml_cast(ctx0, ggml_scale_bias(ctx0, live, 1e9f, -1e9f), GGML_TYPE_F16);
++
++        // Pad to multiple of FATTN_KQ_STRIDE (256) so the vec flash-attention kernel with kv_rows is eligible
++        const int64_t n_sel_pad = std::max<int64_t>(256, ((n_sel + 255) / 256) * 256);
++        if (n_sel_pad > n_sel) {
++            const int64_t n_pad = n_sel_pad - n_sel;
++            ggml_tensor * pad_idx_f = ggml_fill(ctx0, ggml_new_tensor_2d(ctx0, GGML_TYPE_F32, n_pad, 1), 0.0f);
++            safe_idx_f = ggml_concat(ctx0, safe_idx_f, pad_idx_f, 0);
++
++            ggml_tensor * pad_mask = ggml_fill(ctx0, ggml_new_tensor_2d(ctx0, GGML_TYPE_F16, n_pad, 1), -INFINITY);
++            mask_f16 = ggml_concat(ctx0, mask_f16, pad_mask, 0);
++        }
++
++        ggml_tensor * kv_rows = ggml_cast(ctx0, safe_idx_f, GGML_TYPE_I32); // contiguous [n_sel_pad, 1]
++        cb(kv_rows, "indexer_kv_rows", il);
++        cb(mask_f16, "indexer_sel_compact", il);
++
++        *out_kv_rows = kv_rows;
++        return mask_f16;
++    }
++
+     // keep the cells of the live picked pools and the tail, -inf elsewhere
+     // all retained cells are in the token's sequence, so the kq_mask is not needed
+     if (cparams.fused_top_k_mask) {
+@@ -966,6 +1020,7 @@ ggml_tensor * llama_model_qwen4exp::graph::build_attn_qsa(
+         ggml_tensor *             k_cur,
+         ggml_tensor *             v_cur,
+         ggml_tensor *             sel,
++        ggml_tensor *             kv_rows,
+         int64_t                   n_sel,
+         float                     kq_scale,
+         int                       il) {
+@@ -1004,6 +1059,21 @@ ggml_tensor * llama_model_qwen4exp::graph::build_attn_qsa(
+ 
+     // the selection replaces the kq_mask: split it into the streams of the K view
+     const int64_t n_stream = k->ne[3];
++    if (kv_rows != nullptr) {
++        GGML_ASSERT(n_stream == 1 && sel->ne[0] == kv_rows->ne[0] && sel->ne[1] == 1);
++        sel = ggml_reshape_4d(ctx0, sel, sel->ne[0], 1, 1, 1);
++        cb(sel, "kq_mask_qsa", il);
++
++        ggml_tensor * cur = build_attn_mha(q, k, v, sel, kv_rows, nullptr, nullptr, nullptr, nullptr, 0, kq_scale, il);
++        cb(cur, "kqv_out", il);
++
++        if (inp->self_v_rot[il]) {
++            cur = llama_mul_mat_hadamard(ctx0, cur, inp->self_v_rot[il]);
++        }
++
++        return cur;
++    }
++
+     GGML_ASSERT(sel->ne[0] == k->ne[2] && sel->ne[1] % n_stream == 0);
+     sel = ggml_reshape_4d(ctx0, sel, sel->ne[0], sel->ne[1]/n_stream, 1, n_stream);
+     cb(sel, "kq_mask_qsa", il);
+@@ -1031,8 +1101,10 @@ ggml_tensor * llama_model_qwen4exp::graph::build_layer_attn(
+ 
+     // indexer reads the same block input as q/k/v; no cache or no ratio means dense
+     const bool qsa = inp_kpool != nullptr && hparams.dsv4_compress_ratios[il] > 0;
++    const bool single_stream = cparams.kv_unified || cparams.n_seq_max == 1;
+ 
+-    ggml_tensor * sel = qsa ? build_qsa_sel(mctx_hyb, inp_kpool, cur, inp_pos, il) : nullptr;
++    ggml_tensor * qsa_kv_rows = nullptr;
++    ggml_tensor * sel = qsa ? build_qsa_sel(mctx_hyb, inp_kpool, cur, inp_pos, il, single_stream ? &qsa_kv_rows : nullptr) : nullptr;
+ 
+     // Each query head packs the query and gate together.
+     auto [Qcur_full, Kcur, Vcur] = build_qkv(model.layers[il], cur,
+@@ -1076,7 +1148,7 @@ ggml_tensor * llama_model_qwen4exp::graph::build_layer_attn(
+     const float kq_scale = hparams.f_attention_scale == 0.0f ? 1.0f / sqrtf(float(n_embd_head)) : hparams.f_attention_scale;
+ 
+     if (sel) {
+-        cur = build_attn_qsa(inp, Qcur, Kcur, Vcur, sel, inp_kpool->n_sel, kq_scale, il);
++        cur = build_attn_qsa(inp, Qcur, Kcur, Vcur, sel, qsa_kv_rows, inp_kpool->n_sel, kq_scale, il);
+     } else {
+         cur = build_attn(inp,
+                     nullptr, nullptr,
+diff --git a/tools/server/server-context.cpp b/tools/server/server-context.cpp
+index 65a1077ad..5c0d3a61e 100644
+--- a/tools/server/server-context.cpp
++++ b/tools/server/server-context.cpp
+@@ -3844,6 +3844,20 @@ private:
+         std::vector<server_slot *> generating;
+         std::vector<server_slot *> drafting;
+ 
++        // with --spec-busy-max, start new drafts only while few slots are busy: on a busy server the slots already
++        // fill the batch, and on a MoE each drafted token loads its own experts, so drafting costs throughput there
++        int n_busy = 0;
++        iterate(slots, [&](server_slot & slot) {
++            if (slot.is_processing()) {
++                n_busy++;
++            }
++            if (spec) {
++                common_speculative_get_draft_params(spec.get(), slot.id).skip_catchup = false;
++            }
++        });
++        const int32_t n_busy_max = params_base.speculative.n_busy_max;
++        const bool spec_allowed = n_busy_max <= 0 || n_busy <= n_busy_max;
++
+         // determine which slots are generating and drafting
+         iterate(slots, [&](server_slot & slot) {
+             if (slot.state != SLOT_STATE_GENERATING || slot.task->type == SERVER_TASK_TYPE_TTS || slot.task->type == SERVER_TASK_TYPE_REALTIME) {
+@@ -3869,7 +3883,13 @@ private:
+                 const bool use_ckpt_tgt = ctx_tgt_seq_rm_type == COMMON_CONTEXT_SEQ_RM_TYPE_FULL;
+                 const bool use_ckpt_dft = ctx_dft_seq_rm_type == COMMON_CONTEXT_SEQ_RM_TYPE_FULL;
+ 
+-                const int n_draft_max = slot.get_n_draft_max();
++                // a draft that is already in flight finishes normally
++                const int n_draft_max = (spec_allowed || !slot.spec_draft.empty()) ? slot.get_n_draft_max() : 0;
++
++                // a slot that does not draft while busy also skips the drafter catch-up
++                if (!spec_allowed && n_draft_max <= 0 && slot.spec_draft.empty()) {
++                    common_speculative_get_draft_params(spec.get(), slot.id).skip_catchup = true;
++                }
+ 
+                 if (n_draft_max > 0) {
+                     GGML_ASSERT(slot.can_speculate());
+diff --git a/tools/server/tests/unit/test_speculative.py b/tools/server/tests/unit/test_speculative.py
+index 82e97f5d0..1cffae808 100644
+--- a/tools/server/tests/unit/test_speculative.py
++++ b/tools/server/tests/unit/test_speculative.py
+@@ -283,3 +283,38 @@ def test_mtp_draft_matches_target():
+     assert res.status_code == 200
+     assert res.body["timings"]["draft_n"] > 0
+     assert res.body["tokens"] == tokens_no_draft
++
++
++def test_mtp_busy_max_matches_target():
++    # with --spec-busy-max 1 two parallel requests do not draft and skip the drafter catch-up
++    # the long request drafts again when the short one is done, greedy tokens must still match the target
++    global server
++    server = ServerPreset.small_test()
++    server.n_slots = 2
++    prompt = "<|im_start|>user\nList three colors.<|im_end|>\n<|im_start|>assistant\n"
++    req_long  = {"prompt": prompt, "n_predict": 64, "temperature": 0.0, "top_k": 1, "return_tokens": True}
++    req_short = {"prompt": prompt, "n_predict": 8,  "temperature": 0.0, "top_k": 1, "return_tokens": True}
++
++    server.start()
++    res = server.make_request("POST", "/completion", data=req_long)
++    assert res.status_code == 200
++    tokens_no_draft = res.body["tokens"]
++    server.stop()
++
++    server.spec_type = "draft-mtp"
++    server.spec_busy_max = 1
++    server.start()
++    results = parallel_function_calls([
++        (server.make_request, ("POST", "/completion", req_long)),
++        (server.make_request, ("POST", "/completion", req_short)),
++    ])
++    for res in results:
++        assert res.status_code == 200
++    assert results[0].body["tokens"] == tokens_no_draft
++    assert results[1].body["tokens"] == tokens_no_draft[:8]
++
++    # a request alone on the server drafts as usual
++    res = server.make_request("POST", "/completion", data=req_long)
++    assert res.status_code == 200
++    assert res.body["timings"]["draft_n"] > 0
++    assert res.body["tokens"] == tokens_no_draft
+diff --git a/tools/server/tests/utils.py b/tools/server/tests/utils.py
+index ff7158362..17c802fe6 100644
+--- a/tools/server/tests/utils.py
++++ b/tools/server/tests/utils.py
+@@ -112,6 +112,7 @@ class ServerProcess:
+     spec_draft_n_max: int | None = None
+     spec_draft_n_ubatch: int | None = None
+     spec_draft_n_gpu_layer: int | None = None
++    spec_busy_max: int | None = None
+     spec_synth_len: float | None = None
+     spec_synth_rates: List[float] | None = None
+     no_ui: bool | None = None
+@@ -283,6 +284,8 @@ class ServerProcess:
+             server_args.extend(["--spec-draft-n-ubatch", self.spec_draft_n_ubatch])
+         if self.spec_draft_n_gpu_layer:
+             server_args.extend(["--spec-draft-ngl", self.spec_draft_n_gpu_layer])
++        if self.spec_busy_max is not None:
++            server_args.extend(["--spec-busy-max", self.spec_busy_max])
+         if self.spec_synth_len is not None:
+             server_args.extend(["--spec-synth-len", self.spec_synth_len])
+         if self.spec_synth_rates is not None:

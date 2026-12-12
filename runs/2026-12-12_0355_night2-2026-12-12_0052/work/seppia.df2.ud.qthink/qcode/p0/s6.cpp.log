@@ -1,0 +1,27 @@
+s6.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s6.cpp(47): error C2039: 'find' n'est pas membre de 'std::vector<std::pair<K,std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>>,std::allocator<std::pair<K,std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>>>>'
+        with
+        [
+            K=int,
+            _Ty=std::pair<int,int>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(459): note: voir la déclaration de 'std::vector<std::pair<K,std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>>,std::allocator<std::pair<K,std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>>>>'
+        with
+        [
+            K=int,
+            _Ty=std::pair<int,int>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s6.cpp(47): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s6.cpp(76): note: voir la référence à l'instanciation classe modèle 'LRUCache<int,int>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s6.cpp(45): note: pendant la compilation de la fonction membre classe modèle 'bool LRUCache<int,int>::erase(const K &)'
+        with
+        [
+            K=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s6.cpp(139): note: voir la première référence à « LRUCache<int,int>::erase » dans « main::<lambda_1>::operator () »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s6.cpp(48): error C3536: 'it' : ne peut pas être utilisé avant d'avoir été initialisé
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.ud.qthink\qcode\p0\s6.cpp(48): error C2088: impossible d’appliquer l’opérateur intégré « == » à un opérande de type « std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>> »
+        with
+        [
+            _Ty=std::pair<int,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<int,int>>>>>
+        ]

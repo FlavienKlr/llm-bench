@@ -1,0 +1,143 @@
+s8.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(43): error C2663: 'std::list<K,std::allocator<K>>::erase' : aucune fonction surchargée n’a de conversion valide pour le pointeur ’this’.
+        with
+        [
+            K=std::string
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(1427): note: est peut-être 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>> std::list<_Ty,std::allocator<_Ty>>::erase(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>) noexcept'
+        with
+        [
+            _Ty=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(43): note: 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>> std::list<_Ty,std::allocator<_Ty>>::erase(const std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>) noexcept' : impossible de convertir un pointeur 'this' de 'const std::list<K,std::allocator<K>>' en 'std::list<K,std::allocator<K>> &'
+        with
+        [
+            _Ty=std::string
+        ]
+        and
+        [
+            K=std::string
+        ]
+        and
+        [
+            K=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(43): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(43): note: lors de la tentative de mise en correspondance de la liste des arguments '(const _Ty2)'
+        with
+        [
+            _Ty2=std::_List_iterator<std::_List_val<std::_List_simple_types<std::string>>>
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(43): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(127): note: voir la référence à l'instanciation classe modèle 'LRUCache<std::string,int>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(39): note: pendant la compilation de la fonction membre classe modèle 'std::optional<V> LRUCache<std::string,V>::get(const K &) const'
+        with
+        [
+            V=int,
+            K=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(128): note: voir la première référence à « LRUCache<std::string,int>::get » dans « main »
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(44): error C2663: 'std::list<K,std::allocator<K>>::push_front' : aucune fonction surchargée n’a de conversion valide pour le pointeur ’this’.
+        with
+        [
+            K=std::string
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(1252): note: est peut-être 'void std::list<K,std::allocator<K>>::push_front(const _Ty &)'
+        with
+        [
+            K=std::string,
+            _Ty=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(44): note: 'void std::list<K,std::allocator<K>>::push_front(const _Ty &)' : impossible de convertir un pointeur 'this' de 'const std::list<K,std::allocator<K>>' en 'std::list<K,std::allocator<K>> &'
+        with
+        [
+            K=std::string,
+            _Ty=std::string
+        ]
+        and
+        [
+            K=std::string
+        ]
+        and
+        [
+            K=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(44): note: La conversion perd les qualificateurs
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(984): note: ou       'void std::list<K,std::allocator<K>>::push_front(_Ty &&)'
+        with
+        [
+            K=std::string,
+            _Ty=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(44): note: 'void std::list<K,std::allocator<K>>::push_front(_Ty &&)' : impossible de convertir un pointeur 'this' de 'const std::list<K,std::allocator<K>>' en 'std::list<K,std::allocator<K>> &'
+        with
+        [
+            K=std::string,
+            _Ty=std::string
+        ]
+        and
+        [
+            K=std::string
+        ]
+        and
+        [
+            K=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(44): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(44): note: lors de la tentative de mise en correspondance de la liste des arguments '(const K)'
+        with
+        [
+            K=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(45): error C2678: '=' binaire : aucun opérateur trouvé qui accepte un opérande de partie gauche de type 'const _Ty2' (ou il n'existe pas de conversion acceptable)
+        with
+        [
+            _Ty2=std::_List_iterator<std::_List_val<std::_List_simple_types<std::string>>>
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(272): note: est peut-être 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>> &std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>::operator =(std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>> &&)'
+        with
+        [
+            _Ty=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(45): note: 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>> &std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>::operator =(std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>> &&)' : impossible de convertir un pointeur 'this' de 'const _Ty2' en 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>> &'
+        with
+        [
+            _Ty=std::string
+        ]
+        and
+        [
+            _Ty2=std::_List_iterator<std::_List_val<std::_List_simple_types<std::string>>>
+        ]
+        and
+        [
+            _Ty=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(45): note: La conversion perd les qualificateurs
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\list(272): note: ou       'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>> &std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>::operator =(const std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>> &)'
+        with
+        [
+            _Ty=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(45): note: 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>> &std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>>::operator =(const std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>> &)' : impossible de convertir un pointeur 'this' de 'const _Ty2' en 'std::_List_iterator<std::_List_val<std::_List_simple_types<_Ty>>> &'
+        with
+        [
+            _Ty=std::string
+        ]
+        and
+        [
+            _Ty2=std::_List_iterator<std::_List_val<std::_List_simple_types<std::string>>>
+        ]
+        and
+        [
+            _Ty=std::string
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(45): note: La conversion perd les qualificateurs
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s8.cpp(45): note: lors de la tentative de mise en correspondance de la liste des arguments '(const _Ty2, std::_List_const_iterator<std::_List_val<std::_List_simple_types<_Ty>>>)'
+        with
+        [
+            _Ty2=std::_List_iterator<std::_List_val<std::_List_simple_types<std::string>>>
+        ]
+        and
+        [
+            _Ty=std::string
+        ]

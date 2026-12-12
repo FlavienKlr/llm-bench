@@ -1,0 +1,4 @@
+s7.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s7.cpp(129): error C2523: 'IntervalTree::~Node' : balise destructeur non correcte
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s7.cpp(131): error C2535: 'IntervalTree::~IntervalTree(void)' : fonction membre déjà définie ou déclarée
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s7.cpp(129): note: voir la déclaration de 'IntervalTree::~IntervalTree'

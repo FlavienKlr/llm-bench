@@ -1,0 +1,16 @@
+s7.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s7.cpp(30): error C2228: la partie gauche de '.second' doit avoir un class/struct/union
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s7.cpp(30): note: le type est « _Ty2 »
+        with
+        [
+            _Ty2=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s7.cpp(30): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s7.cpp(92): note: voir la référence à l'instanciation classe modèle 'LRUCache<int,int>' en cours de compilation
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s7.cpp(16): note: pendant la compilation de la fonction membre classe modèle 'std::optional<V> LRUCache<int,V>::get(const K &)'
+        with
+        [
+            V=int,
+            K=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\seppia.df2.swift.qcode\qcode\p0\s7.cpp(131): note: voir la première référence à « LRUCache<int,int>::get » dans « main::<lambda_1>::operator () »

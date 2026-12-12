@@ -1,0 +1,8 @@
+s19.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s19.cpp(29): error C2228: la partie gauche de '.push_back' doit avoir un class/struct/union
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s19.cpp(29): note: le type est « _Ty »
+        with
+        [
+            _Ty=int
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\seppia.df2.iq4xs.qcode\qcode\p1\s19.cpp(70): warning C4806: « != » : opération risquée, aucune valeur de type « bool » promue en type « int » ne peut être égale à la constante indiquée

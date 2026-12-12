@@ -1,0 +1,57 @@
+s3.cpp
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): error C2665: 'std::vector<Interval,std::allocator<Interval>>::push_back' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(939): note: est peut-être 'void std::vector<Interval,std::allocator<Interval>>::push_back(_Ty &&)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: 'void std::vector<Interval,std::allocator<Interval>>::push_back(_Ty &&)' : impossible de convertir l'argument 1 de 'IntervalTree::Node *' en '_Ty &&'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: Raison : impossible de convertir de 'IntervalTree::Node *' en '_Ty'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(15): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de 'IntervalTree::Node *' en 'Interval &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: Raison : impossible de convertir de 'IntervalTree::Node *' en 'Interval'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(15): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de 'IntervalTree::Node *' en 'const Interval &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: Raison : impossible de convertir de 'IntervalTree::Node *' en 'const Interval'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: lors de la tentative de mise en correspondance de la liste des arguments '(IntervalTree::Node *)'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\vector(935): note: ou       'void std::vector<Interval,std::allocator<Interval>>::push_back(const _Ty &)'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: 'void std::vector<Interval,std::allocator<Interval>>::push_back(const _Ty &)' : impossible de convertir l'argument 1 de 'IntervalTree::Node *' en 'const _Ty &'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: Raison : impossible de convertir de 'IntervalTree::Node *' en 'const _Ty'
+        with
+        [
+            _Ty=Interval
+        ]
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: 'Interval::Interval' : aucune fonction surchargée n’a pu convertir tous les types d’arguments.
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(15): note: est peut-être 'Interval::Interval(Interval &&)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: 'Interval::Interval(Interval &&)' : impossible de convertir l'argument 1 de 'IntervalTree::Node *' en 'Interval &&'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: Raison : impossible de convertir de 'IntervalTree::Node *' en 'Interval'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(15): note: ou       'Interval::Interval(const Interval &)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: 'Interval::Interval(const Interval &)' : impossible de convertir l'argument 1 de 'IntervalTree::Node *' en 'const Interval &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: Raison : impossible de convertir de 'IntervalTree::Node *' en 'const Interval'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: La conversion requiert un second constructeur ou opérateur de conversion défini par l'utilisateur
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: lors de la tentative de mise en correspondance de la liste des arguments '(IntervalTree::Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(110): note: lors de la tentative de mise en correspondance de la liste des arguments '(IntervalTree::Node *)'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(111): error C2664: 'IntervalTree::Node *IntervalTree::build(std::vector<IntervalTree::Node *,std::allocator<IntervalTree::Node *>> &,int,int)' : impossible de convertir l'argument 1 de 'std::vector<Interval,std::allocator<Interval>>' en 'std::vector<IntervalTree::Node *,std::allocator<IntervalTree::Node *>> &'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(111): note: Une référence non const peut uniquement être liée à lvalue
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(42): note: voir la déclaration de 'IntervalTree::build'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-11_0046_night-2026-12-11\work\llama.df3.ud.qcode\qcode\p1\s3.cpp(111): note: lors de la tentative de mise en correspondance de la liste des arguments '(std::vector<Interval,std::allocator<Interval>>, int, int)'

@@ -1,0 +1,113 @@
+s13.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(152): error C2139: 'IntervalTree::Node' : une classe non définie n'est pas autorisée en tant qu'argument pour un trait de type intrinsèque du compilateur '__is_trivially_destructible'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(21): note: voir la déclaration de 'IntervalTree::Node'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(152): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(24): note: voir la référence à l'instanciation classe modèle 'std::optional<IntervalTree::Node>' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\optional(262): note: voir la référence à l'instanciation alias modèle 'std::_SMF_control<std::_Optional_construct_base<_Ty>,_Ty>' en cours de compilation
+        with
+        [
+            _Ty=IntervalTree::Node
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(159): note: voir la référence à l'instanciation alias modèle 'std::_SMF_control_move_assign<std::_Optional_construct_base<_Ty>,_Ty>' en cours de compilation
+        with
+        [
+            _Ty=IntervalTree::Node
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(152): note: voir les informations de référence sur le modèle de variable 'const bool conjunction_v<std::is_trivially_destructible<IntervalTree::Node>,std::is_trivially_move_constructible<IntervalTree::Node>,std::is_trivially_move_assignable<IntervalTree::Node> >' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(115): error C2139: 'IntervalTree::Node' : une classe non définie n'est pas autorisée en tant qu'argument pour un trait de type intrinsèque du compilateur '__is_trivially_destructible'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(21): note: voir la déclaration de 'IntervalTree::Node'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(115): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(154): note: voir la référence à l'instanciation alias modèle 'std::_SMF_control_copy_assign<std::_Optional_construct_base<_Ty>,_Ty>' en cours de compilation
+        with
+        [
+            _Ty=IntervalTree::Node
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(115): note: voir les informations de référence sur le modèle de variable 'const bool conjunction_v<std::is_trivially_destructible<IntervalTree::Node>,std::is_trivially_copy_constructible<IntervalTree::Node>,std::is_trivially_copy_assignable<IntervalTree::Node> >' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(80): error C2139: 'IntervalTree::Node' : une classe non définie n'est pas autorisée en tant qu'argument pour un trait de type intrinsèque du compilateur '__is_trivially_constructible'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(21): note: voir la déclaration de 'IntervalTree::Node'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(80): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(117): note: voir la référence à l'instanciation alias modèle 'std::_SMF_control_move<std::_Optional_construct_base<_Ty>,_Ty>' en cours de compilation
+        with
+        [
+            _Ty=IntervalTree::Node
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(80): note: voir les informations de référence sur le modèle de variable 'const bool conjunction_v<std::is_trivially_move_constructible<IntervalTree::Node> >' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(48): error C2139: 'IntervalTree::Node' : une classe non définie n'est pas autorisée en tant qu'argument pour un trait de type intrinsèque du compilateur '__is_trivially_constructible'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(21): note: voir la déclaration de 'IntervalTree::Node'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(48): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(80): note: voir la référence à l'instanciation alias modèle 'std::_SMF_control_copy<std::_Optional_construct_base<_Ty>,_Ty>' en cours de compilation
+        with
+        [
+            _Ty=IntervalTree::Node
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(48): note: voir les informations de référence sur le modèle de variable 'const bool conjunction_v<std::is_trivially_copy_constructible<IntervalTree::Node> >' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(49): error C2139: 'IntervalTree::Node' : une classe non définie n'est pas autorisée en tant qu'argument pour un trait de type intrinsèque du compilateur '__is_constructible'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(21): note: voir la déclaration de 'IntervalTree::Node'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(49): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(49): note: voir les informations de référence sur le modèle de variable 'const bool conjunction_v<std::is_copy_constructible<IntervalTree::Node> >' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(81): error C2139: 'IntervalTree::Node' : une classe non définie n'est pas autorisée en tant qu'argument pour un trait de type intrinsèque du compilateur '__is_constructible'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(21): note: voir la déclaration de 'IntervalTree::Node'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(81): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(81): note: voir les informations de référence sur le modèle de variable 'const bool conjunction_v<std::is_move_constructible<IntervalTree::Node> >' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(118): error C2139: 'IntervalTree::Node' : une classe non définie n'est pas autorisée en tant qu'argument pour un trait de type intrinsèque du compilateur '__is_constructible'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(21): note: voir la déclaration de 'IntervalTree::Node'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(118): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(118): note: voir les informations de référence sur le modèle de variable 'const bool conjunction_v<std::is_copy_constructible<IntervalTree::Node>,std::is_copy_assignable<IntervalTree::Node> >' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(155): error C2139: 'IntervalTree::Node' : une classe non définie n'est pas autorisée en tant qu'argument pour un trait de type intrinsèque du compilateur '__is_constructible'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(21): note: voir la déclaration de 'IntervalTree::Node'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(155): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(155): note: voir les informations de référence sur le modèle de variable 'const bool conjunction_v<std::is_move_constructible<IntervalTree::Node>,std::is_move_assignable<IntervalTree::Node> >' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\optional(70): error C2139: 'IntervalTree::Node' : une classe non définie n'est pas autorisée en tant qu'argument pour un trait de type intrinsèque du compilateur '__is_trivially_destructible'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(21): note: voir la déclaration de 'IntervalTree::Node'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\optional(70): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\optional(262): note: voir la référence à l'instanciation classe modèle 'std::_Deleted_move_assign<std::_Optional_construct_base<_Ty>,_Ty>' en cours de compilation
+        with
+        [
+            _Ty=IntervalTree::Node
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(139): note: voir la référence à l'instanciation classe modèle 'std::_Deleted_copy_assign<std::_Optional_construct_base<_Ty>,_Ty>' en cours de compilation
+        with
+        [
+            _Ty=IntervalTree::Node
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(102): note: voir la référence à l'instanciation classe modèle 'std::_Deleted_move<std::_Optional_construct_base<_Ty>,_Ty>' en cours de compilation
+        with
+        [
+            _Ty=IntervalTree::Node
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(67): note: voir la référence à l'instanciation classe modèle 'std::_Deleted_copy<std::_Optional_construct_base<_Ty>>' en cours de compilation
+        with
+        [
+            _Ty=IntervalTree::Node
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\xsmf_control.h(37): note: voir la référence à l'instanciation classe modèle 'std::_Optional_construct_base<_Ty>' en cours de compilation
+        with
+        [
+            _Ty=IntervalTree::Node
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\optional(70): note: voir les informations de référence sur le modèle de variable 'const bool is_trivially_destructible_v<IntervalTree::Node>' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\optional(105): error C2079: 'std::_Optional_destruct_base<_Ty,false>::_Value' utilise une struct de 'IntervalTree::Node' non défini
+        with
+        [
+            _Ty=IntervalTree::Node
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\optional(105): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\optional(172): note: voir la référence à l'instanciation classe modèle 'std::_Optional_destruct_base<_Ty,false>' en cours de compilation
+        with
+        [
+            _Ty=IntervalTree::Node
+        ]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\optional(279): error C2139: 'IntervalTree::Node' : une classe non définie n'est pas autorisée en tant qu'argument pour un trait de type intrinsèque du compilateur '__is_destructible'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(21): note: voir la déclaration de 'IntervalTree::Node'
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\optional(279): note: le contexte d’instanciation du modèle (le plus ancien) est
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\optional(279): note: voir les informations de référence sur le modèle de variable 'const bool is_destructible_v<IntervalTree::Node>' en cours de compilation
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.51.36231\include\optional(279): error C2338: static assertion failed: 'T in optional<T> must meet the Cpp17Destructible requirements (N4950 [optional.optional.general]/3).'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(163): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(163): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(163): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(168): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(168): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(168): error C2059: erreur de syntaxe : ';'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(210): warning C4002: trop d'arguments pour l'appel de macro de type fonction 'assert'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(210): error C3329: erreur de syntaxe : '}' attendu, et non ')'
+C:~\Documents\Projects\tooling\llm-bench\runs\2026-12-12_0355_night2-2026-12-12_0052\work\llama.df3.swift.qcode\qcode\p1\s13.cpp(210): error C2059: erreur de syntaxe : ';'
